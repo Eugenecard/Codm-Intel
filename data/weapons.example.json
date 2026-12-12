@@ -1,0 +1,20 @@
+
+{
+  "schema_version": 1,
+  "notice": "Template only. Populate with values verified against a cited source. Do not treat blank values as zero.",
+  "weapons": [
+    {
+      "name": "Example weapon name",
+      "type": "Assault Rifle",
+      "mode": "Multiplayer",
+      "damage": null,
+      "fireRate": null,
+      "range": null,
+      "accuracy": null,
+      "mobility": null,
+      "score": null,
+      "verified": "unverified",
+      "source": "https://example.com/source"
+    }
+  ]
+}
