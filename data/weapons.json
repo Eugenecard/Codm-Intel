@@ -3,5 +3,21 @@
   "game": "Call of Duty: Mobile",
   "mode": "Multiplayer",
   "season": "Season 11",
-  "weapons": []
+  "weapons": [
+    {
+      "name": "M4",
+      "type": "Assault Rifle",
+      "mode": "Multiplayer",
+      "damage": null,
+      "fireRate": null,
+      "range": null,
+      "accuracy": null,
+      "mobility": null,
+      "control": null,
+      "score": null,
+      "verified": "name_only",
+      "source": "https://main.codm.garena.co.id/guide/weapons/",
+      "stat_source": null
+    }
+  ]
 }
