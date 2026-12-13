@@ -8,16 +8,31 @@
       "name": "M4",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
+      "damage": 45,
+      "fireRate": 60,
+      "range": 45,
+      "accuracy": 70,
+      "mobility": 60,
       "control": null,
       "score": null,
-      "verified": "name_only",
-      "source": "https://main.codm.garena.co.id/guide/weapons/",
-      "stat_source": null
+      "verified": "official_source",
+      "source": "https://main.codm.garena.co.id/guide/weapons/assault_rifle/",
+      "stat_source": "Official Garena CODM weapon guide"
+    },
+    {
+      "name": "AK117",
+      "type": "Assault Rifle",
+      "mode": "Multiplayer",
+      "damage": 50,
+      "fireRate": 70,
+      "range": 45,
+      "accuracy": 55,
+      "mobility": 60,
+      "control": null,
+      "score": null,
+      "verified": "official_source",
+      "source": "https://main.codm.garena.co.id/guide/weapons/assault_rifle/",
+      "stat_source": "Official Garena CODM weapon guide"
     }
   ]
 }
