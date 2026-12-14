@@ -13,8 +13,8 @@
 <section class="stats"><div class="stat"><strong id="total">—</strong><span>FEED REPORTS</span></div><div class="stat"><strong id="changes">—</strong><span>WEAPON MATCHES</span></div><div class="stat"><strong id="weaponCount">—</strong><span>WEAPON RECORDS</span></div><div class="stat"><strong id="checked">—</strong><span>LAST FEED CHECK</span></div></section>
 <nav class="nav" aria-label="Main sections"><button class="active" data-tab="dashboard">Dashboard</button><button data-tab="weapons">Weapon database</button><button data-tab="compare">Compare weapons</button><button data-tab="rankings">Rankings</button><button data-tab="attachments">Attachments</button><button data-tab="history">Patch history</button><button data-tab="alerts">Alerts</button></nav>
 <section id="dashboard" class="tab"><div class="row"><h2>INTELLIGENCE FEED</h2><button id="refresh" class="primary">↻ Check now</button></div><div class="controls"><input id="search" placeholder="Search weapon, attachment or patch note…" aria-label="Search feed"><select id="kind"><option value="all">All reports</option><option value="weapon">Weapon-related</option><option value="other">Other patch notes</option></select><select id="sort"><option value="new">Newest first</option><option value="old">Oldest first</option></select></div><div class="notice">AUTOMATED DETECTION: News matches are leads, not confirmed balance changes. Open the original source and verify exact values, mode and region before relying on them.</div><div class="feed" id="feed"><div class="empty">Loading latest reports…</div></div></section>
-<section id="weapons" class="tab hidden"><div class="row"><div><h2>WEAPON DATABASE</h2><div class="muted">Only records with a source and verified data should be treated as factual.</div></div><button class="primary" id="addWeapon">＋ Add weapon record</button></div><div class="controls"><input id="weaponSearch" placeholder="Find a weapon…"><select id="weaponMode"><option value="all">All modes</option><option>Multiplayer</option><option>Battle Royale</option></select><select id="weaponType"><option value="all">All classes</option><option>Assault Rifle</option><option>SMG</option><option>Sniper</option><option>LMG</option><option>Shotgun</option><option>Marksman</option><option>Pistol</option></select></div><div class="grid" id="weaponGrid"></div><div class="source-note">The supplied starter project contained no authoritative weapon-stat database. This section starts empty rather than displaying fabricated values. Add source-backed records or import a reviewed JSON dataset.</div></section>
-<section id="compare" class="tab hidden"><h2>WEAPON COMPARISON</h2><p class="muted">Choose two saved weapon records to compare their verified values.</p><div class="two"><div class="field"><label for="compareA">Weapon A</label><select id="compareA"></select></div><div class="field"><label for="compareB">Weapon B</label><select id="compareB"></select></div></div><div id="comparison" class="panel"><div class="empty">Add at least two weapon records to compare statistics.</div></div></section>
+<section id="weapons" class="tab hidden"><div class="row"><div><h2>WEAPON DATABASE</h2><div class="muted">Only records with a source and verified data should be treated as factual.</div></div><button class="primary" id="addWeapon">＋ Add weapon record</button></div><div class="controls"><input id="weaponSearch" placeholder="Find a weapon…"><select id="weaponMode"><option value="all">All modes</option><option>Multiplayer</option><option>Battle Royale</option></select><select id="weaponType"><option value="all">All classes</option><option>Assault Rifle</option><option>SMG</option><option>Sniper</option><option>LMG</option><option>Shotgun</option><option>Marksman</option><option>Pistol</option></select></div><div class="grid" id="weaponGrid"></div><div class="source-note">Rating bars are the in-game weapon ratings, not measured combat statistics. Missing values remain blank until verified from a reliable source.</div></section>
+<section id="compare" class="tab hidden"><h2>WEAPON COMPARISON</h2><p class="muted">Choose two saved weapon records to compare their available values.</p><div class="two"><div class="field"><label for="compareA">Weapon A</label><select id="compareA"></select></div><div class="field"><label for="compareB">Weapon B</label><select id="compareB"></select></div></div><div id="comparison" class="panel"><div class="empty">Add at least two weapon records to compare statistics.</div></div></section>
 <section id="rankings" class="tab hidden"><h2>WEAPON RANKINGS</h2><div class="notice">Rankings are not generated from news headlines. Add a documented performance score and source to each record before a weapon appears here.</div><div id="rankingList" class="feed"></div></section>
 <section id="attachments" class="tab hidden"><div class="row"><div><h2>ATTACHMENT DATABASE</h2><div class="muted">Save attachment effects with their source and affected weapon.</div></div><button class="primary" id="addAttachment">＋ Add attachment</button></div><div id="attachmentList" class="feed"></div></section>
 <section id="history" class="tab hidden"><h2>PATCH & BALANCE HISTORY</h2><div class="controls"><input id="historySearch" placeholder="Search patch history…"></div><div id="historyList" class="feed"></div></section>
@@ -25,20 +25,181 @@
 <dialog id="weaponDialog"><form method="dialog" id="weaponForm" class="panel"><div class="row"><h2>ADD WEAPON RECORD</h2><button value="cancel">✕</button></div><div class="field"><label>Weapon name</label><input name="name" required maxlength="60"></div><div class="two"><div class="field"><label>Weapon class</label><select name="type"><option>Assault Rifle</option><option>SMG</option><option>Sniper</option><option>LMG</option><option>Shotgun</option><option>Marksman</option><option>Pistol</option></select></div><div class="field"><label>Game mode</label><select name="mode"><option>Multiplayer</option><option>Battle Royale</option><option>Both</option></select></div></div><div class="two"><div class="field"><label>Damage</label><input name="damage" type="number" min="0" max="1000" step="any" placeholder="Unknown"></div><div class="field"><label>Fire rate (RPM)</label><input name="fireRate" type="number" min="0" max="3000" step="any" placeholder="Unknown"></div><div class="field"><label>Range (m)</label><input name="range" type="number" min="0" max="1000" step="any" placeholder="Unknown"></div><div class="field"><label>Accuracy (score)</label><input name="accuracy" type="number" min="0" max="100" step="any" placeholder="Unknown"></div><div class="field"><label>Mobility (score)</label><input name="mobility" type="number" min="0" max="100" step="any" placeholder="Unknown"></div><div class="field"><label>Performance score (0–100)</label><input name="score" type="number" min="0" max="100" step="any" placeholder="Unknown"></div></div><div class="field"><label>Source URL</label><input name="source" type="url" placeholder="https://…" required></div><div class="field"><label>Verification status</label><select name="verified"><option value="unverified">Unverified — needs review</option><option value="verified">Verified against source</option></select></div><button class="primary" value="save">Save weapon record</button></form></dialog>
 <dialog id="attachmentDialog"><form method="dialog" id="attachmentForm" class="panel"><div class="row"><h2>ADD ATTACHMENT</h2><button value="cancel">✕</button></div><div class="field"><label>Attachment name</label><input name="name" required></div><div class="field"><label>Compatible weapon</label><input name="weapon" required></div><div class="field"><label>Effect / notes</label><textarea name="effect" rows="3" required></textarea></div><div class="field"><label>Source URL</label><input name="source" type="url" required></div><button class="primary" value="save">Save attachment</button></form></dialog>
 <script>
-const $=id=>document.getElementById(id),DATA_URL='./data/latest.json';let entries=[],known=new Set(),weapons=[],attachments=[];const stats=['damage','fireRate','range','accuracy','mobility'];
-function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}function weaponRelated(x){return /weapon|balance|buff|nerf|damage|recoil|reload|fire rate|range|bullet spread|gunsmith|assault rifle|submachine|sniper|shotgun|lmg|codm|call of duty mobile/i.test((x.title||'')+' '+(x.description||''))}function fmt(v){return v===undefined||v===null||v===''?'—':v}
-function renderFeed(){let q=$('search').value.toLowerCase(),kind=$('kind').value,arr=entries.filter(x=>(kind==='all'||(kind==='weapon'?weaponRelated(x):!weaponRelated(x)))&&(`${x.title} ${x.description} ${x.source}`).toLowerCase().includes(q));arr.sort((a,b)=>(Date.parse(a.date)||0)-(Date.parse(b.date)||0));if($('sort').value==='new')arr.reverse();$('total').textContent=entries.length;$('changes').textContent=entries.filter(weaponRelated).length;$('feed').innerHTML=arr.length?arr.map(x=>`<article class="item"><div class="small">${esc(x.date?new Date(x.date).toLocaleString():'Date unavailable')} · ${esc(x.source||'News source')}</div><h3>${esc(x.title)}</h3><p>${esc(x.description||'Open the source for the full report.')}</p><span class="tag ${weaponRelated(x)?'change':''}">${weaponRelated(x)?'WEAPON MATCH':'PATCH NOTE'}</span><a href="${esc(x.link||'#')}" target="_blank" rel="noopener noreferrer">Open original source ↗</a></article>`).join(''):'<div class="empty">No matching reports. Try another search or check again later.</div>'}
-function save(){localStorage.setItem('codmWeapons',JSON.stringify(weapons));localStorage.setItem('codmAttachments',JSON.stringify(attachments));renderWeapons();renderCompare();renderRankings();renderAttachments()}
-function renderWeapons(){let q=$('weaponSearch').value.toLowerCase(),mode=$('weaponMode').value,type=$('weaponType').value,arr=weapons.filter(w=>(w.name||'').toLowerCase().includes(q)&&(mode==='all'||w.mode===mode||w.mode==='Both')&&(type==='all'||w.type===type));$('weaponCount').textContent=weapons.length;$('weaponGrid').innerHTML=arr.length?arr.map(w=>`<article class="weapon-card"><div class="row"><span class="pill">${esc(w.type||'Class unknown')}</span><span class="tag ${w.verified==='verified'?'change':'unknown'}">${w.verified==='verified'?'VERIFIED':'UNVERIFIED'}</span></div><h3>${esc(w.name)}</h3><div class="small">${esc(w.mode||'Mode unknown')}</div>${stats.map(k=>`<div class="metric"><span>${({damage:'Damage',fireRate:'Fire rate (RPM)',range:'Range (m)',accuracy:'Accuracy',mobility:'Mobility'})[k]}</span><b>${fmt(w[k])}</b></div>`).join('')}<div class="source-note"><a href="${esc(w.source)}" target="_blank" rel="noopener">View source ↗</a> · <button data-delete-weapon="${esc(w.id)}">Delete</button></div></article>`).join(''):'<div class="empty">No weapon records yet. Add a source-backed weapon record to start your database.</div>'}
-function renderCompare(){let opts=weapons.map(w=>`<option value="${esc(w.id)}">${esc(w.name)}</option>`).join('');$('compareA').innerHTML=opts;$('compareB').innerHTML=opts;$('comparison').innerHTML=weapons.length<2?'<div class="empty">Add at least two weapon records to compare statistics.</div>':'<div class="empty">Choose two weapons to compare their saved statistics.</div>';if(weapons.length>=2){$('compareB').selectedIndex=1;showComparison()}}
-function showComparison(){let a=weapons.find(w=>w.id===$('compareA').value),b=weapons.find(w=>w.id===$('compareB').value);if(!a||!b||a.id===b.id){$('comparison').innerHTML='<div class="empty">Select two different weapons.</div>';return}$('comparison').innerHTML=`<div class="table-wrap"><table><thead><tr><th>STAT</th><th>${esc(a.name)}</th><th>${esc(b.name)}</th></tr></thead><tbody>${[['Class','type'],['Mode','mode'],['Damage','damage'],['Fire rate (RPM)','fireRate'],['Range (m)','range'],['Accuracy','accuracy'],['Mobility','mobility'],['Performance score','score'],['Verification','verified']].map(([label,key])=>`<tr><td>${label}</td><td>${esc(fmt(a[key]))}</td><td>${esc(fmt(b[key]))}</td></tr>`).join('')}</tbody></table></div><p class="source-note">Sources: <a href="${esc(a.source)}" target="_blank" rel="noopener">${esc(a.name)}</a> · <a href="${esc(b.source)}" target="_blank" rel="noopener">${esc(b.name)}</a></p>`}
-function renderRankings(){let arr=weapons.filter(w=>w.score!==''&&w.score!==undefined&&w.verified==='verified'&&w.source).sort((a,b)=>Number(b.score)-Number(a.score));$('rankingList').innerHTML=arr.length?arr.map((w,i)=>`<article class="item"><div class="row"><h3>#${i+1} ${esc(w.name)}</h3><strong>${esc(w.score)}/100</strong></div><div class="bar"><i style="width:${Math.max(0,Math.min(100,Number(w.score)))}%"></i></div><p class="small">${esc(w.mode||'Mode unknown')} · Verified · <a href="${esc(w.source)}" target="_blank" rel="noopener">Source</a></p></article>`).join(''):'<div class="empty">No verified performance scores yet. Rankings will appear when sourced scores are added.</div>'}
-function renderAttachments(){ $('attachmentList').innerHTML=attachments.length?attachments.map(a=>`<article class="item"><h3>${esc(a.name)}</h3><div class="small">For: ${esc(a.weapon)}</div><p>${esc(a.effect)}</p><a href="${esc(a.source)}" target="_blank" rel="noopener">View source ↗</a> · <button data-delete-attachment="${esc(a.id)}">Delete</button></article>`).join(''):'<div class="empty">No attachments saved yet. Add attachment details and their source.</div>'}
-function renderHistory(){let q=$('historySearch').value.toLowerCase(),arr=entries.filter(x=>(`${x.title} ${x.description}`).toLowerCase().includes(q));$('historyList').innerHTML=arr.length?arr.map(x=>`<article class="item"><div class="small">${esc(x.date||'Date unavailable')}</div><h3>${esc(x.title)}</h3><p>${esc(x.description||'')}</p><a href="${esc(x.link||'#')}" target="_blank" rel="noopener">Original report ↗</a></article>`).join(''):'<div class="empty">No history matches.</div>'}
-async function load(notifyNew=false){$('status').textContent='● CHECKING';try{let r=await fetch(DATA_URL+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('Feed not published yet');let d=await r.json(),fresh=Array.isArray(d.items)?d.items:[],newOnes=fresh.filter(x=>!known.has(x.id)&&weaponRelated(x));if(notifyNew&&known.size&&'Notification'in window&&Notification.permission==='granted'){newOnes.filter(x=>$('alertWeapons').checked).slice(0,3).forEach(x=>new Notification('CODM weapon report detected',{body:x.title,icon:'icon.svg'}))}entries=fresh;known=new Set(fresh.map(x=>x.id));$('checked').textContent=d.checked_at?new Date(d.checked_at).toLocaleString():'—';$('status').textContent='● FEED ONLINE';renderFeed();renderHistory()}catch(e){$('status').textContent='● FEED UNAVAILABLE';$('feed').innerHTML='<div class="empty">Could not load feed. Publish the site and run the GitHub Actions feed workflow.</div>'}}
-function switchTab(id){document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('hidden',x.id!==id));document.querySelectorAll('.nav button').forEach(x=>x.classList.toggle('active',x.dataset.tab===id));if(id==='weapons')renderWeapons();if(id==='compare')renderCompare();if(id==='rankings')renderRankings();if(id==='attachments')renderAttachments();if(id==='history')renderHistory()}
-document.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>switchTab(b.dataset.tab));$('refresh').onclick=()=>load(true);$('search').oninput=renderFeed;$('kind').onchange=renderFeed;$('sort').onchange=renderFeed;$('weaponSearch').oninput=renderWeapons;$('weaponMode').onchange=renderWeapons;$('weaponType').onchange=renderWeapons;$('compareA').onchange=showComparison;$('compareB').onchange=showComparison;$('historySearch').oninput=renderHistory;
-$('addWeapon').onclick=()=>$('weaponDialog').showModal();$('weaponForm').onsubmit=e=>{e.preventDefault();let f=new FormData(e.target),w=Object.fromEntries(f.entries());w.id=crypto.randomUUID();stats.concat(['score']).forEach(k=>{w[k]=w[k]===''?null:Number(w[k])});weapons.push(w);save();$('weaponDialog').close();e.target.reset()};$('addAttachment').onclick=()=>$('attachmentDialog').showModal();$('attachmentForm').onsubmit=e=>{e.preventDefault();let a=Object.fromEntries(new FormData(e.target).entries());a.id=crypto.randomUUID();attachments.push(a);save();$('attachmentDialog').close();e.target.reset()};document.addEventListener('click',e=>{let w=e.target.dataset.deleteWeapon,a=e.target.dataset.deleteAttachment;if(w){weapons=weapons.filter(x=>x.id!==w);save()}if(a){attachments=attachments.filter(x=>x.id!==a);save()}});
-$('notify').onclick=async()=>{if(!('Notification'in window)){$('notifyState').textContent='This browser does not support notifications.';return}let p=await Notification.requestPermission();$('notifyState').textContent=p==='granted'?'Notifications enabled for new feed matches while this site is running.':'Notification permission was not granted.'};
-try{weapons=JSON.parse(localStorage.getItem('codmWeapons')||'[]');attachments=JSON.parse(localStorage.getItem('codmAttachments')||'[]')}catch(e){weapons=[];attachments=[]}save();load();if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));setInterval(()=>load(true),30*60*1000);
+const $ = id => document.getElementById(id);
+const DATA_URL = './data/latest.json';
+const WEAPONS_URL = './data/weapons.json';
+let entries = [], known = new Set(), weapons = [], attachments = [];
+let databaseWeapons = [], manualWeapons = [];
+const stats = ['damage','fireRate','range','accuracy','mobility'];
+
+function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function fmt(v){return v===undefined||v===null||v===''?'—':v}
+function weaponRelated(x){return /weapon|balance|buff|nerf|damage|recoil|reload|fire rate|range|bullet spread|gunsmith|assault rifle|submachine|sniper|shotgun|lmg|codm|call of duty mobile/i.test((x.title||'')+' '+(x.description||''))}
+function sourceUrl(w){return w.source||w.sources?.combat_stats||w.sources?.rating_bars||w.sources?.weapon_roster||''}
+function ratingValue(bars,key){const aliases={damage:['damage'],fireRate:['fire_rate','fireRate','fire rate'],range:['range'],accuracy:['accuracy'],mobility:['mobility']};for(const n of aliases[key]||[key])if(bars?.[n]!==undefined&&bars[n]!==null)return bars[n];return null}
+
+function normalizeWeapon(w){
+  if(w.combat_stats||w.rating_bars){
+    return {...w,id:w.id||'database-'+w.name,databaseRecord:true,ratingBars:w.rating_bars||{},combatStats:w.combat_stats||{},source:sourceUrl(w)};
+  }
+  return {...w,databaseRecord:false,ratingBars:{},combatStats:{},source:w.source||''};
+}
+
+function rebuildWeapons(){weapons=[...databaseWeapons,...manualWeapons];renderWeapons();renderCompare();renderRankings();renderAttachments()}
+
+async function loadWeapons(){
+  try{
+    const response=await fetch(WEAPONS_URL+'?t='+Date.now(),{cache:'no-store'});
+    if(!response.ok)throw Error('Weapon database could not be loaded');
+    const data=await response.json();
+    if(!Array.isArray(data.weapons))throw Error('Invalid weapon database');
+    databaseWeapons=data.weapons.map(normalizeWeapon);
+    try{
+      manualWeapons=JSON.parse(localStorage.getItem('codmManualWeapons')||'null');
+      if(!Array.isArray(manualWeapons)){
+        manualWeapons=JSON.parse(localStorage.getItem('codmWeapons')||'[]').map(normalizeWeapon).filter(w=>!w.databaseRecord);
+        localStorage.setItem('codmManualWeapons',JSON.stringify(manualWeapons));
+      }
+    }catch(e){manualWeapons=[]}
+    try{attachments=JSON.parse(localStorage.getItem('codmAttachments')||'[]')}catch(e){attachments=[]}
+    rebuildWeapons();
+    $('weaponCount').textContent=weapons.length;
+    console.info('CODM weapon database loaded:',databaseWeapons.length);
+  }catch(error){
+    console.error(error);
+    $('weaponGrid').innerHTML='<div class="empty">Could not load weapons.json. Check that public/data/weapons.json exists and contains valid JSON.</div>';
+    $('weaponCount').textContent='—';
+  }
+}
+
+function renderFeed(){
+  let q=$('search').value.toLowerCase(),kind=$('kind').value;
+  let arr=entries.filter(x=>(kind==='all'||(kind==='weapon'?weaponRelated(x):!weaponRelated(x)))&&(`${x.title} ${x.description} ${x.source}`).toLowerCase().includes(q));
+  arr.sort((a,b)=>(Date.parse(a.date)||0)-(Date.parse(b.date)||0));
+  if($('sort').value==='new')arr.reverse();
+  $('total').textContent=entries.length;
+  $('changes').textContent=entries.filter(weaponRelated).length;
+  $('feed').innerHTML=arr.length?arr.map(x=>`<article class="item"><div class="small">${esc(x.date?new Date(x.date).toLocaleString():'Date unavailable')} · ${esc(x.source||'News source')}</div><h3>${esc(x.title)}</h3><p>${esc(x.description||'Open the source for the full report.')}</p><span class="tag ${weaponRelated(x)?'change':''}">${weaponRelated(x)?'WEAPON MATCH':'PATCH NOTE'}</span><a href="${esc(x.link||'#')}" target="_blank" rel="noopener noreferrer">Open original source ↗</a></article>`).join(''):'<div class="empty">No matching reports. Try another search or check again later.</div>';
+}
+
+function save(){
+  localStorage.setItem('codmManualWeapons',JSON.stringify(manualWeapons));
+  localStorage.setItem('codmAttachments',JSON.stringify(attachments));
+  rebuildWeapons();
+}
+
+function renderWeapons(){
+  let q=$('weaponSearch').value.toLowerCase(),mode=$('weaponMode').value,type=$('weaponType').value;
+  let arr=weapons.filter(w=>(w.name||'').toLowerCase().includes(q)&&(mode==='all'||w.mode===mode||w.mode==='Both')&&(type==='all'||w.type===type));
+  $('weaponCount').textContent=weapons.length;
+  $('weaponGrid').innerHTML=arr.length?arr.map(w=>{
+    const bars=w.ratingBars||{},combat=w.combatStats||{};
+    const verifiedBars=w.verified?.rating_bars===true;
+    const isManual=!w.databaseRecord;
+    const ratingRows=['damage','fireRate','range','accuracy','mobility'].map(k=>{
+      const value=ratingValue(bars,k);if(value===null)return '';
+      const label={damage:'Damage rating',fireRate:'Fire-rate rating',range:'Range rating',accuracy:'Accuracy rating',mobility:'Mobility rating'}[k];
+      return `<div class="metric"><span>${label}</span><b>${esc(value)}</b></div>`;
+    }).join('');
+    const combatRows=[['Chest damage',combat.damage_chest],['Fire rate (RPM)',combat.fire_rate_rpm],['Range (m)',combat.range_meters]].filter(([,v])=>v!==null&&v!==undefined).map(([label,value])=>`<div class="metric"><span>${label}</span><b>${esc(value)}</b></div>`).join('');
+    const manualRows=isManual?stats.map(k=>`<div class="metric"><span>${({damage:'Damage',fireRate:'Fire rate (RPM)',range:'Range (m)',accuracy:'Accuracy',mobility:'Mobility'})[k]}</span><b>${esc(fmt(w[k]))}</b></div>`).join(''):'';
+    const verification=isManual?(w.verified==='verified'?'MANUAL · VERIFIED':'MANUAL · UNVERIFIED'):(verifiedBars?'RATING BARS VERIFIED':'NAME ONLY');
+    return `<article class="weapon-card"><div class="row"><span class="pill">${esc(w.type||'Class unknown')}</span><span class="tag ${verifiedBars||(isManual&&w.verified==='verified')?'change':'unknown'}">${verification}</span></div><h3>${esc(w.name)}</h3><div class="small">${esc(w.mode||'Mode unknown')}</div>${ratingRows?'<p class="small">IN-GAME RATING BARS (not combat measurements)</p>'+ratingRows:''}${combatRows?'<p class="small">COMBAT STATISTICS</p>'+combatRows:''}${manualRows}${!ratingRows&&!combatRows&&!manualRows?'<div class="metric"><span>Statistics</span><b>Not yet verified</b></div>':''}<div class="source-note">${w.source?`<a href="${esc(w.source)}" target="_blank" rel="noopener">View source ↗</a>`:'No source link available'} ${isManual?` · <button data-delete-weapon="${esc(w.id)}">Delete</button>`:' · <span class="pill">DATABASE RECORD</span>'}</div></article>`;
+  }).join(''):'<div class="empty">No matching weapon records found.</div>';
+}
+
+function renderCompare(){
+  const previousA=$('compareA').value,previousB=$('compareB').value;
+  const opts=weapons.map(w=>`<option value="${esc(w.id)}">${esc(w.name)}</option>`).join('');
+  $('compareA').innerHTML=opts;$('compareB').innerHTML=opts;
+  if(weapons.some(w=>w.id===previousA))$('compareA').value=previousA;
+  if(weapons.some(w=>w.id===previousB))$('compareB').value=previousB;
+  if(weapons.length<2){$('comparison').innerHTML='<div class="empty">Add at least two weapon records to compare.</div>'}
+  else{if(!$('compareA').value)$('compareA').selectedIndex=0;if(!$('compareB').value||$('compareB').value===$('compareA').value)$('compareB').selectedIndex=1;showComparison()}
+}
+
+function showComparison(){
+  let a=weapons.find(w=>w.id===$('compareA').value),b=weapons.find(w=>w.id===$('compareB').value);
+  if(!a||!b||a.id===b.id){$('comparison').innerHTML='<div class="empty">Select two different weapons.</div>';return}
+  const rows=[['Class',a.type,b.type],['Mode',a.mode,b.mode]];
+  ['damage','fireRate','range','accuracy','mobility'].forEach(k=>rows.push([({damage:'Damage rating bar',fireRate:'Fire-rate rating bar',range:'Range rating bar',accuracy:'Accuracy rating bar',mobility:'Mobility rating bar'})[k],ratingValue(a.ratingBars,k),ratingValue(b.ratingBars,k)]));
+  rows.push(['Combat damage (chest)',a.combatStats?.damage_chest,b.combatStats?.damage_chest],['Combat fire rate (RPM)',a.combatStats?.fire_rate_rpm,b.combatStats?.fire_rate_rpm],['Combat range (m)',a.combatStats?.range_meters,b.combatStats?.range_meters]);
+  $('comparison').innerHTML=`<div class="table-wrap"><table><thead><tr><th>STAT</th><th>${esc(a.name)}</th><th>${esc(b.name)}</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(fmt(r[1]))}</td><td>${esc(fmt(r[2]))}</td></tr>`).join('')}</tbody></table></div><p class="source-note">Rating bars and combat measurements are shown separately. A dash means no value is available.</p>`;
+}
+
+function renderRankings(){
+  let arr=weapons.filter(w=>w.score!==null&&w.score!==undefined&&w.score!==''&&(w.verified?.score===true||(!w.databaseRecord&&w.verified==='verified'))&&sourceUrl(w)).sort((a,b)=>Number(b.score)-Number(a.score));
+  $('rankingList').innerHTML=arr.length?arr.map((w,i)=>`<article class="item"><div class="row"><h3>#${i+1} ${esc(w.name)}</h3><strong>${esc(w.score)}/100</strong></div><div class="bar"><i style="width:${Math.max(0,Math.min(100,Number(w.score)))}%"></i></div><p class="small">${esc(w.mode||'Mode unknown')} · Verified · <a href="${esc(sourceUrl(w))}" target="_blank" rel="noopener">Source</a></p></article>`).join(''):'<div class="empty">No verified performance scores yet. Rankings will appear when sourced scores are added.</div>';
+}
+
+function renderAttachments(){
+  $('attachmentList').innerHTML=attachments.length?attachments.map(a=>`<article class="item"><h3>${esc(a.name)}</h3><div class="small">For: ${esc(a.weapon)}</div><p>${esc(a.effect)}</p><a href="${esc(a.source)}" target="_blank" rel="noopener">View source ↗</a> · <button data-delete-attachment="${esc(a.id)}">Delete</button></article>`).join(''):'<div class="empty">No attachments saved yet. Add attachment details and their source.</div>';
+}
+
+function renderHistory(){
+  let q=$('historySearch').value.toLowerCase(),arr=entries.filter(x=>(`${x.title} ${x.description}`).toLowerCase().includes(q));
+  $('historyList').innerHTML=arr.length?arr.map(x=>`<article class="item"><div class="small">${esc(x.date||'Date unavailable')}</div><h3>${esc(x.title)}</h3><p>${esc(x.description||'')}</p><a href="${esc(x.link||'#')}" target="_blank" rel="noopener">Original report ↗</a></article>`).join(''):'<div class="empty">No history matches.</div>';
+}
+
+async function load(notifyNew=false){
+  $('status').textContent='● CHECKING';
+  try{
+    let r=await fetch(DATA_URL+'?t='+Date.now(),{cache:'no-store'});
+    if(!r.ok)throw Error('Feed not published yet');
+    let d=await r.json(),fresh=Array.isArray(d.items)?d.items:[],newOnes=fresh.filter(x=>!known.has(x.id)&&weaponRelated(x));
+    if(notifyNew&&known.size&&'Notification'in window&&Notification.permission==='granted'){
+      newOnes.filter(x=>$('alertWeapons').checked).slice(0,3).forEach(x=>new Notification('CODM weapon report detected',{body:x.title,icon:'icon.svg'}));
+    }
+    entries=fresh;known=new Set(fresh.map(x=>x.id));
+    $('checked').textContent=d.checked_at?new Date(d.checked_at).toLocaleString():'—';
+    $('status').textContent='● FEED ONLINE';renderFeed();renderHistory();
+  }catch(e){$('status').textContent='● FEED UNAVAILABLE';$('feed').innerHTML='<div class="empty">Could not load feed. Publish the site and run the GitHub Actions feed workflow.</div>'}
+}
+
+function switchTab(id){
+  document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('hidden',x.id!==id));
+  document.querySelectorAll('.nav button').forEach(x=>x.classList.toggle('active',x.dataset.tab===id));
+  if(id==='weapons')renderWeapons();if(id==='compare')renderCompare();if(id==='rankings')renderRankings();if(id==='attachments')renderAttachments();if(id==='history')renderHistory();
+}
+
+document.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>switchTab(b.dataset.tab));
+$('refresh').onclick=()=>load(true);$('search').oninput=renderFeed;$('kind').onchange=renderFeed;$('sort').onchange=renderFeed;
+$('weaponSearch').oninput=renderWeapons;$('weaponMode').onchange=renderWeapons;$('weaponType').onchange=renderWeapons;
+$('compareA').onchange=showComparison;$('compareB').onchange=showComparison;$('historySearch').oninput=renderHistory;
+
+$('addWeapon').onclick=()=>$('weaponDialog').showModal();
+$('weaponForm').onsubmit=e=>{
+  e.preventDefault();let f=new FormData(e.target),w=Object.fromEntries(f.entries());w.id='manual-'+crypto.randomUUID();
+  stats.concat(['score']).forEach(k=>{w[k]=w[k]===''?null:Number(w[k])});
+  w.databaseRecord=false;manualWeapons.push(w);save();$('weaponDialog').close();e.target.reset();
+};
+$('addAttachment').onclick=()=>$('attachmentDialog').showModal();
+$('attachmentForm').onsubmit=e=>{
+  e.preventDefault();let a=Object.fromEntries(new FormData(e.target).entries());a.id=crypto.randomUUID();attachments.push(a);save();$('attachmentDialog').close();e.target.reset();
+};
+document.addEventListener('click',e=>{
+  let w=e.target.dataset.deleteWeapon,a=e.target.dataset.deleteAttachment;
+  if(w){manualWeapons=manualWeapons.filter(x=>x.id!==w);save()}
+  if(a){attachments=attachments.filter(x=>x.id!==a);save()}
+});
+$('notify').onclick=async()=>{
+  if(!('Notification'in window)){$('notifyState').textContent='This browser does not support notifications.';return}
+  let p=await Notification.requestPermission();
+  $('notifyState').textContent=p==='granted'?'Notifications enabled for new feed matches while this site is running.':'Notification permission was not granted.';
+};
+
+try{
+  manualWeapons=JSON.parse(localStorage.getItem('codmManualWeapons')||'null');
+  if(!Array.isArray(manualWeapons)){
+    manualWeapons=JSON.parse(localStorage.getItem('codmWeapons')||'[]');
+    localStorage.setItem('codmManualWeapons',JSON.stringify(manualWeapons));
+  }
+  attachments=JSON.parse(localStorage.getItem('codmAttachments')||'[]');
+}catch(e){manualWeapons=[];attachments=[]}
+
+renderAttachments();
+loadWeapons();
+load();
+if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+setInterval(()=>load(true),30*60*1000);
 </script></body></html>
