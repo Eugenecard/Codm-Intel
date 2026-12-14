@@ -1,594 +1,1299 @@
-
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "game": "Call of Duty: Mobile",
   "mode": "Multiplayer",
   "season": "Season 11",
+  "stat_systems": {
+    "rating_bars": "In-game weapon rating scale",
+    "combat_stats": "Measured combat performance"
+  },
   "weapons": [
     {
       "name": "M4",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": 45,
-      "fireRate": 60,
-      "range": 45,
-      "accuracy": 70,
-      "mobility": 60,
-      "control": null,
+      "rating_bars": {
+        "damage": 45,
+        "fire_rate": 60,
+        "accuracy": 70,
+        "mobility": 60,
+        "range": 45
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "official_stats",
-      "source": "https://main.codm.garena.co.id/guide/weapons/",
-      "stat_source": "Garena"
+      "verified": {
+        "name": true,
+        "rating_bars": true,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": "https://main.codm.garena.co.id/guide/weapons/",
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "AK117",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": 50,
-      "fireRate": 70,
-      "range": 45,
-      "accuracy": 55,
-      "mobility": 60,
-      "control": null,
+      "rating_bars": {
+        "damage": 50,
+        "fire_rate": 70,
+        "accuracy": 55,
+        "mobility": 60,
+        "range": 45
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "official_stats",
-      "source": "https://main.codm.garena.co.id/guide/weapons/",
-      "stat_source": "Garena"
+      "verified": {
+        "name": true,
+        "rating_bars": true,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": "https://main.codm.garena.co.id/guide/weapons/",
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "AK-47",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": 70,
-      "fireRate": 55,
-      "range": 65,
-      "accuracy": 45,
-      "mobility": 60,
-      "control": null,
+      "rating_bars": {
+        "damage": 70,
+        "fire_rate": 55,
+        "accuracy": 45,
+        "mobility": 60,
+        "range": 65
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "official_stats",
-      "source": "https://main.codm.garena.co.id/guide/weapons/",
-      "stat_source": "Garena"
+      "verified": {
+        "name": true,
+        "rating_bars": true,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": "https://main.codm.garena.co.id/guide/weapons/",
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "Type 25",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": 55,
-      "fireRate": 70,
-      "range": 40,
-      "accuracy": 45,
-      "mobility": 60,
-      "control": null,
+      "rating_bars": {
+        "damage": 55,
+        "fire_rate": 70,
+        "accuracy": 45,
+        "mobility": 60,
+        "range": 40
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "official_stats",
-      "source": "https://main.codm.garena.co.id/guide/weapons/",
-      "stat_source": "Garena"
+      "verified": {
+        "name": true,
+        "rating_bars": true,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": "https://main.codm.garena.co.id/guide/weapons/",
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "ASM10",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": 60,
-      "fireRate": 55,
-      "range": 55,
-      "accuracy": 50,
-      "mobility": 55,
-      "control": null,
+      "rating_bars": {
+        "damage": 60,
+        "fire_rate": 55,
+        "accuracy": 50,
+        "mobility": 55,
+        "range": 55
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "official_stats",
-      "source": "https://main.codm.garena.co.id/guide/weapons/",
-      "stat_source": "Garena"
+      "verified": {
+        "name": true,
+        "rating_bars": true,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": "https://main.codm.garena.co.id/guide/weapons/",
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "M16",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "BK57",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "LK24",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "ICR-1",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "Man-O-War",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "HBRa3",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "KN-44",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "HVK-30",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "DR-H",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "FR.556",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "Peacekeeper MK2",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "CR-56 AMAX",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "AS VAL",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "M13",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "Swordfish",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "Kilo 141",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "Oden",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "Krig 6",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "Maddox",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "FFAR 1",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "Grau 5.56",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "Type 19",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "BP50",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "Groza",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "EM2",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "RAM-7",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "BAL-27",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "LAG 53",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "Vargo-S",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "XM4",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "Lachmann-556",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "Cronen Squall",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "ISO Hemlock",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     },
     {
       "name": "Grav",
       "type": "Assault Rifle",
       "mode": "Multiplayer",
-      "damage": null,
-      "fireRate": null,
-      "range": null,
-      "accuracy": null,
-      "mobility": null,
-      "control": null,
+      "rating_bars": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "mobility": null,
+        "range": null
+      },
+      "combat_stats": {
+        "damage_head": null,
+        "damage_chest": null,
+        "damage_arms": null,
+        "damage_legs": null,
+        "fire_rate_rpm": null,
+        "range_meters": null,
+        "headshot_multiplier": null,
+        "recoil_vertical": null,
+        "recoil_horizontal": null
+      },
       "score": null,
-      "verified": "name_only",
-      "source": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list",
-      "stat_source": null
+      "verified": {
+        "name": true,
+        "rating_bars": false,
+        "combat_stats": false
+      },
+      "sources": {
+        "rating_bars": null,
+        "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      }
     }
   ]
 }
