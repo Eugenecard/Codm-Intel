@@ -34,11 +34,20 @@
       "verified": {
         "name": true,
         "rating_bars": true,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": true
       },
       "sources": {
         "rating_bars": "https://main.codm.garena.co.id/guide/weapons/",
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": 24,
+        "fire_rate": 68,
+        "accuracy": 59,
+        "source": "https://zilliongamer.com/call-of-duty-mobile/page/weapons",
+        "source_updated": "2026-12-12",
+        "note": "Published weapon-stat values; fire_rate is the source's scale, not RPM."
       }
     },
     {
@@ -67,11 +76,20 @@
       "verified": {
         "name": true,
         "rating_bars": true,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": true
       },
       "sources": {
         "rating_bars": "https://main.codm.garena.co.id/guide/weapons/",
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": 25,
+        "fire_rate": 77,
+        "accuracy": 62,
+        "source": "https://zilliongamer.com/call-of-duty-mobile/page/weapons",
+        "source_updated": "2026-12-12",
+        "note": "Published weapon-stat values; fire_rate is the source's scale, not RPM."
       }
     },
     {
@@ -100,11 +118,20 @@
       "verified": {
         "name": true,
         "rating_bars": true,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": true
       },
       "sources": {
         "rating_bars": "https://main.codm.garena.co.id/guide/weapons/",
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": 33,
+        "fire_rate": 55,
+        "accuracy": 67,
+        "source": "https://zilliongamer.com/call-of-duty-mobile/page/weapons",
+        "source_updated": "2026-12-12",
+        "note": "Published weapon-stat values; fire_rate is the source's scale, not RPM."
       }
     },
     {
@@ -133,11 +160,20 @@
       "verified": {
         "name": true,
         "rating_bars": true,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": true
       },
       "sources": {
         "rating_bars": "https://main.codm.garena.co.id/guide/weapons/",
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": 24,
+        "fire_rate": 86,
+        "accuracy": 49,
+        "source": "https://zilliongamer.com/call-of-duty-mobile/page/weapons",
+        "source_updated": "2026-12-12",
+        "note": "Published weapon-stat values; fire_rate is the source's scale, not RPM."
       }
     },
     {
@@ -166,11 +202,20 @@
       "verified": {
         "name": true,
         "rating_bars": true,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": true
       },
       "sources": {
         "rating_bars": "https://main.codm.garena.co.id/guide/weapons/",
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": 34,
+        "fire_rate": 55,
+        "accuracy": 72,
+        "source": "https://zilliongamer.com/call-of-duty-mobile/page/weapons",
+        "source_updated": "2026-12-12",
+        "note": "Published weapon-stat values; fire_rate is the source's scale, not RPM."
       }
     },
     {
@@ -199,11 +244,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": true
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": 30,
+        "fire_rate": 48,
+        "accuracy": 81,
+        "source": "https://zilliongamer.com/call-of-duty-mobile/page/weapons",
+        "source_updated": "2026-12-12",
+        "note": "Published weapon-stat values; fire_rate is the source's scale, not RPM."
       }
     },
     {
@@ -232,11 +286,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": true
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": 27,
+        "fire_rate": 66,
+        "accuracy": 57,
+        "source": "https://zilliongamer.com/call-of-duty-mobile/page/weapons",
+        "source_updated": "2026-12-12",
+        "note": "Published weapon-stat values; fire_rate is the source's scale, not RPM."
       }
     },
     {
@@ -265,11 +328,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": true
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": 26,
+        "fire_rate": 63,
+        "accuracy": 61,
+        "source": "https://zilliongamer.com/call-of-duty-mobile/page/weapons",
+        "source_updated": "2026-12-12",
+        "note": "Published weapon-stat values; fire_rate is the source's scale, not RPM."
       }
     },
     {
@@ -298,11 +370,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": true
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": 26,
+        "fire_rate": 60,
+        "accuracy": 69,
+        "source": "https://zilliongamer.com/call-of-duty-mobile/page/weapons",
+        "source_updated": "2026-12-12",
+        "note": "Published weapon-stat values; fire_rate is the source's scale, not RPM."
       }
     },
     {
@@ -331,11 +412,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": true
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": 37,
+        "fire_rate": 50,
+        "accuracy": 69,
+        "source": "https://zilliongamer.com/call-of-duty-mobile/page/weapons",
+        "source_updated": "2026-12-12",
+        "note": "Published weapon-stat values; fire_rate is the source's scale, not RPM."
       }
     },
     {
@@ -364,11 +454,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": true
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": 26,
+        "fire_rate": 70,
+        "accuracy": 55,
+        "source": "https://zilliongamer.com/call-of-duty-mobile/page/weapons",
+        "source_updated": "2026-12-12",
+        "note": "Published weapon-stat values; fire_rate is the source's scale, not RPM."
       }
     },
     {
@@ -397,11 +496,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": true
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": 26,
+        "fire_rate": 63,
+        "accuracy": 55,
+        "source": "https://zilliongamer.com/call-of-duty-mobile/page/weapons",
+        "source_updated": "2026-12-12",
+        "note": "Published weapon-stat values; fire_rate is the source's scale, not RPM."
       }
     },
     {
@@ -430,11 +538,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": true
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": 23,
+        "fire_rate": 71,
+        "accuracy": 55,
+        "source": "https://zilliongamer.com/call-of-duty-mobile/page/weapons",
+        "source_updated": "2026-12-12",
+        "note": "Published weapon-stat values; fire_rate is the source's scale, not RPM."
       }
     },
     {
@@ -463,11 +580,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": true
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": 32,
+        "fire_rate": 57,
+        "accuracy": 63,
+        "source": "https://zilliongamer.com/call-of-duty-mobile/page/weapons",
+        "source_updated": "2026-12-12",
+        "note": "Published weapon-stat values; fire_rate is the source's scale, not RPM."
       }
     },
     {
@@ -496,11 +622,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": true
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": 25,
+        "fire_rate": 67,
+        "accuracy": 86,
+        "source": "https://zilliongamer.com/call-of-duty-mobile/page/weapons",
+        "source_updated": "2026-12-12",
+        "note": "Published weapon-stat values; fire_rate is the source's scale, not RPM."
       }
     },
     {
@@ -529,11 +664,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": true
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": 26,
+        "fire_rate": 65,
+        "accuracy": 58,
+        "source": "https://zilliongamer.com/call-of-duty-mobile/page/weapons",
+        "source_updated": "2026-12-12",
+        "note": "Published weapon-stat values; fire_rate is the source's scale, not RPM."
       }
     },
     {
@@ -562,11 +706,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": true
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": 25,
+        "fire_rate": 71,
+        "accuracy": 50,
+        "source": "https://zilliongamer.com/call-of-duty-mobile/page/weapons",
+        "source_updated": "2026-12-12",
+        "note": "Published weapon-stat values; fire_rate is the source's scale, not RPM."
       }
     },
     {
@@ -595,11 +748,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": true
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": 28,
+        "fire_rate": 80,
+        "accuracy": 44,
+        "source": "https://zilliongamer.com/call-of-duty-mobile/page/weapons",
+        "source_updated": "2026-12-12",
+        "note": "Published weapon-stat values; fire_rate is the source's scale, not RPM."
       }
     },
     {
@@ -628,11 +790,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": true
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": 24,
+        "fire_rate": 88,
+        "accuracy": 56,
+        "source": "https://zilliongamer.com/call-of-duty-mobile/page/weapons",
+        "source_updated": "2026-12-12",
+        "note": "Published weapon-stat values; fire_rate is the source's scale, not RPM."
       }
     },
     {
@@ -661,11 +832,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": true
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": 24,
+        "fire_rate": 88,
+        "accuracy": 56,
+        "source": "https://zilliongamer.com/call-of-duty-mobile/page/weapons",
+        "source_updated": "2026-12-12",
+        "note": "Published weapon-stat values; fire_rate is the source's scale, not RPM."
       }
     },
     {
@@ -694,11 +874,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": false
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "source": null,
+        "source_updated": null,
+        "note": "No matching published value added yet."
       }
     },
     {
@@ -727,11 +916,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": false
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "source": null,
+        "source_updated": null,
+        "note": "No matching published value added yet."
       }
     },
     {
@@ -760,11 +958,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": false
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "source": null,
+        "source_updated": null,
+        "note": "No matching published value added yet."
       }
     },
     {
@@ -793,11 +1000,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": false
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "source": null,
+        "source_updated": null,
+        "note": "No matching published value added yet."
       }
     },
     {
@@ -826,11 +1042,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": false
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "source": null,
+        "source_updated": null,
+        "note": "No matching published value added yet."
       }
     },
     {
@@ -859,11 +1084,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": false
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "source": null,
+        "source_updated": null,
+        "note": "No matching published value added yet."
       }
     },
     {
@@ -892,11 +1126,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": false
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "source": null,
+        "source_updated": null,
+        "note": "No matching published value added yet."
       }
     },
     {
@@ -925,11 +1168,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": false
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "source": null,
+        "source_updated": null,
+        "note": "No matching published value added yet."
       }
     },
     {
@@ -958,11 +1210,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": false
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "source": null,
+        "source_updated": null,
+        "note": "No matching published value added yet."
       }
     },
     {
@@ -991,11 +1252,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": false
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "source": null,
+        "source_updated": null,
+        "note": "No matching published value added yet."
       }
     },
     {
@@ -1024,11 +1294,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": false
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "source": null,
+        "source_updated": null,
+        "note": "No matching published value added yet."
       }
     },
     {
@@ -1057,11 +1336,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": false
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "source": null,
+        "source_updated": null,
+        "note": "No matching published value added yet."
       }
     },
     {
@@ -1090,11 +1378,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": false
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "source": null,
+        "source_updated": null,
+        "note": "No matching published value added yet."
       }
     },
     {
@@ -1123,11 +1420,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": false
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "source": null,
+        "source_updated": null,
+        "note": "No matching published value added yet."
       }
     },
     {
@@ -1156,11 +1462,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": false
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "source": null,
+        "source_updated": null,
+        "note": "No matching published value added yet."
       }
     },
     {
@@ -1189,11 +1504,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": false
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "source": null,
+        "source_updated": null,
+        "note": "No matching published value added yet."
       }
     },
     {
@@ -1222,11 +1546,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": false
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "source": null,
+        "source_updated": null,
+        "note": "No matching published value added yet."
       }
     },
     {
@@ -1255,11 +1588,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": false
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "source": null,
+        "source_updated": null,
+        "note": "No matching published value added yet."
       }
     },
     {
@@ -1288,11 +1630,20 @@
       "verified": {
         "name": true,
         "rating_bars": false,
-        "combat_stats": false
+        "combat_stats": false,
+        "published_stats": false
       },
       "sources": {
         "rating_bars": null,
         "weapon_roster": "https://zilliongamer.com/call-of-duty-mobile/c/weapon-list/call-of-duty-mobile-assault-rifle-weapon-list"
+      },
+      "published_stats": {
+        "damage": null,
+        "fire_rate": null,
+        "accuracy": null,
+        "source": null,
+        "source_updated": null,
+        "note": "No matching published value added yet."
       }
     }
   ]
