@@ -93,7 +93,7 @@ function renderWeapons(){
   let arr=weapons.filter(w=>(w.name||'').toLowerCase().includes(q)&&(mode==='all'||w.mode===mode||w.mode==='Both')&&(type==='all'||w.type===type));
   $('weaponCount').textContent=weapons.length;
   $('weaponGrid').innerHTML=arr.length?arr.map(w=>{
-    const bars=w.ratingBars||{},combat=w.combatStats||{};
+    const bars=w.ratingBars||{},combat=w.combatStats||{},published=w.published_stats||{};
     const verifiedBars=w.verified?.rating_bars===true;
     const isManual=!w.databaseRecord;
     const ratingRows=['damage','fireRate','range','accuracy','mobility'].map(k=>{
@@ -102,9 +102,10 @@ function renderWeapons(){
       return `<div class="metric"><span>${label}</span><b>${esc(value)}</b></div>`;
     }).join('');
     const combatRows=[['Chest damage',combat.damage_chest],['Fire rate (RPM)',combat.fire_rate_rpm],['Range (m)',combat.range_meters]].filter(([,v])=>v!==null&&v!==undefined).map(([label,value])=>`<div class="metric"><span>${label}</span><b>${esc(value)}</b></div>`).join('');
+    const publishedRows=[['Damage (source stat)',published.damage],['Fire rate (source scale)',published.fire_rate],['Accuracy (source stat)',published.accuracy]].filter(([,v])=>v!==null&&v!==undefined).map(([label,value])=>`<div class="metric"><span>${label}</span><b>${esc(value)}</b></div>`).join('');
     const manualRows=isManual?stats.map(k=>`<div class="metric"><span>${({damage:'Damage',fireRate:'Fire rate (RPM)',range:'Range (m)',accuracy:'Accuracy',mobility:'Mobility'})[k]}</span><b>${esc(fmt(w[k]))}</b></div>`).join(''):'';
-    const verification=isManual?(w.verified==='verified'?'MANUAL · VERIFIED':'MANUAL · UNVERIFIED'):(verifiedBars?'RATING BARS VERIFIED':'NAME ONLY');
-    return `<article class="weapon-card"><div class="row"><span class="pill">${esc(w.type||'Class unknown')}</span><span class="tag ${verifiedBars||(isManual&&w.verified==='verified')?'change':'unknown'}">${verification}</span></div><h3>${esc(w.name)}</h3><div class="small">${esc(w.mode||'Mode unknown')}</div>${ratingRows?'<p class="small">IN-GAME RATING BARS (not combat measurements)</p>'+ratingRows:''}${combatRows?'<p class="small">COMBAT STATISTICS</p>'+combatRows:''}${manualRows}${!ratingRows&&!combatRows&&!manualRows?'<div class="metric"><span>Statistics</span><b>Not yet verified</b></div>':''}<div class="source-note">${w.source?`<a href="${esc(w.source)}" target="_blank" rel="noopener">View source ↗</a>`:'No source link available'} ${isManual?` · <button data-delete-weapon="${esc(w.id)}">Delete</button>`:' · <span class="pill">DATABASE RECORD</span>'}</div></article>`;
+    const verification=isManual?(w.verified==='verified'?'MANUAL · VERIFIED':'MANUAL · UNVERIFIED'):(verifiedBars?'RATING BARS VERIFIED':(w.verified?.published_stats===true?'SOURCE STATS ADDED':'NAME ONLY'));
+    return `<article class="weapon-card"><div class="row"><span class="pill">${esc(w.type||'Class unknown')}</span><span class="tag ${verifiedBars||(isManual&&w.verified==='verified')?'change':'unknown'}">${verification}</span></div><h3>${esc(w.name)}</h3><div class="small">${esc(w.mode||'Mode unknown')}</div>${ratingRows?'<p class="small">IN-GAME RATING BARS (not combat measurements)</p>'+ratingRows:''}${combatRows?'<p class="small">COMBAT STATISTICS</p>'+combatRows:''}${publishedRows?'<p class="small">PUBLISHED WEAPON STATS · SOURCE SCALE</p>'+publishedRows:''}${manualRows}${!ratingRows&&!combatRows&&!publishedRows&&!manualRows?'<div class="metric"><span>Statistics</span><b>Not yet verified</b></div>':''}<div class="source-note">${w.source?`<a href="${esc(w.source)}" target="_blank" rel="noopener">View source ↗</a>`:'No source link available'} ${isManual?` · <button data-delete-weapon="${esc(w.id)}">Delete</button>`:' · <span class="pill">DATABASE RECORD</span>'}</div></article>`;
   }).join(''):'<div class="empty">No matching weapon records found.</div>';
 }
 
@@ -124,6 +125,7 @@ function showComparison(){
   const rows=[['Class',a.type,b.type],['Mode',a.mode,b.mode]];
   ['damage','fireRate','range','accuracy','mobility'].forEach(k=>rows.push([({damage:'Damage rating bar',fireRate:'Fire-rate rating bar',range:'Range rating bar',accuracy:'Accuracy rating bar',mobility:'Mobility rating bar'})[k],ratingValue(a.ratingBars,k),ratingValue(b.ratingBars,k)]));
   rows.push(['Combat damage (chest)',a.combatStats?.damage_chest,b.combatStats?.damage_chest],['Combat fire rate (RPM)',a.combatStats?.fire_rate_rpm,b.combatStats?.fire_rate_rpm],['Combat range (m)',a.combatStats?.range_meters,b.combatStats?.range_meters]);
+  rows.push(['Published damage (source stat)',a.published_stats?.damage,b.published_stats?.damage],['Published fire rate (source scale)',a.published_stats?.fire_rate,b.published_stats?.fire_rate],['Published accuracy (source stat)',a.published_stats?.accuracy,b.published_stats?.accuracy]);
   $('comparison').innerHTML=`<div class="table-wrap"><table><thead><tr><th>STAT</th><th>${esc(a.name)}</th><th>${esc(b.name)}</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(fmt(r[1]))}</td><td>${esc(fmt(r[2]))}</td></tr>`).join('')}</tbody></table></div><p class="source-note">Rating bars and combat measurements are shown separately. A dash means no value is available.</p>`;
 }
 
