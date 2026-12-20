@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T12:15:35.740367+00:00",
+  "checked_at": "2026-12-20T17:23:04.234655+00:00",
   "items": [
     {
       "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42dEJzSmo0VXAycFlSam4yVlEzTnlDN29LTk1HOTQ2YmFxcEhWdXpWbkNsaVhzQ2ZsaU44T0dKNk5CZ2pRODMzTUJiOWRta3I3SDNrQXdZTlBTbGRRMFdvS2kyY2VWVm9pWVRxd2hRa0FRN0Vf?oc=5",
@@ -474,14 +474,6 @@
       "source": "Google News RSS - CODM discovery lead"
     },
     {
-      "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DQXlyOW5FdFI0X3NlaFlLTzRLSEkwSFNpQy1ZcDF3WkxlUU1jenB4RzdVNE5VaEpCRllZY1ZNc1ZTaFFHZklta3JEemhIZ1k2MVhMcF9oVG1MUDZOYnRqZDFnUm9MaFQ0Zzl0VGFxUUVGbDc3U0lYa0RFUU5DSUU?oc=5",
-      "title": "Call of Duty Mobile will celebrate its 6th anniversary with Season 11 featuring DMZ Recon - Pocket Gamer",
-      "description": "Call of Duty Mobile will celebrate its 6th anniversary with Season 11 featuring DMZ Recon Pocket Gamer",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DQXlyOW5FdFI0X3NlaFlLTzRLSEkwSFNpQy1ZcDF3WkxlUU1jenB4RzdVNE5VaEpCRllZY1ZNc1ZTaFFHZklta3JEemhIZ1k2MVhMcF9oVG1MUDZOYnRqZDFnUm9MaFQ0Zzl0VGFxUUVGbDc3U0lYa0RFUU5DSUU?oc=5",
-      "date": "2025-12-04T08:00:00+00:00",
-      "source": "Google News RSS - CODM discovery lead"
-    },
-    {
       "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS3RPck9tcVJBU2ZGY2dRWnFzeGpDM3EzLTNsMEJvbDk3R3I1MmNjZWRwN0REaDdLTWpYSEpmT0hkbTZtbDMxSGkzaFBlbHl4WnpCcVVXZFBfSmpvV0czTHNHemgyMGFMdXNUSmxicEZQX3pEeTU2ejhQdVE3Q2oxTU5pMzJHYmQ1ZTRjZ1dRaEJSX0VJTWswSXF1QW9EbW5vQjhhM3pNYmRPbTBXbXhxY2FYM1I2RFhX?oc=5",
       "title": "Five reasons Call of Duty: Mobile's Season 11 is the game's most ambitious update this year - Neowin",
       "description": "Five reasons Call of Duty: Mobile's Season 11 is the game's most ambitious update this year Neowin",
@@ -663,6 +655,14 @@
       "description": "COD Mobile Season 9 (2024) Weapon Balance adjustments are out, Check now InsideSport",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYjVZNTRmd0F3ZVhSb2lqNmRWSHdCSUllYzZ3bFc4NTdfUEtDbFBjMngtdTlzTl9zY3p5MTBwbWh4WmwzVXhIcTVRRWtiLU5yU3E4MGRqY05vTWtZWDZmUUdVLVRPam5DaTE2UlUwUUQwWXRnM2MybWp2TTlMa2lNS2I3YkszcERKOWU4dlVIM1J0UGdvbGw4cmFyRUtoVXdqemlUSE9vQjJIUGs3Y193?oc=5",
       "date": "2024-09-30T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84dzBESTF1TUd2SGtlcXlLTE00V3VXZ0RHRnZIWUpjVnBwWDFNeWtLZUVmejcwOXFsLUpWdnhrS1QxWlhkWnVJRVNyZHhvYzhmRUNod1FSVjFpQ21GT0hjSllEX3pRRWhZ?oc=5",
+      "title": "Call of Duty: Mobile lets you battle hordes of the undead in Season 9 - Orbital Raiders - Pocket Gamer",
+      "description": "Call of Duty: Mobile lets you battle hordes of the undead in Season 9 - Orbital Raiders Pocket Gamer",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84dzBESTF1TUd2SGtlcXlLTE00V3VXZ0RHRnZIWUpjVnBwWDFNeWtLZUVmejcwOXFsLUpWdnhrS1QxWlhkWnVJRVNyZHhvYzhmRUNod1FSVjFpQ21GT0hjSllEX3pRRWhZ?oc=5",
+      "date": "2024-09-26T07:00:00+00:00",
       "source": "Google News RSS - CODM discovery lead"
     },
     {
@@ -1006,7 +1006,7 @@
       "title": "CoD Mobile Season 7 New Vision City patch notes: Ghost in the Shell collab, X9 SMG, more - Dexerto",
       "description": "CoD Mobile Season 7 New Vision City patch notes: Ghost in the Shell collab, X9 SMG, more Dexerto",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YUnJUME0yR1lJTk5jNHZHRTY0NTFNRERnRU45VUlXZ2FXQjNpbWtlcjlXMHdTQllnaUJFZGIxYkZuN1dLNWtGNkQxS1dPSEF2TzR4eVZJOUdsZEh3YU5xaGlyVmVaS3FoTmRLZGZwSHRDbkZ6U09LdkpR?oc=5",
-      "date": "2022-08-04T07:00:00+00:00",
+      "date": "2022-08-03T07:00:00+00:00",
       "source": "Google News RSS - CODM discovery lead"
     },
     {
