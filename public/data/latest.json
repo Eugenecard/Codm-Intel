@@ -1,4 +1,1205 @@
 {
-  "checked_at": "2026-12-31T19:51:29.991517+00:00",
-  "items": []
+  "checked_at": "2027-01-01T06:53:35.928627+00:00",
+  "items": [
+    {
+      "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42dEJzSmo0VXAycFlSam4yVlEzTnlDN29LTk1HOTQ2YmFxcEhWdXpWbkNsaVhzQ2ZsaU44T0dKNk5CZ2pRODMzTUJiOWRta3I3SDNrQXdZTlBTbGRRMFdvS2kyY2VWVm9pWVRxd2hRa0FRN0Vf?oc=5",
+      "title": "CoD Mobile ranks in order: All CODM ranks, points and resets - Esports.gg",
+      "description": "CoD Mobile ranks in order: All CODM ranks, points and resets Esports.gg",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42dEJzSmo0VXAycFlSam4yVlEzTnlDN29LTk1HOTQ2YmFxcEhWdXpWbkNsaVhzQ2ZsaU44T0dKNk5CZ2pRODMzTUJiOWRta3I3SDNrQXdZTlBTbGRRMFdvS2kyY2VWVm9pWVRxd2hRa0FRN0Vf?oc=5",
+      "date": "2026-12-14T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXMlRCYVpWQmd6TEZIX1lPUDlrNkEyd1hDdWpHVk5QWVVPeUFtMW8zb19ENFFYbFBvaXpEQ2xHMmJRY3lIVThnZm1hamxuQkxrbmJtbUNUNElaejY1SzdqQ2c3Z3ZFX0JZdGVCeFgyTjU4OHVt?oc=5",
+      "title": "COD Mobile Season 11: Release Time, Fallout & Battle Pass - Everything Edinburgh",
+      "description": "COD Mobile Season 11: Release Time, Fallout & Battle Pass Everything Edinburgh",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXMlRCYVpWQmd6TEZIX1lPUDlrNkEyd1hDdWpHVk5QWVVPeUFtMW8zb19ENFFYbFBvaXpEQ2xHMmJRY3lIVThnZm1hamxuQkxrbmJtbUNUNElaejY1SzdqQ2c3Z3ZFX0JZdGVCeFgyTjU4OHVt?oc=5",
+      "date": "2026-12-08T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZFhzcHdEamhqbEVPLUFaZHFqUmw1NXF0ZFRkQjcwV0RxUUJWdk9DM2MxeHliNjNqZ1YtVjdrYUFUS0NNSmJYbm81VmlXZHl2UlM4eXY5UGFYZXBvR3JUQlRsckswRWxiZ0VGWEE3bTdDTXQ4QWlTX0V0N1dHU1Jfa1JQdzNJNHMxUjAtTkgxNA?oc=5",
+      "title": "Call of Duty: Mobile CP Prices and Official Top-Up Routes - destroy all fanboys!",
+      "description": "Call of Duty: Mobile CP Prices and Official Top-Up Routes destroy all fanboys!",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZFhzcHdEamhqbEVPLUFaZHFqUmw1NXF0ZFRkQjcwV0RxUUJWdk9DM2MxeHliNjNqZ1YtVjdrYUFUS0NNSmJYbm81VmlXZHl2UlM4eXY5UGFYZXBvR3JUQlRsckswRWxiZ0VGWEE3bTdDTXQ4QWlTX0V0N1dHU1Jfa1JQdzNJNHMxUjAtTkgxNA?oc=5",
+      "date": "2026-12-04T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMFk3OFNCR1pjb1c3UzNtNmpKbDh5cF9oODdrbGdHNUtqWk1LMmJRU3JDTUdaNTVHcjV2QnY4eDJTYkdVYUVZZzlSSGRydERkeVlMQXpEdXl6RWtYRi1ESE1laEtTdlBnaTlFdGI1aUVtLU1WbUMwM3pkZF84RnFwbHk3QUlkVDR4UkJyWVhUQQ?oc=5",
+      "title": "Introducing Call of Duty: Mobile Season 11 — Winter Wasteland - Call of Duty® | Best-Selling Video Game Franchise",
+      "description": "Introducing Call of Duty: Mobile Season 11 — Winter Wasteland Call of Duty® | Best-Selling Video Game Franchise",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMFk3OFNCR1pjb1c3UzNtNmpKbDh5cF9oODdrbGdHNUtqWk1LMmJRU3JDTUdaNTVHcjV2QnY4eDJTYkdVYUVZZzlSSGRydERkeVlMQXpEdXl6RWtYRi1ESE1laEtTdlBnaTlFdGI1aUVtLU1WbUMwM3pkZF84RnFwbHk3QUlkVDR4UkJyWVhUQQ?oc=5",
+      "date": "2026-12-03T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOanctNzFWRExVY0kzTnJKUkJBbXQ0RXhidHJJNmg5aWVIWVFWbXl1TkY0ZXhMYkFFd0hzaW96RHAtVkg0WmtQbHhkaURjMGpUMEg0WktsbEJOSGdXcVB6OXItRy1USTk4aEU0cjBxUTR0dTRiN0pLeEdxVHAtM2FjMjZnN0pKQVVTZFYzaDlB?oc=5",
+      "title": "COD Mobile Season 11 Balance Changes 2026: List of All Buffs and Nerfs - Sportsdunia",
+      "description": "COD Mobile Season 11 Balance Changes 2026: List of All Buffs and Nerfs Sportsdunia",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOanctNzFWRExVY0kzTnJKUkJBbXQ0RXhidHJJNmg5aWVIWVFWbXl1TkY0ZXhMYkFFd0hzaW96RHAtVkg0WmtQbHhkaURjMGpUMEg0WktsbEJOSGdXcVB6OXItRy1USTk4aEU0cjBxUTR0dTRiN0pLeEdxVHAtM2FjMjZnN0pKQVVTZFYzaDlB?oc=5",
+      "date": "2026-12-02T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWXlaWWlLMHVvQTBxZmNHU3BYb1JTeXRkNkptRnRkQm9IWUk5bUJCcUdtV0tFcVYwM3Z0bGZnUi1zOWUydHNDalRjSjQ1SktzTFRIX0sxMWlEQ3NWVDN6UlNpeHc3VEVta0JfaGRseUR3OEZaWXVQUjZRNFFHaE9YLTFiOA?oc=5",
+      "title": "Call of Duty Mobile's Verdansk update brings the iconic map back to mobile - Pocket Gamer",
+      "description": "Call of Duty Mobile's Verdansk update brings the iconic map back to mobile Pocket Gamer",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWXlaWWlLMHVvQTBxZmNHU3BYb1JTeXRkNkptRnRkQm9IWUk5bUJCcUdtV0tFcVYwM3Z0bGZnUi1zOWUydHNDalRjSjQ1SktzTFRIX0sxMWlEQ3NWVDN6UlNpeHc3VEVta0JfaGRseUR3OEZaWXVQUjZRNFFHaE9YLTFiOA?oc=5",
+      "date": "2026-12-01T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUDJlVWZFWW5Tc3gwZFlUaTFNN3lNeDRhY0tnRkZXVmM0YmQzM0RkUFp5c1pocFlaMGIwUG1OVk5VVG8yclRkdUdLY2VBT2IzTlZtQXRZWW9iQ0huQjMwU3pCNmxuSW03b3hoczkzanduSkV3SWJoMXhvUU5sUXNUbm80cDFGQ0FIeFJPbk5WSQ?oc=5",
+      "title": "CoD Mobile Season 11: Static-HV and Nail Gun Nerfed - destroy all fanboys!",
+      "description": "CoD Mobile Season 11: Static-HV and Nail Gun Nerfed destroy all fanboys!",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUDJlVWZFWW5Tc3gwZFlUaTFNN3lNeDRhY0tnRkZXVmM0YmQzM0RkUFp5c1pocFlaMGIwUG1OVk5VVG8yclRkdUdLY2VBT2IzTlZtQXRZWW9iQ0huQjMwU3pCNmxuSW03b3hoczkzanduSkV3SWJoMXhvUU5sUXNUbm80cDFGQ0FIeFJPbk5WSQ?oc=5",
+      "date": "2026-12-01T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbDd5ZXFIRXZRbVNIeUJlV3F5dVJCRER5c0VCaE9wLTA4dm5tMUx5VWpMMUN5eDRKVFlvLUN0T3cyNElZRWZoNHl5NVJSTV82LXliOXdqY3oyTXJUZ3lTRE05T29vQ1p3Y0xHd0JFZXVmMW9rXzFMRWpuWFBQSlFsN1FmR0ZRblJTUEYzdy1wdlVNZmJvUm5OVURWcllGYmc?oc=5",
+      "title": "Call of Duty: Mobile Drops a Massive Update For Its 7th Anniversary - Bleeding Cool News",
+      "description": "Call of Duty: Mobile Drops a Massive Update For Its 7th Anniversary Bleeding Cool News",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbDd5ZXFIRXZRbVNIeUJlV3F5dVJCRER5c0VCaE9wLTA4dm5tMUx5VWpMMUN5eDRKVFlvLUN0T3cyNElZRWZoNHl5NVJSTV82LXliOXdqY3oyTXJUZ3lTRE05T29vQ1p3Y0xHd0JFZXVmMW9rXzFMRWpuWFBQSlFsN1FmR0ZRblJTUEYzdy1wdlVNZmJvUm5OVURWcllGYmc?oc=5",
+      "date": "2026-11-06T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQczQ1VzJpRTREdktGZndneWwxbF91ckhNdXdKdE1acUlxeTBrWG5idmF2cV9SSEZraWhBV3VuanhfMVIzQTZSbnQyS3BKUWRVdmpCTGtEajNCTlBCX3FjYUVZb1ZUMmlIWFppNUJBVk9xWU9udEx6cGU1dUQxdEZkZk8ydFU?oc=5",
+      "title": "Call of Duty Mobile reveals full details and launch date for Verdansk, dropping in soon - Pocket Gamer",
+      "description": "Call of Duty Mobile reveals full details and launch date for Verdansk, dropping in soon Pocket Gamer",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQczQ1VzJpRTREdktGZndneWwxbF91ckhNdXdKdE1acUlxeTBrWG5idmF2cV9SSEZraWhBV3VuanhfMVIzQTZSbnQyS3BKUWRVdmpCTGtEajNCTlBCX3FjYUVZb1ZUMmlIWFppNUJBVk9xWU9udEx6cGU1dUQxdEZkZk8ydFU?oc=5",
+      "date": "2026-11-05T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aZHRZZGdPUTNoWXdSMGZKUHFtd1lMRFVJYUFES3F3b0xPckh1TlZ5Y0ExN1FpOVdFRFZHSXg2aTdBZ2ZfRmRudWtEWUd4MWJfNkJhNGppOTlMVmlOaXdEbHRNbzBCWXhlaWJsckpRMA?oc=5",
+      "title": "Call of Duty Mobile Season 10 Brings Verdansk to Battle Royale - Insider Gaming",
+      "description": "Call of Duty Mobile Season 10 Brings Verdansk to Battle Royale Insider Gaming",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aZHRZZGdPUTNoWXdSMGZKUHFtd1lMRFVJYUFES3F3b0xPckh1TlZ5Y0ExN1FpOVdFRFZHSXg2aTdBZ2ZfRmRudWtEWUd4MWJfNkJhNGppOTlMVmlOaXdEbHRNbzBCWXhlaWJsckpRMA?oc=5",
+      "date": "2026-11-04T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRDg5aVQ2ZWgzaXViVUNPNlBncFdRR25IY0FlUmNsa1IzOUN1UmJELTlibmtCVFJacnFFQmItNGt5cTBuR2Eyb0JQRXJsY21nWkpuTk0yVXNteFZOd05uWVN3aS1ST096d1lOajI0a19VYzFIU0xWSURkMmtJR2cwdERaY3l3cUdKUEVMREJR?oc=5",
+      "title": "Introducing Call of Duty: Mobile Season 10 — 7th Anniversary - Call of Duty® | Best-Selling Video Game Franchise",
+      "description": "Introducing Call of Duty: Mobile Season 10 — 7th Anniversary Call of Duty® | Best-Selling Video Game Franchise",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRDg5aVQ2ZWgzaXViVUNPNlBncFdRR25IY0FlUmNsa1IzOUN1UmJELTlibmtCVFJacnFFQmItNGt5cTBuR2Eyb0JQRXJsY21nWkpuTk0yVXNteFZOd05uWVN3aS1ST096d1lOajI0a19VYzFIU0xWSURkMmtJR2cwdERaY3l3cUdKUEVMREJR?oc=5",
+      "date": "2026-11-04T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HRC1ReVd0eHBWTXBtdEhxMmFHMHZ2QnRzWGJBVVNXX0F2cmt1WG9tOHNnN0d5dVdfT3ZDaWNVSGlnMlY2anB4R0lhUmRxdEgzU1FRZXpTODR1Vk1pUmRCbTYwN2xtamdIZ2ViVkZkZ3VhZ0tIRk8zTlN4RkVMMmM?oc=5",
+      "title": "Can the Trump Mobile T1 Run Call of Duty: Mobile? - destroy all fanboys!",
+      "description": "Can the Trump Mobile T1 Run Call of Duty: Mobile? destroy all fanboys!",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HRC1ReVd0eHBWTXBtdEhxMmFHMHZ2QnRzWGJBVVNXX0F2cmt1WG9tOHNnN0d5dVdfT3ZDaWNVSGlnMlY2anB4R0lhUmRxdEgzU1FRZXpTODR1Vk1pUmRCbTYwN2xtamdIZ2ViVkZkZ3VhZ0tIRk8zTlN4RkVMMmM?oc=5",
+      "date": "2026-10-31T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb1BoMGFBVjFOSDh4M1c3UkV4ZXV2dkNjRHFVcW4yOXozX0UydjF3bHptOUY5c2dpeE5xQzNOQWpJa0xDZUNOMVNWbkJqa1YxOHExWFJDb2xMSWcxQi1EXzQzYkpfS0hSZTJ3T2ZfR0k0ei1SLUJFa2FKLWphdTVCMGpJcHRqSmg1TzFoc29B?oc=5",
+      "title": "COD Mobile Season 10 Balance Changes 2026: List of All Buffs and Nerfs - Sportsdunia",
+      "description": "COD Mobile Season 10 Balance Changes 2026: List of All Buffs and Nerfs Sportsdunia",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOb1BoMGFBVjFOSDh4M1c3UkV4ZXV2dkNjRHFVcW4yOXozX0UydjF3bHptOUY5c2dpeE5xQzNOQWpJa0xDZUNOMVNWbkJqa1YxOHExWFJDb2xMSWcxQi1EXzQzYkpfS0hSZTJ3T2ZfR0k0ei1SLUJFa2FKLWphdTVCMGpJcHRqSmg1TzFoc29B?oc=5",
+      "date": "2026-10-28T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM253TTNVN2ZRdW5QRkJveVNjbDRONHNKZUN5VXkxMGR6QVJpOU1PdDVzdkNyLWN1alFtZ2hLMVF1eTgwNlEwaWVRSlRVR2RCdWk2bmtyWVl1SlN3c19rWTl4Tk5DODJzdzdWSmJkbmdycmRWaWEwUmx5M211N2J4OFVMMHJLTzdpZUQ5ZkpPREFTZDZjX2pVQVY1cTg0eGF5RnhQRTJDbk9aaEg4TlBVRzI3VEI?oc=5",
+      "title": "COD Mobile Season 9 Update: Halloween Events, Returning Collabs, and Season 10 Leaks - MMOexp",
+      "description": "COD Mobile Season 9 Update: Halloween Events, Returning Collabs, and Season 10 Leaks MMOexp",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQM253TTNVN2ZRdW5QRkJveVNjbDRONHNKZUN5VXkxMGR6QVJpOU1PdDVzdkNyLWN1alFtZ2hLMVF1eTgwNlEwaWVRSlRVR2RCdWk2bmtyWVl1SlN3c19rWTl4Tk5DODJzdzdWSmJkbmdycmRWaWEwUmx5M211N2J4OFVMMHJLTzdpZUQ5ZkpPREFTZDZjX2pVQVY1cTg0eGF5RnhQRTJDbk9aaEg4TlBVRzI3VEI?oc=5",
+      "date": "2026-10-14T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zZmdOZXFjYUtwc3JUdERTdzgzWHgwRmxEcm1xQkRQaE5XNE1nT3RYTzRCZHBDYXd6OWloSlpOYVY4a2p3MTRVMGhnYzNTa1I4Tk9SVThxbVRfV2FHQ3RoSmNray1DWmowRGhjTmpwSFZfZmtnUmxz?oc=5",
+      "title": "Call of Duty Mobile drops teaser for fan-favourite Verdansk map to its battle royale mode - Pocket Gamer",
+      "description": "Call of Duty Mobile drops teaser for fan-favourite Verdansk map to its battle royale mode Pocket Gamer",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zZmdOZXFjYUtwc3JUdERTdzgzWHgwRmxEcm1xQkRQaE5XNE1nT3RYTzRCZHBDYXd6OWloSlpOYVY4a2p3MTRVMGhnYzNTa1I4Tk9SVThxbVRfV2FHQ3RoSmNray1DWmowRGhjTmpwSFZfZmtnUmxz?oc=5",
+      "date": "2026-10-09T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBGWTJlcTNDUmxocE9GMjFSRVd4Z2dyX1NWaWdSWURUbTRXNkwwcEJITXYyM0ZEamVHQmJ6UW9JbTI1YlN0YWpsSkNVT0tIUU9Ca2Jaei1rNTJvRk1UeEtaS09rc3NkUDlydURWa3Vab2NFVFRaZnNLem9XR24?oc=5",
+      "title": "Call of Duty: Mobile Adds Verdansk Next Month - Insider Gaming",
+      "description": "Call of Duty: Mobile Adds Verdansk Next Month Insider Gaming",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBGWTJlcTNDUmxocE9GMjFSRVd4Z2dyX1NWaWdSWURUbTRXNkwwcEJITXYyM0ZEamVHQmJ6UW9JbTI1YlN0YWpsSkNVT0tIUU9Ca2Jaei1rNTJvRk1UeEtaS09rc3NkUDlydURWa3Vab2NFVFRaZnNLem9XR24?oc=5",
+      "date": "2026-10-08T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYnZ6bE9KbGc5RGFWMHZGMGViYlIycTRwVkFCX2U2NzVVdGVtZDkxcHlKbWJqaW9GZUZwSmZCUGoyZnZLQjRsT3IyYUk2MTR0TW42bl96QkZFdlBOSkM1c3czVDNVNU5lY1FEV3hlZjF6S0RIZV8zN0hWZXZxUnpFVldCd2ktd3FKeXNuVm9iMDZ6Zw?oc=5",
+      "title": "Introducing Call of Duty: Mobile Season 9 — Vampires vs Werewolves - Call of Duty® | Best-Selling Video Game Franchise",
+      "description": "Introducing Call of Duty: Mobile Season 9 — Vampires vs Werewolves Call of Duty® | Best-Selling Video Game Franchise",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYnZ6bE9KbGc5RGFWMHZGMGViYlIycTRwVkFCX2U2NzVVdGVtZDkxcHlKbWJqaW9GZUZwSmZCUGoyZnZLQjRsT3IyYUk2MTR0TW42bl96QkZFdlBOSkM1c3czVDNVNU5lY1FEV3hlZjF6S0RIZV8zN0hWZXZxUnpFVldCd2ktd3FKeXNuVm9iMDZ6Zw?oc=5",
+      "date": "2026-10-07T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNkk5VTdyNzVnSFJKMldXNHc4TTdlVVFPTkduZmRrS0pXeklseWNKd2NwNUltVlB1UGFDZ0NBYWN6TEJXazdpR0M3X3pJTXE5QnhNWXVwbnpmaTVSbm0zWGdoVENZUGdEaE9XVjB4Z3pEMm9sQXFqVlpCSHdnSGlmTlhZcEgyTkRKZ0ZrSQ?oc=5",
+      "title": "COD Mobile Season 9 Balance Changes 2026: List of All Buffs and Nerfs - Sportsdunia",
+      "description": "COD Mobile Season 9 Balance Changes 2026: List of All Buffs and Nerfs Sportsdunia",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNkk5VTdyNzVnSFJKMldXNHc4TTdlVVFPTkduZmRrS0pXeklseWNKd2NwNUltVlB1UGFDZ0NBYWN6TEJXazdpR0M3X3pJTXE5QnhNWXVwbnpmaTVSbm0zWGdoVENZUGdEaE9XVjB4Z3pEMm9sQXFqVlpCSHdnSGlmTlhZcEgyTkRKZ0ZrSQ?oc=5",
+      "date": "2026-09-25T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaS1Ib0l0Ymp2Wm5HblNvTUlBZjZWYzRVUlAybU1nMHo0QTlBb29wczRVbU8yVzJ4NjZHdU55YklleTlGZVc5cGZiNXpQWS02VjRjbE9mTlB0RW04RDlYeXA3eFp4QUxOa1ZhRjNlMGp0WlppbEt1cFhKMk1zOUxJa1VPZHBVcnFBc0prMzJB?oc=5",
+      "title": "Introducing Call of Duty: Mobile Season 8 — Against All Fate - Call of Duty® | Best-Selling Video Game Franchise",
+      "description": "Introducing Call of Duty: Mobile Season 8 — Against All Fate Call of Duty® | Best-Selling Video Game Franchise",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaS1Ib0l0Ymp2Wm5HblNvTUlBZjZWYzRVUlAybU1nMHo0QTlBb29wczRVbU8yVzJ4NjZHdU55YklleTlGZVc5cGZiNXpQWS02VjRjbE9mTlB0RW04RDlYeXA3eFp4QUxOa1ZhRjNlMGp0WlppbEt1cFhKMk1zOUxJa1VPZHBVcnFBc0prMzJB?oc=5",
+      "date": "2026-09-02T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMFpPamtVdTVSQ2k0Z2oyeEl3dm9fRG1HRnJrUF9fN3g5SW43RHFMT2RWS085NHk5cTNBUUtmS0FGOWpuY1hXQTN5UFoxRWkzNkhKa0ZjbU5MT1Z4S0wzT3c0d0lBWno2Wm1uaTVYU0gtS3lNWWxta05kZHJXZ2QwREVoOUMzLW9MX3hVVQ?oc=5",
+      "title": "COD Mobile Season 8 Buffs and Nerfs: All Balance Changes - Sportsdunia",
+      "description": "COD Mobile Season 8 Buffs and Nerfs: All Balance Changes Sportsdunia",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMFpPamtVdTVSQ2k0Z2oyeEl3dm9fRG1HRnJrUF9fN3g5SW43RHFMT2RWS085NHk5cTNBUUtmS0FGOWpuY1hXQTN5UFoxRWkzNkhKa0ZjbU5MT1Z4S0wzT3c0d0lBWno2Wm1uaTVYU0gtS3lNWWxta05kZHJXZ2QwREVoOUMzLW9MX3hVVQ?oc=5",
+      "date": "2026-08-26T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVTYtQ29HZWY3SUJ4MWprODFpT1ZLc3phUjdOQl9xWm9tZkhNclluMTg0YVVRR1kxb2ZyUi1pMDlISlVaRzJ6enF3enhIMkhreE9kRy1VSmEzNnpaQTh5emZ3b2tIQ2FPbmFjOG5MOXJTaE90RHl2bTZ3dUNIeXVXUzEzXzY0ak9CaktBUG94UTN5NnVZWXRJSFlGXzlqUkVwOXdkZTRCYzZncmc?oc=5",
+      "title": "Call of Duty: Mobile Season 7 comes with Terminator 2 crossover - Notebookcheck",
+      "description": "Call of Duty: Mobile Season 7 comes with Terminator 2 crossover Notebookcheck",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVTYtQ29HZWY3SUJ4MWprODFpT1ZLc3phUjdOQl9xWm9tZkhNclluMTg0YVVRR1kxb2ZyUi1pMDlISlVaRzJ6enF3enhIMkhreE9kRy1VSmEzNnpaQTh5emZ3b2tIQ2FPbmFjOG5MOXJTaE90RHl2bTZ3dUNIeXVXUzEzXzY0ak9CaktBUG94UTN5NnVZWXRJSFlGXzlqUkVwOXdkZTRCYzZncmc?oc=5",
+      "date": "2026-08-13T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9raUw0N2s1RC1zQXhvTnA5LWc0bHRKZGRobDJHbUdEOFI2bl9tempkWUtkTUd2SG9OcjdiRk5UQ1RMQ05ZZEhsWGVZcEk3UXJsVDE1YVZKSVl2eHZkZGpIVVFkOE8xN0J2QjZ6OVd6akczWUJlNmxhcFk2Q2huQQ?oc=5",
+      "title": "Call of Duty: Mobile World Championship 2026 Garena Qualifier Kicks Off, Terminator 2 Officially Joins In New Update - Pokde.Net",
+      "description": "Call of Duty: Mobile World Championship 2026 Garena Qualifier Kicks Off, Terminator 2 Officially Joins In New Update Pokde.Net",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9raUw0N2s1RC1zQXhvTnA5LWc0bHRKZGRobDJHbUdEOFI2bl9tempkWUtkTUd2SG9OcjdiRk5UQ1RMQ05ZZEhsWGVZcEk3UXJsVDE1YVZKSVl2eHZkZGpIVVFkOE8xN0J2QjZ6OVd6akczWUJlNmxhcFk2Q2huQQ?oc=5",
+      "date": "2026-08-09T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWF8zdDNfckJsVU96dklyR3J0eDd4X3pXNE01ZjdLVU05SnlPWUZ0b19ub055SXBOM3lRaXh5RkZReWVFNXU1WW5mTWVpM1VzRi1TRTNNRWkwRFAzbFdmSHAzWjhjSjdWM3Q2WFJPaHh1V1ZJeWswdWlHQVJROVItZjE0WFF2QdIBiwFBVV95cUxPMVAtNG1Qc0pHbDFoemc0WjlLTW9BUDU1bzczeU81V3JJcWZNOEtySU55VGZfbWJkQ3IxNFNzY0ZpMXotTlRPc2NrSTVOZENXX3dWZmRpM013OU41Ukh1YVJUU3R6TUJCek1HaTVmZ0pFbGR0VGpkNHBYalF6M2F1S2l6R250UUxjRWpv?oc=5",
+      "title": "Call of Duty Mobile x Honkai Impact 3rd Crossover Announced - Beebom",
+      "description": "Call of Duty Mobile x Honkai Impact 3rd Crossover Announced Beebom",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWF8zdDNfckJsVU96dklyR3J0eDd4X3pXNE01ZjdLVU05SnlPWUZ0b19ub055SXBOM3lRaXh5RkZReWVFNXU1WW5mTWVpM1VzRi1TRTNNRWkwRFAzbFdmSHAzWjhjSjdWM3Q2WFJPaHh1V1ZJeWswdWlHQVJROVItZjE0WFF2QdIBiwFBVV95cUxPMVAtNG1Qc0pHbDFoemc0WjlLTW9BUDU1bzczeU81V3JJcWZNOEtySU55VGZfbWJkQ3IxNFNzY0ZpMXotTlRPc2NrSTVOZENXX3dWZmRpM013OU41Ukh1YVJUU3R6TUJCek1HaTVmZ0pFbGR0VGpkNHBYalF6M2F1S2l6R250UUxjRWpv?oc=5",
+      "date": "2026-08-07T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeXl2TEVsT2JRc3FlN2VxbURzZXl0TjNTWk1qaS1RWDRVTy1JcWhSSVpZRExHNWpKZDNYVTBFcXJwYkRidmJmOEs3ZUo0dHlISS04enZYdFR1Zk4tMUVUSkNYR2RwOWc0LUhtOHZKZTdKZmdSYzNFQ0QxVW5LQVNCT0NDUXJnZXVPZDJ4bnEtTGNsYTBGaW0yV3drTEdlLUpWVmZPc094LWNKSlJyTUd6U2FIeXA3UkFSVGN2ZTk0NVVEdw?oc=5",
+      "title": "Call Of Duty: Mobile Season 7 Terminated Adds Terminator 2 Crossover This Week - The Otaku's Study",
+      "description": "Call Of Duty: Mobile Season 7 Terminated Adds Terminator 2 Crossover This Week The Otaku's Study",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeXl2TEVsT2JRc3FlN2VxbURzZXl0TjNTWk1qaS1RWDRVTy1JcWhSSVpZRExHNWpKZDNYVTBFcXJwYkRidmJmOEs3ZUo0dHlISS04enZYdFR1Zk4tMUVUSkNYR2RwOWc0LUhtOHZKZTdKZmdSYzNFQ0QxVW5LQVNCT0NDUXJnZXVPZDJ4bnEtTGNsYTBGaW0yV3drTEdlLUpWVmZPc094LWNKSlJyTUd6U2FIeXA3UkFSVGN2ZTk0NVVEdw?oc=5",
+      "date": "2026-08-02T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWVdNRXBtdmVBbUxPcDVHdktRc1I1N0N5VGoxc0tPd2s5dXBGVmUzVDc5TUxzdmRfbkpJUi1IQzVuTUNxMHY2THl6aVkwWXlJZ0k3V0Z3cG5ObTFSV2xpUm1rRnJ6YUNwUDBYV1VpYmllZkRxLWlaM08tbDhHRGw1Mm1Qaw?oc=5",
+      "title": "Call of Duty: Mobile confirms Season 7 — Terminated - jeu.video",
+      "description": "Call of Duty: Mobile confirms Season 7 — Terminated jeu.video",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWVdNRXBtdmVBbUxPcDVHdktRc1I1N0N5VGoxc0tPd2s5dXBGVmUzVDc5TUxzdmRfbkpJUi1IQzVuTUNxMHY2THl6aVkwWXlJZ0k3V0Z3cG5ObTFSV2xpUm1rRnJ6YUNwUDBYV1VpYmllZkRxLWlaM08tbDhHRGw1Mm1Qaw?oc=5",
+      "date": "2026-08-01T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYUV6RVZSZkwtMVJDeU1oaV9HcWNOYlAzWDZYbENQczdKTTh3WnB4c1hZMVQ4VmxJMFNabHFRSmstRWVycy1pU2pPY2k0V0VWcU45d3JFXzF4S1MyMGhDYnUtNkNjWTZNZjFENXRRdjlxR25GVzFqVU5vM2JlS2xjOWVYZDJmMkg5?oc=5",
+      "title": "Call of Duty: Mobile lets you grab an endoskeleton skin and themed weapons in Terminator 2 collaboration event - Pocket Gamer",
+      "description": "Call of Duty: Mobile lets you grab an endoskeleton skin and themed weapons in Terminator 2 collaboration event Pocket Gamer",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYUV6RVZSZkwtMVJDeU1oaV9HcWNOYlAzWDZYbENQczdKTTh3WnB4c1hZMVQ4VmxJMFNabHFRSmstRWVycy1pU2pPY2k0V0VWcU45d3JFXzF4S1MyMGhDYnUtNkNjWTZNZjFENXRRdjlxR25GVzFqVU5vM2JlS2xjOWVYZDJmMkg5?oc=5",
+      "date": "2026-07-30T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ25ybjdzQWk3OG1rMVFtR1FEVXYyY2c3dVM4TG1LVWNSZFBWZGNyMnpTZzRzWXFmYzRlN0VOZUVsRUxleGIwa3ZrZ2ZWeFcwb2l1dEo2MDBuR2pZODZTY1EwU3RITnBUMmd4ZnJOYzJsT0IxR1dHQ2E4RUhobjlyMjZnM2Vxd2tSeThJ?oc=5",
+      "title": "How to Survive Your First Call of Duty: Mobile Battle Royale Matches - jeu.video",
+      "description": "How to Survive Your First Call of Duty: Mobile Battle Royale Matches jeu.video",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ25ybjdzQWk3OG1rMVFtR1FEVXYyY2c3dVM4TG1LVWNSZFBWZGNyMnpTZzRzWXFmYzRlN0VOZUVsRUxleGIwa3ZrZ2ZWeFcwb2l1dEo2MDBuR2pZODZTY1EwU3RITnBUMmd4ZnJOYzJsT0IxR1dHQ2E4RUhobjlyMjZnM2Vxd2tSeThJ?oc=5",
+      "date": "2026-07-30T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeEtmcW5hYXNfUE12Nl9JdHJxcHA1TzRxc09OOG1EdGhReURpLWRWd3duVkJhUXk2aWdqNWplbWY1N1JJaWtDNUZCeVZQRVo1WE9EUXFyYmtmUDZlX1huODd6d3QzZ0dYOWFyUlJ6aEwxTzZzcDE5a0p2azdaUVFYQXA2cTBMQQ?oc=5",
+      "title": "Introducing Call of Duty: Mobile Season 7 — Terminated - Call of Duty® | Best-Selling Video Game Franchise",
+      "description": "Introducing Call of Duty: Mobile Season 7 — Terminated Call of Duty® | Best-Selling Video Game Franchise",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeEtmcW5hYXNfUE12Nl9JdHJxcHA1TzRxc09OOG1EdGhReURpLWRWd3duVkJhUXk2aWdqNWplbWY1N1JJaWtDNUZCeVZQRVo1WE9EUXFyYmtmUDZlX1huODd6d3QzZ0dYOWFyUlJ6aEwxTzZzcDE5a0p2azdaUVFYQXA2cTBMQQ?oc=5",
+      "date": "2026-07-29T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PUDJQd3N4TFhpejFkS1JFdkdIMXNvTGJxdUN2VWtWdXB0UWtBcEpRd2h2MmhfcVBma0hWNXA1TEh1bWhNeDFkbHV1QzJ1Z3pFOFZ1bC1lLXp1YWlfbmxpY29PTU04UQ?oc=5",
+      "title": "Call of Duty: Mobile Settings for More Consistent Aim and FPS - jeu.video",
+      "description": "Call of Duty: Mobile Settings for More Consistent Aim and FPS jeu.video",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PUDJQd3N4TFhpejFkS1JFdkdIMXNvTGJxdUN2VWtWdXB0UWtBcEpRd2h2MmhfcVBma0hWNXA1TEh1bWhNeDFkbHV1QzJ1Z3pFOFZ1bC1lLXp1YWlfbmxpY29PTU04UQ?oc=5",
+      "date": "2026-07-26T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOS0ZZc3BDUEpIMkx5Z2t3cWJSZ3dabDZCempYVlVIRVdKbm50TFhDNGRveHFsdVJLaWNzbmw5Zy0xWi0tVEdmOHNqZGp0R0ZVU0hzZ1hYMExZMDExbUxGOVlBOWFWcEZLUzdrVWk1eUtKNUg4eF9wZXgtYUdDZ3g3Mm05ZTFyRXRfaHVCa3lvdEJ5eVE4OW5JQm90SEIwX1k3M3R1SFdiSkxzOWRqaUZJdTdoZEEyQzlsU0VtdTFVbmtueGdw?oc=5",
+      "title": "Call of Duty Mobile scam uses fake free points to steal player accounts - Malwarebytes",
+      "description": "Call of Duty Mobile scam uses fake free points to steal player accounts Malwarebytes",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOS0ZZc3BDUEpIMkx5Z2t3cWJSZ3dabDZCempYVlVIRVdKbm50TFhDNGRveHFsdVJLaWNzbmw5Zy0xWi0tVEdmOHNqZGp0R0ZVU0hzZ1hYMExZMDExbUxGOVlBOWFWcEZLUzdrVWk1eUtKNUg4eF9wZXgtYUdDZ3g3Mm05ZTFyRXRfaHVCa3lvdEJ5eVE4OW5JQm90SEIwX1k3M3R1SFdiSkxzOWRqaUZJdTdoZEEyQzlsU0VtdTFVbmtueGdw?oc=5",
+      "date": "2026-07-24T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQkl1ekFDQjQxRUs3TEVGRmtwS1FoMm14X0JRYjZZVWtCZkxnM2lBNjB1UmtiUG05NkVhRnN3WVpacm9VRFhGQ29nYjVLdWRGcXQwQW0tQmR1T0w5c3hCMWlCOWVsVzBjZ0tzeWpDN2dkS1ZBYnRJc3VzNG1JZXIyejhsQmdhdFdwNGdzWDZ0Y0FLQQ?oc=5",
+      "title": "Call of Duty Mobile - Official ‘Take Your Heart’ Season 6 Trailer - IGN",
+      "description": "Call of Duty Mobile - Official ‘Take Your Heart’ Season 6 Trailer IGN",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQkl1ekFDQjQxRUs3TEVGRmtwS1FoMm14X0JRYjZZVWtCZkxnM2lBNjB1UmtiUG05NkVhRnN3WVpacm9VRFhGQ29nYjVLdWRGcXQwQW0tQmR1T0w5c3hCMWlCOWVsVzBjZ0tzeWpDN2dkS1ZBYnRJc3VzNG1JZXIyejhsQmdhdFdwNGdzWDZ0Y0FLQQ?oc=5",
+      "date": "2026-06-25T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSXNtOU9ZNGlRYmVzRVZvZkswanB2RDIxejV4RFdsRnczb3E5b2pmZzE4bXgwQUx5aWE3MzRESlNLYTNsaXg3aDFXcFlMV1hlZnZSTG54b2F2WFppQzZxTGtaWm1WdTJ6TXlpOTI2RnNrNUJkQnhSRWJ4bC1ELThWZ01Ea0ZpbDV0MHNRQQ?oc=5",
+      "title": "Introducing Call of Duty: Mobile Season 6 — Take Your Heart - Call of Duty® | Best-Selling Video Game Franchise",
+      "description": "Introducing Call of Duty: Mobile Season 6 — Take Your Heart Call of Duty® | Best-Selling Video Game Franchise",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSXNtOU9ZNGlRYmVzRVZvZkswanB2RDIxejV4RFdsRnczb3E5b2pmZzE4bXgwQUx5aWE3MzRESlNLYTNsaXg3aDFXcFlMV1hlZnZSTG54b2F2WFppQzZxTGtaWm1WdTJ6TXlpOTI2RnNrNUJkQnhSRWJ4bC1ELThWZ01Ea0ZpbDV0MHNRQQ?oc=5",
+      "date": "2026-06-24T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdmltQ1hQQi01MFBMWElKeHdjTXg4RU1pb2NfM2RWdVcyY2M3MVhoMWNaMllfUm9Dd2hfTjFMU2htZ1RiZjJQdjdoTHQ0aVBST2Via3hWMS1IcVhibldxSE1idUhoa21oc3MtUHI1dmx6WUFHV1RiUEx1MnVlY2tzMXFoR2YydEh3MWR3c3VYY2R5QQ?oc=5",
+      "title": "Call of Duty: Mobile releases The Boys crossover with super-powered new modes - GAMINGbible",
+      "description": "Call of Duty: Mobile releases The Boys crossover with super-powered new modes GAMINGbible",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdmltQ1hQQi01MFBMWElKeHdjTXg4RU1pb2NfM2RWdVcyY2M3MVhoMWNaMllfUm9Dd2hfTjFMU2htZ1RiZjJQdjdoTHQ0aVBST2Via3hWMS1IcVhibldxSE1idUhoa21oc3MtUHI1dmx6WUFHV1RiUEx1MnVlY2tzMXFoR2YydEh3MWR3c3VYY2R5QQ?oc=5",
+      "date": "2026-06-24T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Ld21tRGw1NDgwRmFRRzVRaGMwLVRYRmlZX3dyUnMwN3lUNF9RME1HSTJhLVJSYXJMV0o3ajdXczdVSFh3eHBJV09QcnNUeUc1MlBSQ3RYS3lMZlVaT3BNTmM3X3d5N25hQ2Nna3ZQakR6dDZIMnd6UEhB?oc=5",
+      "title": "Best Guns in COD Mobile Season 5 2026 (Meta Tier List — Revenge Update) - ReviByte",
+      "description": "Best Guns in COD Mobile Season 5 2026 (Meta Tier List — Revenge Update) ReviByte",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Ld21tRGw1NDgwRmFRRzVRaGMwLVRYRmlZX3dyUnMwN3lUNF9RME1HSTJhLVJSYXJMV0o3ajdXczdVSFh3eHBJV09QcnNUeUc1MlBSQ3RYS3lMZlVaT3BNTmM3X3d5N25hQ2Nna3ZQakR6dDZIMnd6UEhB?oc=5",
+      "date": "2026-06-16T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY3I3TlIwc2g2dEplTk0xajZlZ1ZXbmk2WmdZdXBXUmRfc2tsT0dFY0FZRGdEbEd4QVJ3SHdGMXNVRjRNVS1renpQMnVUbi0wTHpnbXliNEVhQmFLeUQ1U2M5enFtRU9OM1ZZeC1EdjRRM0o3amdSZDVJRHc0OXpVeFpySTJEM19pNy0zNWVHS0V4bVY1dHNVbTZfajJlUQ?oc=5",
+      "title": "Persona 5 Royal comes to Call of Duty: Mobile in July - Notebookcheck",
+      "description": "Persona 5 Royal comes to Call of Duty: Mobile in July Notebookcheck",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY3I3TlIwc2g2dEplTk0xajZlZ1ZXbmk2WmdZdXBXUmRfc2tsT0dFY0FZRGdEbEd4QVJ3SHdGMXNVRjRNVS1renpQMnVUbi0wTHpnbXliNEVhQmFLeUQ1U2M5enFtRU9OM1ZZeC1EdjRRM0o3amdSZDVJRHc0OXpVeFpySTJEM19pNy0zNWVHS0V4bVY1dHNVbTZfajJlUQ?oc=5",
+      "date": "2026-05-28T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdjRJYm9wSHNKY0FLNVpRNmtvUWxQdTE4d2JPVlZRRWxFa3VJMHI5WW5kMFZWYkd0RzJ0S1RPTnV1ckNzTnBiZVY0azRiellsbHNTSDZwRm1DSHlHblNNc2ZXY0RONXZQTTVnekhNSERjSXNmME10RW8xR2hGNjZSYUFqV2x3cnZ2NTEwaU4xQ1k?oc=5",
+      "title": "Call of Duty: Mobile adds The Boys crossover in Season 5 - FutureFive Australia",
+      "description": "Call of Duty: Mobile adds The Boys crossover in Season 5 FutureFive Australia",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdjRJYm9wSHNKY0FLNVpRNmtvUWxQdTE4d2JPVlZRRWxFa3VJMHI5WW5kMFZWYkd0RzJ0S1RPTnV1ckNzTnBiZVY0azRiellsbHNTSDZwRm1DSHlHblNNc2ZXY0RONXZQTTVnekhNSERjSXNmME10RW8xR2hGNjZSYUFqV2x3cnZ2NTEwaU4xQ1k?oc=5",
+      "date": "2026-05-27T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQa0pFdndyQkxkOHNlRWd0MnVtX25sTVdoS3hnc1UyM2g0ZnY0NXZ0U3Q5WjZfR2pVdVQ4RG1ESUllWVAxV3QxbDRUa1VFdUd1YkxPeTN5R0NaNVliYlBoTlNYaXVfdzZkMm9KRWNrRzlGT21XaVZGUGFnNGFCbTAtSTl0N3l4dk9Wb1pTWWltSUlRVU5MSkFUdk01dnBvNkVvZDVIdHpwVmhOcmc1VElJd1c5YzREcXJMeVRmMEstNWhkeEl6VFh6b3ZCXzJzVHRWbWFnN1ZaVHcwQ09Sd2FtSHJJekFybVpRd2N0Q3NJNnR6TlVyRFdRZTVMcm9YUEhKZ3dEd1RmMUdMa2hQaGY40gGUAkFVX3lxTE42Q3RVcnBraGowQndfWTEyQy1pSnVSQW1fR1ZKRWFTeG1TWjIteVg4Q1dPdHVnRjdUYkFjOS1ubjgxc1pxSEdLOHZGd0kwZ3Q0NTBnZXJEYXdkYWx6aEZVNlNFZmdXbGtjMUczdXBXSmdETTRVajVmbnRObklxN29FMms0LXZFazROSHBvNnNvNjZ4ZEkwbFJfR3NWSnlzS2tfSlhnSWNsNkpUbW15NEhSOEphczlDS0pWbVNLTWdrQnMtekFYb053X2UxQ2swMjRDSXM0RTJsd2tUR2l4cE5mbElCaEVZNFZPTTBkM3FwMEl6WHZWLTVva3JMN3RCVnNVVm80VjBYRWtka0prdFlmM3d2dw?oc=5",
+      "title": "Call of Duty Mobile season 5 Revenge to launch next week: Release date and other details we know so far - The Times of India",
+      "description": "Call of Duty Mobile season 5 Revenge to launch next week: Release date and other details we know so far The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQa0pFdndyQkxkOHNlRWd0MnVtX25sTVdoS3hnc1UyM2g0ZnY0NXZ0U3Q5WjZfR2pVdVQ4RG1ESUllWVAxV3QxbDRUa1VFdUd1YkxPeTN5R0NaNVliYlBoTlNYaXVfdzZkMm9KRWNrRzlGT21XaVZGUGFnNGFCbTAtSTl0N3l4dk9Wb1pTWWltSUlRVU5MSkFUdk01dnBvNkVvZDVIdHpwVmhOcmc1VElJd1c5YzREcXJMeVRmMEstNWhkeEl6VFh6b3ZCXzJzVHRWbWFnN1ZaVHcwQ09Sd2FtSHJJekFybVpRd2N0Q3NJNnR6TlVyRFdRZTVMcm9YUEhKZ3dEd1RmMUdMa2hQaGY40gGUAkFVX3lxTE42Q3RVcnBraGowQndfWTEyQy1pSnVSQW1fR1ZKRWFTeG1TWjIteVg4Q1dPdHVnRjdUYkFjOS1ubjgxc1pxSEdLOHZGd0kwZ3Q0NTBnZXJEYXdkYWx6aEZVNlNFZmdXbGtjMUczdXBXSmdETTRVajVmbnRObklxN29FMms0LXZFazROSHBvNnNvNjZ4ZEkwbFJfR3NWSnlzS2tfSlhnSWNsNkpUbW15NEhSOEphczlDS0pWbVNLTWdrQnMtekFYb053X2UxQ2swMjRDSXM0RTJsd2tUR2l4cE5mbElCaEVZNFZPTTBkM3FwMEl6WHZWLTVva3JMN3RCVnNVVm80VjBYRWtka0prdFlmM3d2dw?oc=5",
+      "date": "2026-05-24T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeWpmdG1sVzhhLVV3SXZwZDAyX3BuNHlscTdvMFBnMmZQSWVQU3pRcy1YcmpkQW9DLWhFaUo5QjZnUnVfRE5DU2lOYVVncDhPaGJJNTJFbXoyNm9YMFZOUlJUTnQzbnFvSkpTR1NobTVWd3Rod1FTTDk0UzlfSHhLSzRKbGswaFdsTHhqRmZ0anBjNm1T?oc=5",
+      "title": "Introducing Call of Duty: Mobile Season 5 — Revenge - Call of Duty® | Best-Selling Video Game Franchise",
+      "description": "Introducing Call of Duty: Mobile Season 5 — Revenge Call of Duty® | Best-Selling Video Game Franchise",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeWpmdG1sVzhhLVV3SXZwZDAyX3BuNHlscTdvMFBnMmZQSWVQU3pRcy1YcmpkQW9DLWhFaUo5QjZnUnVfRE5DU2lOYVVncDhPaGJJNTJFbXoyNm9YMFZOUlJUTnQzbnFvSkpTR1NobTVWd3Rod1FTTDk0UzlfSHhLSzRKbGswaFdsTHhqRmZ0anBjNm1T?oc=5",
+      "date": "2026-05-21T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWmJqWkRQRWwzUDdIREgzcFBjMGpDMjBoWnlvb1dqd093Zk9vYTlRaHhaLVZxRVJ5YnZSaVRmdktVc1VqeUo2VEl0NUZHOW9DZ0xuZjdEdFdyQW05OGQyV2t3dWpJWGZjdzJfVTVEUmJMSm9uMGVxUmVwWnAzQWlFbWZmcw?oc=5",
+      "title": "Best Weapons for Battle Royale in CODM Season 4 2026 - ReviByte",
+      "description": "Best Weapons for Battle Royale in CODM Season 4 2026 ReviByte",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWmJqWkRQRWwzUDdIREgzcFBjMGpDMjBoWnlvb1dqd093Zk9vYTlRaHhaLVZxRVJ5YnZSaVRmdktVc1VqeUo2VEl0NUZHOW9DZ0xuZjdEdFdyQW05OGQyV2t3dWpJWGZjdzJfVTVEUmJMSm9uMGVxUmVwWnAzQWlFbWZmcw?oc=5",
+      "date": "2026-05-15T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ha3pwMmR5bnRueTVaUktxcGxKRDBXc05FR1VIb05UbUtpeHEtM2JRUmZwT0ZmM3NWUHF2R3dvMml3cTA4d1VNVGFOVFJiVjlpcW5tTVJOT0lxd0dPQTh0SDJ2U3duclBmZ3ZVcEtNd2lWNVVxdGtoM2lpMA?oc=5",
+      "title": "Call of Duty Mobile is Getting a New ‘Big’ Battle Royale Map and Gulag is Coming Back - Insider Gaming",
+      "description": "Call of Duty Mobile is Getting a New ‘Big’ Battle Royale Map and Gulag is Coming Back Insider Gaming",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ha3pwMmR5bnRueTVaUktxcGxKRDBXc05FR1VIb05UbUtpeHEtM2JRUmZwT0ZmM3NWUHF2R3dvMml3cTA4d1VNVGFOVFJiVjlpcW5tTVJOT0lxd0dPQTh0SDJ2U3duclBmZ3ZVcEtNd2lWNVVxdGtoM2lpMA?oc=5",
+      "date": "2026-05-14T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuR09mMHNCT0JqWVc1NDZxcWNsX1RBUHlhQUpNc05WMU00NXNVa3RZTUFvTi1SaW9RcDgycUwxdWNoT2Vfbkk5ZlpwbGUtTzU4ZGNJbGdkX2dOcnlLdklmQ3ZHNDdqRFE?oc=5",
+      "title": "Call of Duty: Mobile update - Season 4 patch notes, nerfs, buffs, Godzilla x Kong - Pocket Tactics",
+      "description": "Call of Duty: Mobile update - Season 4 patch notes, nerfs, buffs, Godzilla x Kong Pocket Tactics",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuR09mMHNCT0JqWVc1NDZxcWNsX1RBUHlhQUpNc05WMU00NXNVa3RZTUFvTi1SaW9RcDgycUwxdWNoT2Vfbkk5ZlpwbGUtTzU4ZGNJbGdkX2dOcnlLdklmQ3ZHNDdqRFE?oc=5",
+      "date": "2026-04-28T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjFnVEZWb0tLb3d1dUwtdEl3MmxkSnZMWW1vV3RkSFozdE5tS1VCa2RFT1F5RWFXblpDb25fMzR2dF9zRHh1U2RlUjAtSWtnSmJ0SU5lNUFqaFktYlB6TW1tV2J5Z24tam5IY1VYV0xfRGVGMFNSU093VUNpY0RsVFYzd0Q1d3VpblFIMmc3Qk9yYUNSVXkwSnZLTlRnSGd4eG9HRklSRQ?oc=5",
+      "title": "Call of Duty: Mobile Season 4 Eternal Prison goes live today - Notebookcheck",
+      "description": "Call of Duty: Mobile Season 4 Eternal Prison goes live today Notebookcheck",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjFnVEZWb0tLb3d1dUwtdEl3MmxkSnZMWW1vV3RkSFozdE5tS1VCa2RFT1F5RWFXblpDb25fMzR2dF9zRHh1U2RlUjAtSWtnSmJ0SU5lNUFqaFktYlB6TW1tV2J5Z24tam5IY1VYV0xfRGVGMFNSU093VUNpY0RsVFYzd0Q1d3VpblFIMmc3Qk9yYUNSVXkwSnZLTlRnSGd4eG9HRklSRQ?oc=5",
+      "date": "2026-04-22T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTjlLWHBsNmVPNUdTNUkzV2ZhSnNDM0JfNEpWcFZCbXFrbjZVRVNWRHFJbnlBMGJGU05acTNzNi16bzM5Y00zSTRobVdCV3I0XzV3ZzdqZDhrckdhVjdEREtJUDkyN0FPOFBoOEJQMGdZQzNLM203Z1pNUkYzVnNfaV8xX3l5Sk04aTMzaFFPLVVzM2puNmhZalBrTUZZb2FXX2lhVllPMGpEeEtFLTBEd3RFODVXa010U1RlQ2JrQjJoZTdTREFDWQ?oc=5",
+      "title": "‘Call of Duty: Mobile’ Gets ‘Godzilla x Kong’ Crossover for Season 4 Update [Trailer] - Bloody Disgusting",
+      "description": "‘Call of Duty: Mobile’ Gets ‘Godzilla x Kong’ Crossover for Season 4 Update [Trailer] Bloody Disgusting",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTjlLWHBsNmVPNUdTNUkzV2ZhSnNDM0JfNEpWcFZCbXFrbjZVRVNWRHFJbnlBMGJGU05acTNzNi16bzM5Y00zSTRobVdCV3I0XzV3ZzdqZDhrckdhVjdEREtJUDkyN0FPOFBoOEJQMGdZQzNLM203Z1pNUkYzVnNfaV8xX3l5Sk04aTMzaFFPLVVzM2puNmhZalBrTUZZb2FXX2lhVllPMGpEeEtFLTBEd3RFODVXa010U1RlQ2JrQjJoZTdTREFDWQ?oc=5",
+      "date": "2026-04-17T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNzlTYlZDOGpVYnlxX08yT1pZZUo0Wi1QN18zYWZrLWg3RTkzUGlLLUp5amdkNUNNMFdCNUdGZlI5b1BFeENjOEhZRDdrVXJGb3lkdk8taXVFM2YyZHJKY0kzSDZnTUpVQ2Fwc2E2elp1V0ZIcF82WE1QU01QMnNBc21pT0I?oc=5",
+      "title": "Call of Duty: Mobile brings on the monsters in brand-new season four Eternal Prison update - Pocket Gamer",
+      "description": "Call of Duty: Mobile brings on the monsters in brand-new season four Eternal Prison update Pocket Gamer",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNzlTYlZDOGpVYnlxX08yT1pZZUo0Wi1QN18zYWZrLWg3RTkzUGlLLUp5amdkNUNNMFdCNUdGZlI5b1BFeENjOEhZRDdrVXJGb3lkdk8taXVFM2YyZHJKY0kzSDZnTUpVQ2Fwc2E2elp1V0ZIcF82WE1QU01QMnNBc21pT0I?oc=5",
+      "date": "2026-04-16T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hYTVkN1hyTTFPN2VDNmdGN3NyVGdaVk9TQVZhMVcwb21mSlRXVGw4ZjBuYjZxRGVfWnZpeGY2QlZCVXRobGYyTWhQbE5zYWNWanZ3cHBVOU80RllNTFlRVnp5Sm5yLVFSbXVlOGpGYnFpRXhYVTZfdGdPcWpyUQ?oc=5",
+      "title": "Call of Duty Mobile unveils Season 4 2026 Eternal Prison update - Esports News UK",
+      "description": "Call of Duty Mobile unveils Season 4 2026 Eternal Prison update Esports News UK",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hYTVkN1hyTTFPN2VDNmdGN3NyVGdaVk9TQVZhMVcwb21mSlRXVGw4ZjBuYjZxRGVfWnZpeGY2QlZCVXRobGYyTWhQbE5zYWNWanZ3cHBVOU80RllNTFlRVnp5Sm5yLVFSbXVlOGpGYnFpRXhYVTZfdGdPcWpyUQ?oc=5",
+      "date": "2026-04-16T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcHVDa1hvZmJhVXpkYUpqV0VkaEhmdFdrTWV3YVM3OW03dUV4QmNKTUstY2RRRjBlazJlSWY4N3VuakQtRmF4RjNMUGJOaVI2anpnUW1CeFh3MWlpRjBWLUo3dDBPZGM0VHZwQUNQMllfZW9BTjhpMW42UnBZNzRRNWF0R215RVB0cE1CNWtvbFhHZw?oc=5",
+      "title": "Introducing Call of Duty: Mobile Season 4 — Eternal Prison - Call of Duty® | Best-Selling Video Game Franchise",
+      "description": "Introducing Call of Duty: Mobile Season 4 — Eternal Prison Call of Duty® | Best-Selling Video Game Franchise",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcHVDa1hvZmJhVXpkYUpqV0VkaEhmdFdrTWV3YVM3OW03dUV4QmNKTUstY2RRRjBlazJlSWY4N3VuakQtRmF4RjNMUGJOaVI2anpnUW1CeFh3MWlpRjBWLUo3dDBPZGM0VHZwQUNQMllfZW9BTjhpMW42UnBZNzRRNWF0R215RVB0cE1CNWtvbFhHZw?oc=5",
+      "date": "2026-04-15T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUmpwU1dtX0p0N0dFeXR1b3prVXpGNldzTXVlQV8yUjNXTGo5UXduUk54ZHlLa3BsT3V4bHFXdG1rZDZkdnlSdkNCLURyaXBtZkF3clZ4dTNZenBlZzJEUlNwWkt3NWJvREFNYldvczRod1FJaEYzTVhQTTV2cXFFMExjeXpLSFktcElVUnhBTjZSWFpFNktGcWQ1NmVlR0RfYUF2N0NLdlFUUGM?oc=5",
+      "title": "Call of Duty: Mobile gets The Boys crossover event for Season 5 - Notebookcheck",
+      "description": "Call of Duty: Mobile gets The Boys crossover event for Season 5 Notebookcheck",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUmpwU1dtX0p0N0dFeXR1b3prVXpGNldzTXVlQV8yUjNXTGo5UXduUk54ZHlLa3BsT3V4bHFXdG1rZDZkdnlSdkNCLURyaXBtZkF3clZ4dTNZenBlZzJEUlNwWkt3NWJvREFNYldvczRod1FJaEYzTVhQTTV2cXFFMExjeXpLSFktcElVUnhBTjZSWFpFNktGcWQ1NmVlR0RfYUF2N0NLdlFUUGM?oc=5",
+      "date": "2026-04-10T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2RVBsdUhud05zdFl0MkpMeXpKSlJxSFc0eUlYQzUxdnU4ZXpjTVpDLWlSVU9YSGp2bDJvaUFIdE1aczNOVXZoN3RxSXBzaTNtTmoyRC1nWXpTNi12eE1vMFVEbHE0ZE5mZXlMTXVpVUhsYnZtQ2Z6UU53?oc=5",
+      "title": "How to download COD Mobile Season 4 2026 Test Server - GamingonPhone",
+      "description": "How to download COD Mobile Season 4 2026 Test Server GamingonPhone",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2RVBsdUhud05zdFl0MkpMeXpKSlJxSFc0eUlYQzUxdnU4ZXpjTVpDLWlSVU9YSGp2bDJvaUFIdE1aczNOVXZoN3RxSXBzaTNtTmoyRC1nWXpTNi12eE1vMFVEbHE0ZE5mZXlMTXVpVUhsYnZtQ2Z6UU53?oc=5",
+      "date": "2026-04-03T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNSmludzlFQjdfRWFRaFlTaFh6UkxMbVRJb1NnVmJMX0Q1NmlzcHYwZDRMUUcwa2U1MjlRdGZhNTBPRFdkVThuY0VOekpMeXAyMVpfMGdWZWVGb0Z4U245WExJSHBpYWNLYlNFeHBmV2NhTUZt?oc=5",
+      "title": "Call of Duty: Mobile Season 3 Paranoia adds DMZ Recon Quick Play while NieR Automata collab returns - Pocket Gamer",
+      "description": "Call of Duty: Mobile Season 3 Paranoia adds DMZ Recon Quick Play while NieR Automata collab returns Pocket Gamer",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNSmludzlFQjdfRWFRaFlTaFh6UkxMbVRJb1NnVmJMX0Q1NmlzcHYwZDRMUUcwa2U1MjlRdGZhNTBPRFdkVThuY0VOekpMeXAyMVpfMGdWZWVGb0Z4U245WExJSHBpYWNLYlNFeHBmV2NhTUZt?oc=5",
+      "date": "2026-03-13T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQnpFTjlnaVBKMmVSVzhYQV9YREpyQzNBczlGekF6azlZeHdsYU1wUEVWX0VjOE9UeEN5SnVjOFl1LXlIMWQtUHlYLWtrZlJ2UmtHSXNJdmdkUDRpeWZ5VF9DR1hqMGYyb1lMcHVCWk1kM0RPbDV3NmItcjNEbUZ5bHB6NjBzSEpySUE?oc=5",
+      "title": "Introducing Call of Duty: Mobile Season 3 — Paranoia - Call of Duty® | Best-Selling Video Game Franchise",
+      "description": "Introducing Call of Duty: Mobile Season 3 — Paranoia Call of Duty® | Best-Selling Video Game Franchise",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQnpFTjlnaVBKMmVSVzhYQV9YREpyQzNBczlGekF6azlZeHdsYU1wUEVWX0VjOE9UeEN5SnVjOFl1LXlIMWQtUHlYLWtrZlJ2UmtHSXNJdmdkUDRpeWZ5VF9DR1hqMGYyb1lMcHVCWk1kM0RPbDV3NmItcjNEbUZ5bHB6NjBzSEpySUE?oc=5",
+      "date": "2026-03-12T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOGpCb211RW9DQmkxOERFU1lsbFEyUHN5MkZ5bU9OM3ZPWFgxcVZnbHdyNEZvX19YSVctcGVRdzlCSDZCM0htVTJEOEg4NU9LN0NkNnVuU3BQcm5qZHZYczhOeFFhQzVDNGwwSUtUMC10bkdFc0tMMGdmUjZFcE13QThmLUpDTFBmZjdic3phTUg4ZUdvVWY1MmRJRE5oX0E5azNUaVNaZU9lbDg?oc=5",
+      "title": "Call of Duty: Mobile Season 3 teaser has fans hoping for a Resident Evil collaboration - AppSpy",
+      "description": "Call of Duty: Mobile Season 3 teaser has fans hoping for a Resident Evil collaboration AppSpy",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOGpCb211RW9DQmkxOERFU1lsbFEyUHN5MkZ5bU9OM3ZPWFgxcVZnbHdyNEZvX19YSVctcGVRdzlCSDZCM0htVTJEOEg4NU9LN0NkNnVuU3BQcm5qZHZYczhOeFFhQzVDNGwwSUtUMC10bkdFc0tMMGdmUjZFcE13QThmLUpDTFBmZjdic3phTUg4ZUdvVWY1MmRJRE5oX0E5azNUaVNaZU9lbDg?oc=5",
+      "date": "2026-03-10T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yY051bVNHSXlnX0xQSHRpT0RpaENqMlJFM3dmZWIwVGdaQ2Yxd2NremhVRnZxcFRac0VhUUpCcGxHVmNycTBxQjhGRU92eFN3bzYxdWIxOVlJS2M2di1UV3pVZjJHZVAtSm0tTFpkbHpxbHF1RUplVEpn?oc=5",
+      "title": "COD Mobile Error 74031: How to Fix It (2026) - Esports.net",
+      "description": "COD Mobile Error 74031: How to Fix It (2026) Esports.net",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1yY051bVNHSXlnX0xQSHRpT0RpaENqMlJFM3dmZWIwVGdaQ2Yxd2NremhVRnZxcFRac0VhUUpCcGxHVmNycTBxQjhGRU92eFN3bzYxdWIxOVlJS2M2di1UV3pVZjJHZVAtSm0tTFpkbHpxbHF1RUplVEpn?oc=5",
+      "date": "2026-02-12T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQejRPZzBESUZsWEs3QXlHc0lCd1ZvcDJTcjU2NkY5MnAyU1pudk9aa1lrcnQwSklwZjFSLXpwYmZ1d053V1VDT2wySXQ0SGlfWWRWSnMzSndtSmtnV0g2R2dXR1NwMnlhT3hFRTNSY3lOLWF2cFBub2V1M1pFVm9VWlNnYw?oc=5",
+      "title": "Call of Duty Mobile launches $50,000 DMZ Recon invitational - Esports Insider",
+      "description": "Call of Duty Mobile launches $50,000 DMZ Recon invitational Esports Insider",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQejRPZzBESUZsWEs3QXlHc0lCd1ZvcDJTcjU2NkY5MnAyU1pudk9aa1lrcnQwSklwZjFSLXpwYmZ1d053V1VDT2wySXQ0SGlfWWRWSnMzSndtSmtnV0g2R2dXR1NwMnlhT3hFRTNSY3lOLWF2cFBub2V1M1pFVm9VWlNnYw?oc=5",
+      "date": "2026-02-06T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2VaZmY5djZOOVhuOUJsUGUzWnJzQldxVzByNks5dU1UWk1keTF5VVdIV0R0ZWVZTDNtaHFqSGNaNDdWOXI5YWRrNWtXaDdPQ185VFdBZXJ0bHVIdTBCenNwN09Kb0hXai1ha1dwel9WUzhPSDNVMS1ra21yX0tRUFl5ZGdiU3Qw?oc=5",
+      "title": "Introducing Call of Duty: Mobile Season 2 — Lunar Charge - Call of Duty® | Best-Selling Video Game Franchise",
+      "description": "Introducing Call of Duty: Mobile Season 2 — Lunar Charge Call of Duty® | Best-Selling Video Game Franchise",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN2VaZmY5djZOOVhuOUJsUGUzWnJzQldxVzByNks5dU1UWk1keTF5VVdIV0R0ZWVZTDNtaHFqSGNaNDdWOXI5YWRrNWtXaDdPQ185VFdBZXJ0bHVIdTBCenNwN09Kb0hXai1ha1dwel9WUzhPSDNVMS1ra21yX0tRUFl5ZGdiU3Qw?oc=5",
+      "date": "2026-02-04T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yMjE1Y0RxMm04WFJsV0dxd09QbWdVak03NVpHNE5DOWpyTDZkTi1LNlV6eGsyVnNndkdNeVR1N2dmYUhDMFpuN1MxaWtDVlNXQnpXak44UzF3VEFqUWRGbmlmN3JYSm9VY3lfSGVRZk11S0NCM2xYZWJvZ3M3NDg?oc=5",
+      "title": "Call of Duty Mobile unveils jam-packed Lunar New Year content for 2026 - Pocket Gamer",
+      "description": "Call of Duty Mobile unveils jam-packed Lunar New Year content for 2026 Pocket Gamer",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yMjE1Y0RxMm04WFJsV0dxd09QbWdVak03NVpHNE5DOWpyTDZkTi1LNlV6eGsyVnNndkdNeVR1N2dmYUhDMFpuN1MxaWtDVlNXQnpXak44UzF3VEFqUWRGbmlmN3JYSm9VY3lfSGVRZk11S0NCM2xYZWJvZ3M3NDg?oc=5",
+      "date": "2026-02-04T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWjVRMkI5RThlWEJRRXVfRUlzVjFndDA0OW1ZVlJ3NWVwSFFVM0VLbWwwbldVMjN3c01IdDhtZmdkRjFCZ1BfWWVfV0YxemI4QWRPSHA5VXkwTVdyVGNOb0lxZUd6VG9aLVA4VWdqdTJSV0FGcENMWUVpZ01GYXZtR0tmbWdiVU5PN3BicUtJbXA1dGNUZl9GdEFGeDgwcWxhd21oclJXUHc?oc=5",
+      "title": "Introducing Call of Duty: Mobile Season 1 — Frozen Abyss - Call of Duty® | Best-Selling Video Game Franchise",
+      "description": "Introducing Call of Duty: Mobile Season 1 — Frozen Abyss Call of Duty® | Best-Selling Video Game Franchise",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWjVRMkI5RThlWEJRRXVfRUlzVjFndDA0OW1ZVlJ3NWVwSFFVM0VLbWwwbldVMjN3c01IdDhtZmdkRjFCZ1BfWWVfV0YxemI4QWRPSHA5VXkwTVdyVGNOb0lxZUd6VG9aLVA4VWdqdTJSV0FGcENMWUVpZ01GYXZtR0tmbWdiVU5PN3BicUtJbXA1dGNUZl9GdEFGeDgwcWxhd21oclJXUHc?oc=5",
+      "date": "2026-01-08T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42eE81dE5YekVQWFhrMElHZXJDSWVsZ0JHNWg5aVpXZWFJWVZKeXB2bGNjLWxrZWtJTE1yM01pMFRrQTRrNkdNc0g2a0dhelhETm9ETmhuQW0ySklOSllWag?oc=5",
+      "title": "Best COD Mobile Guns in Season 9 (2026): Meta & Loadouts - GamsGo",
+      "description": "Best COD Mobile Guns in Season 9 (2026): Meta & Loadouts GamsGo",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42eE81dE5YekVQWFhrMElHZXJDSWVsZ0JHNWg5aVpXZWFJWVZKeXB2bGNjLWxrZWtJTE1yM01pMFRrQTRrNkdNc0g2a0dhelhETm9ETmhuQW0ySklOSllWag?oc=5",
+      "date": "2025-12-22T07:06:12+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DQXlyOW5FdFI0X3NlaFlLTzRLSEkwSFNpQy1ZcDF3WkxlUU1jenB4RzdVNE5VaEpCRllZY1ZNc1ZTaFFHZklta3JEemhIZ1k2MVhMcF9oVG1MUDZOYnRqZDFnUm9MaFQ0Zzl0VGFxUUVGbDc3U0lYa0RFUU5DSUU?oc=5",
+      "title": "Call of Duty Mobile will celebrate its 6th anniversary with Season 11 featuring DMZ Recon - Pocket Gamer",
+      "description": "Call of Duty Mobile will celebrate its 6th anniversary with Season 11 featuring DMZ Recon Pocket Gamer",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DQXlyOW5FdFI0X3NlaFlLTzRLSEkwSFNpQy1ZcDF3WkxlUU1jenB4RzdVNE5VaEpCRllZY1ZNc1ZTaFFHZklta3JEemhIZ1k2MVhMcF9oVG1MUDZOYnRqZDFnUm9MaFQ0Zzl0VGFxUUVGbDc3U0lYa0RFUU5DSUU?oc=5",
+      "date": "2025-12-04T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS3RPck9tcVJBU2ZGY2dRWnFzeGpDM3EzLTNsMEJvbDk3R3I1MmNjZWRwN0REaDdLTWpYSEpmT0hkbTZtbDMxSGkzaFBlbHl4WnpCcVVXZFBfSmpvV0czTHNHemgyMGFMdXNUSmxicEZQX3pEeTU2ejhQdVE3Q2oxTU5pMzJHYmQ1ZTRjZ1dRaEJSX0VJTWswSXF1QW9EbW5vQjhhM3pNYmRPbTBXbXhxY2FYM1I2RFhX?oc=5",
+      "title": "Five reasons Call of Duty: Mobile's Season 11 is the game's most ambitious update this year - Neowin",
+      "description": "Five reasons Call of Duty: Mobile's Season 11 is the game's most ambitious update this year Neowin",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS3RPck9tcVJBU2ZGY2dRWnFzeGpDM3EzLTNsMEJvbDk3R3I1MmNjZWRwN0REaDdLTWpYSEpmT0hkbTZtbDMxSGkzaFBlbHl4WnpCcVVXZFBfSmpvV0czTHNHemgyMGFMdXNUSmxicEZQX3pEeTU2ejhQdVE3Q2oxTU5pMzJHYmQ1ZTRjZ1dRaEJSX0VJTWswSXF1QW9EbW5vQjhhM3pNYmRPbTBXbXhxY2FYM1I2RFhX?oc=5",
+      "date": "2025-12-04T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMWNaX1NzcHRfYTloX3B6Z0ZIc2FNOGJsMVZURmhVTnNMWUxXb0JBOVR0R010dk01QzVaQlhRUkdKTnlHN09kTl8tWU9jT290ZXJrQ19HZnZ6OXJKUUNKQTc5bkZiNGh2SkYxV3h1RDBVSTdGY1dRT2hqY0V1Q0Vibml1WG42T0k2WHlmM2tTaFlkcnc4M1dFSjRSUV9FSTA3NEtEZURXMEZPUW5hT3RTMUJKdV9EQm1nLURtQmxCTQ?oc=5",
+      "title": "Introducing Call of Duty: Mobile Season 11 — 6th Anniversary - Call of Duty® | Best-Selling Video Game Franchise",
+      "description": "Introducing Call of Duty: Mobile Season 11 — 6th Anniversary Call of Duty® | Best-Selling Video Game Franchise",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMWNaX1NzcHRfYTloX3B6Z0ZIc2FNOGJsMVZURmhVTnNMWUxXb0JBOVR0R010dk01QzVaQlhRUkdKTnlHN09kTl8tWU9jT290ZXJrQ19HZnZ6OXJKUUNKQTc5bkZiNGh2SkYxV3h1RDBVSTdGY1dRT2hqY0V1Q0Vibml1WG42T0k2WHlmM2tTaFlkcnc4M1dFSjRSUV9FSTA3NEtEZURXMEZPUW5hT3RTMUJKdV9EQm1nLURtQmxCTQ?oc=5",
+      "date": "2025-12-03T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSXRkMjhXeWpRcWhKbWRBWmxkUGVteWhkXzNsaFR0eHlFZ2hFY0VVRC1Ka0p1TEJsTE9hS2xIWmhlNGlvZ0lIRmJ6SDFSZUJRcUtIaTZ3cUZOSXVwdTJMTkMtMlFBRkU5QURNM1FBNWRKRzNsQ0dKU1FGMWJMWDl6eWhvVFJIVEU?oc=5",
+      "title": "Introducing Call of Duty: Mobile Season 10 — Vault AU79 - Call of Duty® | Best-Selling Video Game Franchise",
+      "description": "Introducing Call of Duty: Mobile Season 10 — Vault AU79 Call of Duty® | Best-Selling Video Game Franchise",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSXRkMjhXeWpRcWhKbWRBWmxkUGVteWhkXzNsaFR0eHlFZ2hFY0VVRC1Ka0p1TEJsTE9hS2xIWmhlNGlvZ0lIRmJ6SDFSZUJRcUtIaTZ3cUZOSXVwdTJMTkMtMlFBRkU5QURNM1FBNWRKRzNsQ0dKU1FGMWJMWDl6eWhvVFJIVEU?oc=5",
+      "date": "2025-10-29T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX3NFRnktOXRVR29XUjVvN0Rtb2U3RWtxVjllVUNnOEZJU3VwUFZNVDIyRHdrLXJfbmFGOXFWR0xwY1NvcUkzWG5fbGNxTUdxemVoanNIYUFPanJoeTRUWlhMMy16VGMzSmtlUHJpQWphS2NqTDI1OFV3TGw2aE1vUm0xblpTekoybDNZMm01Y1ZWN0hyZ2Z5eXdIZV9YRFRtREpUWTlzMWHSAbYBQVVfeXFMUGJNaDljbzZVWHg2ZTkwZ2ZrT1M0NHNrVHU1UnBRUWc1cFFtc3ZiRjJUejlmR1Z1TTZGOFRTR0V3anVscjNiSVJVQnpQNGd1N0NrR18yQkw1NE1EbHpRaGQ0Zl91cTZkdEJWLXdHTFQ5THhzcmN0QnRCZjUyRUFzZ2tlTGlZS2F1Z0dOU3RnbzFweHNfcEdnNGhPQjVMUndiM2R6WkNOWHc4cTBNQjNBVmpDcEtLMUE?oc=5",
+      "title": "Call of Duty Mobile and Gundam Collaboration Revealed | Outlook Respawn - Outlook Respawn",
+      "description": "Call of Duty Mobile and Gundam Collaboration Revealed | Outlook Respawn Outlook Respawn",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX3NFRnktOXRVR29XUjVvN0Rtb2U3RWtxVjllVUNnOEZJU3VwUFZNVDIyRHdrLXJfbmFGOXFWR0xwY1NvcUkzWG5fbGNxTUdxemVoanNIYUFPanJoeTRUWlhMMy16VGMzSmtlUHJpQWphS2NqTDI1OFV3TGw2aE1vUm0xblpTekoybDNZMm01Y1ZWN0hyZ2Z5eXdIZV9YRFRtREpUWTlzMWHSAbYBQVVfeXFMUGJNaDljbzZVWHg2ZTkwZ2ZrT1M0NHNrVHU1UnBRUWc1cFFtc3ZiRjJUejlmR1Z1TTZGOFRTR0V3anVscjNiSVJVQnpQNGd1N0NrR18yQkw1NE1EbHpRaGQ0Zl91cTZkdEJWLXdHTFQ5THhzcmN0QnRCZjUyRUFzZ2tlTGlZS2F1Z0dOU3RnbzFweHNfcEdnNGhPQjVMUndiM2R6WkNOWHc4cTBNQjNBVmpDcEtLMUE?oc=5",
+      "date": "2025-10-15T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeFpTYWhJcmdsQmkybUVmZ2pWemdmVFFiMjR6Y3RodTZXdjVNNHh1ZmRYdGhHdlJwYk1zWjVWcGwzSmN1R1ItMy00TjZzYjZsNm8xZTVKYWw4cXprRG5mSXh0WnBTREQ3YkNsSTBFOHVlLW9CY1J3c2RwbEtyZVNxLVVjdWVDcmwtNW5KOQ?oc=5",
+      "title": "Introducing Call of Duty: Mobile Season 9 — Midnight Rumble - Call of Duty® | Best-Selling Video Game Franchise",
+      "description": "Introducing Call of Duty: Mobile Season 9 — Midnight Rumble Call of Duty® | Best-Selling Video Game Franchise",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeFpTYWhJcmdsQmkybUVmZ2pWemdmVFFiMjR6Y3RodTZXdjVNNHh1ZmRYdGhHdlJwYk1zWjVWcGwzSmN1R1ItMy00TjZzYjZsNm8xZTVKYWw4cXprRG5mSXh0WnBTREQ3YkNsSTBFOHVlLW9CY1J3c2RwbEtyZVNxLVVjdWVDcmwtNW5KOQ?oc=5",
+      "date": "2025-09-25T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNEloMFAxWkl6b1o3aVg0YUNZdW5aRGVDNDVxc18zb21Fd3ozUm5jT0hWWEwtVWdMRUxrZkFiV2M3YnhCSW1wSWJCS1FFaUxoa2s5UlVsak9kbHlISnUzUnNvZ3YzeFdkZm1Cc1puVTFZTGpxQXVrRXkyaXFoMFRsVnBONDJicmkxQUVz?oc=5",
+      "title": "Introducing Call of Duty: Mobile Season 8 — Twilight Heist - Call of Duty® | Best-Selling Video Game Franchise",
+      "description": "Introducing Call of Duty: Mobile Season 8 — Twilight Heist Call of Duty® | Best-Selling Video Game Franchise",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNEloMFAxWkl6b1o3aVg0YUNZdW5aRGVDNDVxc18zb21Fd3ozUm5jT0hWWEwtVWdMRUxrZkFiV2M3YnhCSW1wSWJCS1FFaUxoa2s5UlVsak9kbHlISnUzUnNvZ3YzeFdkZm1Cc1puVTFZTGpxQXVrRXkyaXFoMFRsVnBONDJicmkxQUVz?oc=5",
+      "date": "2025-08-27T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZk9wclYzVzJiS3AwZ1RjR0xISi16LWVZNldQRHVkd1U2Q2RFTjIyZ1ZwSDAyblg1VFFBeXBoc29JVDJsVDJVNEJZMEFoX2xxdzJURjhKZlI1V0pSS3ZvYjVEYjIydXZhUDVvZjBYOWh0ZjhPMmVGUWlISGRxZDRYY1hQdTRFWThmWkNVOA?oc=5",
+      "title": "Introducing Call of Duty: Mobile Season 7 — Phantom Current - Call of Duty® | Best-Selling Video Game Franchise",
+      "description": "Introducing Call of Duty: Mobile Season 7 — Phantom Current Call of Duty® | Best-Selling Video Game Franchise",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZk9wclYzVzJiS3AwZ1RjR0xISi16LWVZNldQRHVkd1U2Q2RFTjIyZ1ZwSDAyblg1VFFBeXBoc29JVDJsVDJVNEJZMEFoX2xxdzJURjhKZlI1V0pSS3ZvYjVEYjIydXZhUDVvZjBYOWh0ZjhPMmVGUWlISGRxZDRYY1hQdTRFWThmWkNVOA?oc=5",
+      "date": "2025-07-23T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcEdBb3hGa1Y2Y0UxUXpwTUszbU4yWU96NGtaY2laZVF2M3l4dG1DSmpmay1xd2xablptdE5nSXpTQXlXZUdaZXBqX1JIcXBxenlndFlmOHppdWR1SkFoZUczeUFtLTR2TUY0OWFMT3k2djNhM05BejFRemxjenM4MngxSjF4dUdhenZfNzJzbzVwZU1LemcxMzI5NThvWUdTRGd2TnRNa1ZIelh1YTJqZEtfbU9EdTV6aXJxcVE5d2FrUmRlVk5NVjVpWWRwRjFpSW9XaXd4RFF2amFJbnBOR1E4bw?oc=5",
+      "title": "Call of Duty: Mobile – Activision Shares Details About the Season 6 ‘Gundams Arrive’ Update; All We Know - IGN India",
+      "description": "Call of Duty: Mobile – Activision Shares Details About the Season 6 ‘Gundams Arrive’ Update; All We Know IGN India",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcEdBb3hGa1Y2Y0UxUXpwTUszbU4yWU96NGtaY2laZVF2M3l4dG1DSmpmay1xd2xablptdE5nSXpTQXlXZUdaZXBqX1JIcXBxenlndFlmOHppdWR1SkFoZUczeUFtLTR2TUY0OWFMT3k2djNhM05BejFRemxjenM4MngxSjF4dUdhenZfNzJzbzVwZU1LemcxMzI5NThvWUdTRGd2TnRNa1ZIelh1YTJqZEtfbU9EdTV6aXJxcVE5d2FrUmRlVk5NVjVpWWRwRjFpSW9XaXd4RFF2amFJbnBOR1E4bw?oc=5",
+      "date": "2025-06-26T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObVVyNURRU2l6YXdkYUt5SjZGNmY0SGlGRWxQWldNNkRtTFFCSEU1cnFpaFZSUVgtV2dPNEZ0emFHcTVrZWRLWGpCOFNCYjdraFowc2tvMTRZZ2hlUlJ2b3k4XzBjTW5qeTFVcVdSZ2J2Z3lNV0pyT3h4cG93aUFSZmVkOVNnMXZGWk1jRGF3?oc=5",
+      "title": "Introducing Call of Duty: Mobile Season 6 — Gundams Arrive - Call of Duty® | Best-Selling Video Game Franchise",
+      "description": "Introducing Call of Duty: Mobile Season 6 — Gundams Arrive Call of Duty® | Best-Selling Video Game Franchise",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObVVyNURRU2l6YXdkYUt5SjZGNmY0SGlGRWxQWldNNkRtTFFCSEU1cnFpaFZSUVgtV2dPNEZ0emFHcTVrZWRLWGpCOFNCYjdraFowc2tvMTRZZ2hlUlJ2b3k4XzBjTW5qeTFVcVdSZ2J2Z3lNV0pyT3h4cG93aUFSZmVkOVNnMXZGWk1jRGF3?oc=5",
+      "date": "2025-06-25T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOHFQcWFDaVlIWEJCdWhNUTZGSVh3YXZCbTNiUWtrMjdoWkxvMVg1SnhIczNsd3JCb2FMLUhsZEFrb1hVakJoTDZjVG9aUzhzbXVIM09acjFMalpZaFZUQ1FDd3M4dkVzZXFJcm9pZ2tUMDJxXzlFbVFCaVppTmY3RmprTkxnRjE0TFlNRFoxODJRQk52WmxXRDBjQl84blQ4UkhwcTNFWFBhQTlrWlNqcVdjdw?oc=5",
+      "title": "Call of Duty Mobile x NieR: Automata crossover announced - KitGuru",
+      "description": "Call of Duty Mobile x NieR: Automata crossover announced KitGuru",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOHFQcWFDaVlIWEJCdWhNUTZGSVh3YXZCbTNiUWtrMjdoWkxvMVg1SnhIczNsd3JCb2FMLUhsZEFrb1hVakJoTDZjVG9aUzhzbXVIM09acjFMalpZaFZUQ1FDd3M4dkVzZXFJcm9pZ2tUMDJxXzlFbVFCaVppTmY3RmprTkxnRjE0TFlNRFoxODJRQk52WmxXRDBjQl84blQ4UkhwcTNFWFBhQTlrWlNqcVdjdw?oc=5",
+      "date": "2025-05-27T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yTE9MbWxQaUdsODlhQUlXSmpXMUd6MzZZR0p2Vzc1eUpTNVUxR29JM29VenZuemxlY3JFS1JQNzhuN0RSZ3ZmS2V4d29BLVRWZEdvTThrUUVibnhGNkFyQ01sN2MwYTdhbWpXdncwQS1jWFU?oc=5",
+      "title": "Call of Duty: Mobile adds Zoo Multiplayer map, Buy Stations, and NieR: Automata collab goodies in latest update - Pocket Gamer",
+      "description": "Call of Duty: Mobile adds Zoo Multiplayer map, Buy Stations, and NieR: Automata collab goodies in latest update Pocket Gamer",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yTE9MbWxQaUdsODlhQUlXSmpXMUd6MzZZR0p2Vzc1eUpTNVUxR29JM29VenZuemxlY3JFS1JQNzhuN0RSZ3ZmS2V4d29BLVRWZEdvTThrUUVibnhGNkFyQ01sN2MwYTdhbWpXdncwQS1jWFU?oc=5",
+      "date": "2025-05-24T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQmxPZmhLUkxSb0xMd09GNE9QLXhVTnFYdk9IUnpUb3dPeTd6Q2plemF1cWJwN3VQRW00bmc2al9NaHhPUEZOQktscFYwNUwxMGRtS2otTEdVbENuRzJtcGdLZWVVeE5vUFM0Mk9MeVFjZ0QtcDdqNkZBSzI1M2R1bUlxYjhTZlBtbmgtU0VfSzBtUQ?oc=5",
+      "title": "Introducing Call of Duty: Mobile Season 5 — Primal Reckoning - Call of Duty® | Best-Selling Video Game Franchise",
+      "description": "Introducing Call of Duty: Mobile Season 5 — Primal Reckoning Call of Duty® | Best-Selling Video Game Franchise",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQmxPZmhLUkxSb0xMd09GNE9QLXhVTnFYdk9IUnpUb3dPeTd6Q2plemF1cWJwN3VQRW00bmc2al9NaHhPUEZOQktscFYwNUwxMGRtS2otTEdVbENuRzJtcGdLZWVVeE5vUFM0Mk9MeVFjZ0QtcDdqNkZBSzI1M2R1bUlxYjhTZlBtbmgtU0VfSzBtUQ?oc=5",
+      "date": "2025-05-21T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd3FrRV93V3BHSGl4ZElzN0ZaV1FzWlRWR0M3VkRac19IRnNsVzNBLWJpa1dHeEV3b1FReERVblF1NW1iX3BycklHQ2p2QnY1Z1RPdXZWZGlDcEFoRFJvQ1ZPMWZ3U3ZQNEFRSmFHOHUwQ2NJLUJ6V3dtWWJOMGF0T05sWDBYV1ZHWlVB?oc=5",
+      "title": "COD Mobile Season 4 (2025) Balance Changes: Full List of Buffs and Nerfs - Esports.net",
+      "description": "COD Mobile Season 4 (2025) Balance Changes: Full List of Buffs and Nerfs Esports.net",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd3FrRV93V3BHSGl4ZElzN0ZaV1FzWlRWR0M3VkRac19IRnNsVzNBLWJpa1dHeEV3b1FReERVblF1NW1iX3BycklHQ2p2QnY1Z1RPdXZWZGlDcEFoRFJvQ1ZPMWZ3U3ZQNEFRSmFHOHUwQ2NJLUJ6V3dtWWJOMGF0T05sWDBYV1ZHWlVB?oc=5",
+      "date": "2025-04-23T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSXB0bDN6d2tGWERkcFZOVFNTWXRvSzI2MEdCQTQ1YXhmLU5ISkt4MFlNT01Kbnk4Y0t2VTdBMHhOTXpSendxY2c2TTRLajVRemlXMVVQQ3YwdHdwOENHZnVRVjBfTWgwZjJSS2VFZXBFQ1RkdE13SERISUZhS01uY25vN0k0cHZtVXFvcTd5eEktOC10NkhRWVI0TzhkYzFEOUIzc1NGQ1RTWUgzQmpV?oc=5",
+      "title": "Introducing Call of Duty: Mobile Season 3 — Cyber Mirage - Call of Duty® | Best-Selling Video Game Franchise",
+      "description": "Introducing Call of Duty: Mobile Season 3 — Cyber Mirage Call of Duty® | Best-Selling Video Game Franchise",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSXB0bDN6d2tGWERkcFZOVFNTWXRvSzI2MEdCQTQ1YXhmLU5ISkt4MFlNT01Kbnk4Y0t2VTdBMHhOTXpSendxY2c2TTRLajVRemlXMVVQQ3YwdHdwOENHZnVRVjBfTWgwZjJSS2VFZXBFQ1RkdE13SERISUZhS01uY25vN0k0cHZtVXFvcTd5eEktOC10NkhRWVI0TzhkYzFEOUIzc1NGQ1RTWUgzQmpV?oc=5",
+      "date": "2025-03-20T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQTdVT09xM3AwbGd1cExBVTMxZ2tmNmNBdUpOTk80QXJFNjBvckRINDFYMlZjUTBQMmhSRzJaVHl0RU40c2hGWElOLXkwdUp0WUQtRldlVUhTSmVNWG5LRUkwaGVGMWZPTlgybWpKMDJEREJnNzFHSVNMR3BHNzE0VjE2TEhHMkM4MGxqRkNIa1I2LWVxMFNuT1E0a0tad1BmMkFtcQ?oc=5",
+      "title": "Introducing Call of Duty: Mobile Season 1 — Wings of Vengeance - Call of Duty® | Best-Selling Video Game Franchise",
+      "description": "Introducing Call of Duty: Mobile Season 1 — Wings of Vengeance Call of Duty® | Best-Selling Video Game Franchise",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQTdVT09xM3AwbGd1cExBVTMxZ2tmNmNBdUpOTk80QXJFNjBvckRINDFYMlZjUTBQMmhSRzJaVHl0RU40c2hGWElOLXkwdUp0WUQtRldlVUhTSmVNWG5LRUkwaGVGMWZPTlgybWpKMDJEREJnNzFHSVNMR3BHNzE0VjE2TEhHMkM4MGxqRkNIa1I2LWVxMFNuT1E0a0tad1BmMkFtcQ?oc=5",
+      "date": "2025-01-09T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUVlZWJHSTFNZzNaWm1heklNRDUwT2hPc3RlREJBeGctMTlJbkV4UEg2YkVUdkhWMVdBaWVhT2tVd2lRc3ROZmFWNy10Y3dzR2VaWVBJRmRwMEtkaGhkMmpoaVgtc2xBNWIwS3BETVYxVjBTODB0T1ZmTTcyTFdraUJRV3hEYzI4SFVhV1pTdWNFR1ltSzY2elNtbWlWU3lQV2k3d2RkWWtXblllYkhKcVpJbzgyd9IBuwFBVV95cUxOT1hEa2VRZXpXRW5vNUNmMzRXMV8xQU1hc25XdndwOTFjdlI0T1R3QXIzSDExM2UtV3ZXandoV0tlakhPOEg1YTFXLVpUUVJmendmWkx2enhrYkNCR0JWYUpmTEdjZmpzX21JS0E0eW9EOWJ3X2Vob0NCaUxlTnAzV0ttbDNJcWRDbTNHZ3RRU1lrT2FKc3VuaGx2aFZ0MWV0MDFKQ0FLVE5lRjR0Q0pSclo0X1VaNnpIS3RR?oc=5",
+      "title": "COD Mobile Leaks: Major Weapon Adjustments in Season 1 2025 - SportsTak",
+      "description": "COD Mobile Leaks: Major Weapon Adjustments in Season 1 2025 SportsTak",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUVlZWJHSTFNZzNaWm1heklNRDUwT2hPc3RlREJBeGctMTlJbkV4UEg2YkVUdkhWMVdBaWVhT2tVd2lRc3ROZmFWNy10Y3dzR2VaWVBJRmRwMEtkaGhkMmpoaVgtc2xBNWIwS3BETVYxVjBTODB0T1ZmTTcyTFdraUJRV3hEYzI4SFVhV1pTdWNFR1ltSzY2elNtbWlWU3lQV2k3d2RkWWtXblllYkhKcVpJbzgyd9IBuwFBVV95cUxOT1hEa2VRZXpXRW5vNUNmMzRXMV8xQU1hc25XdndwOTFjdlI0T1R3QXIzSDExM2UtV3ZXandoV0tlakhPOEg1YTFXLVpUUVJmendmWkx2enhrYkNCR0JWYUpmTEdjZmpzX21JS0E0eW9EOWJ3X2Vob0NCaUxlTnAzV0ttbDNJcWRDbTNHZ3RRU1lrT2FKc3VuaGx2aFZ0MWV0MDFKQ0FLVE5lRjR0Q0pSclo0X1VaNnpIS3RR?oc=5",
+      "date": "2025-01-09T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0X3ZEUmRfajFndTZiNWszS0xBRmttcWNEbHNHMDJvVmsyaEluVDVjeGt4UkJzUkh4V2RuMXBfUVFoNF9udHJBNHZPU1hmRGNVZVdQUVpQSWdmZVBHY3hNV3pXaDNqb0ZsN1RKVEdhOUVQY3JidHlzdkd3SQ?oc=5",
+      "title": "Call of Duty Mobile brings the heat, or cold, with Winter War 2 this festive season - Pocket Gamer",
+      "description": "Call of Duty Mobile brings the heat, or cold, with Winter War 2 this festive season Pocket Gamer",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0X3ZEUmRfajFndTZiNWszS0xBRmttcWNEbHNHMDJvVmsyaEluVDVjeGt4UkJzUkh4V2RuMXBfUVFoNF9udHJBNHZPU1hmRGNVZVdQUVpQSWdmZVBHY3hNV3pXaDNqb0ZsN1RKVEdhOUVQY3JidHlzdkd3SQ?oc=5",
+      "date": "2024-12-09T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdnhGSWZqZG5WeFVXbmdfb1ZHd0t3ZHR5TmxOMnBVVTI5cW9NT21LSUY2THJ0aTI3ZjU4Ui11MXJQZUpnTS1SNmp3dV8xSDdqYm9PcG9JWFFzMHZuMHBLcHRsaFRGN3I1RVozUjNjVTg0ckd5aWdUWHNmNEFpR2YxcHNGOG5XV3d1UUttWk1xRU1CN1EyYTk0RE1SbDczSVUyYzZUeFRieVVqa2FZai1RVQ?oc=5",
+      "title": "Face the Cold in Call of Duty: Mobile Season 11 — Winter War 2 - Call of Duty® | Best-Selling Video Game Franchise",
+      "description": "Face the Cold in Call of Duty: Mobile Season 11 — Winter War 2 Call of Duty® | Best-Selling Video Game Franchise",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdnhGSWZqZG5WeFVXbmdfb1ZHd0t3ZHR5TmxOMnBVVTI5cW9NT21LSUY2THJ0aTI3ZjU4Ui11MXJQZUpnTS1SNmp3dV8xSDdqYm9PcG9JWFFzMHZuMHBLcHRsaFRGN3I1RVozUjNjVTg0ckd5aWdUWHNmNEFpR2YxcHNGOG5XV3d1UUttWk1xRU1CN1EyYTk0RE1SbDczSVUyYzZUeFRieVVqa2FZai1RVQ?oc=5",
+      "date": "2024-12-05T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeDhHY1RXRThHWEMtdGxwTEttQnc4TWEzbU5Xc1MxcG1KS0FRODlObl9QanNaMzB6ZWNXLTF0MENvMlVrYnJQQ1A1U2djMEFJeDUzejZocjByUENvdWFUQ1lmZDRXUFFHdXYwaUZLVDkwVzZxd3phY0taVG1rcGhzTDhfT1R5SzlzdlY4T0JFcXduSnVrZ3JKS0w0ZDdMVUdU0gGmAUFVX3lxTE9wUU9KTllWRnp1dmRvQWpCNkpQMHZKMDZrMFMzUUZrbWItM29JLXFMU3FxaXdsbXhsOV9XLUt2U1pKV01CdjFRMTBHeDEwUWRrbHI4b3F2MGhsY0FXMmtUQl9ZZUtXQ19VWThmSVBqNi1tYUdHVWh1TGxYRkNMUy1fcFdXODZTbmd0Z1M0S055VEluRngtRFpPR1R0bkhLTnQ4ZE5yU3c?oc=5",
+      "title": "COD Mobile 2024 Season 10: Top 5 Guns with Loadouts - India Today Gaming",
+      "description": "COD Mobile 2024 Season 10: Top 5 Guns with Loadouts India Today Gaming",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeDhHY1RXRThHWEMtdGxwTEttQnc4TWEzbU5Xc1MxcG1KS0FRODlObl9QanNaMzB6ZWNXLTF0MENvMlVrYnJQQ1A1U2djMEFJeDUzejZocjByUENvdWFUQ1lmZDRXUFFHdXYwaUZLVDkwVzZxd3phY0taVG1rcGhzTDhfT1R5SzlzdlY4T0JFcXduSnVrZ3JKS0w0ZDdMVUdU0gGmAUFVX3lxTE9wUU9KTllWRnp1dmRvQWpCNkpQMHZKMDZrMFMzUUZrbWItM29JLXFMU3FxaXdsbXhsOV9XLUt2U1pKV01CdjFRMTBHeDEwUWRrbHI4b3F2MGhsY0FXMmtUQl9ZZUtXQ19VWThmSVBqNi1tYUdHVWh1TGxYRkNMUy1fcFdXODZTbmd0Z1M0S055VEluRngtRFpPR1R0bkhLTnQ4ZE5yU3c?oc=5",
+      "date": "2024-11-17T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOW0tWDNwZU9FTWsyM1JGbjBuTkN4UWdXUXN6LVdUYnFSR0lOdWYzaERoYWpUU3VkZFhiRVYwMXFKeUh5R21oTXkyQkhNV2ZzNWMtWkEzWGJFdkdGWWNFeWlZUHNrTjNvVjRFc0lMeFBJZTFjYWtzbkVtaWkxT3phU1Q1ZWtyUm9xcHpHVEVLWQ?oc=5",
+      "title": "COD Mobile Season 10: Weapon Balances and more - InsideSport",
+      "description": "COD Mobile Season 10: Weapon Balances and more InsideSport",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOW0tWDNwZU9FTWsyM1JGbjBuTkN4UWdXUXN6LVdUYnFSR0lOdWYzaERoYWpUU3VkZFhiRVYwMXFKeUh5R21oTXkyQkhNV2ZzNWMtWkEzWGJFdkdGWWNFeWlZUHNrTjNvVjRFc0lMeFBJZTFjYWtzbkVtaWkxT3phU1Q1ZWtyUm9xcHpHVEVLWQ?oc=5",
+      "date": "2024-11-09T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbWxjNFIzNFpzMTU2d05SM3JvX1RINDhfbWtEYTUxWjhNQV9lU1dvRFdNUTJfVWJxUFdLQlczR3VzMEo0RGI5MEZLOHVWSVdQVlhGQ3k1Z3h6bXA3ZXNzbzZSRE1GMjFXU1RUQkx5WjBINzRhRmhIYjY3OW1TR0czdQ?oc=5",
+      "title": "Call of Duty: Mobile hits one billion downloads - Pocket Gamer.biz",
+      "description": "Call of Duty: Mobile hits one billion downloads Pocket Gamer.biz",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbWxjNFIzNFpzMTU2d05SM3JvX1RINDhfbWtEYTUxWjhNQV9lU1dvRFdNUTJfVWJxUFdLQlczR3VzMEo0RGI5MEZLOHVWSVdQVlhGQ3k1Z3h6bXA3ZXNzbzZSRE1GMjFXU1RUQkx5WjBINzRhRmhIYjY3OW1TR0czdQ?oc=5",
+      "date": "2024-11-06T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMldyb2RtTWl3a2FkTU4wN3Fnb0I4LUpnVjRndXpPa05rTEVPRjhMNE5SMmpKWjlOc3NsRHVKdFQ1TWNhaFZHbktKUmlIWjFqRklTbjZTYWliZ3c1MWFPbGxKOHptaE16NFE0THloc0NwcUV2NXltV2xqUE42SnhvNk1FMEdjNXRteE1Dd3c3VmFhcFl0LVNFSVBIOHpIMWxWX0ExNUwxdUVqVTVaWlpCemVR?oc=5",
+      "title": "Meet Your Fate in Call of Duty: Mobile Season 10 — 5th Anniversary! - Call of Duty® | Best-Selling Video Game Franchise",
+      "description": "Meet Your Fate in Call of Duty: Mobile Season 10 — 5th Anniversary! Call of Duty® | Best-Selling Video Game Franchise",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMldyb2RtTWl3a2FkTU4wN3Fnb0I4LUpnVjRndXpPa05rTEVPRjhMNE5SMmpKWjlOc3NsRHVKdFQ1TWNhaFZHbktKUmlIWjFqRklTbjZTYWliZ3c1MWFPbGxKOHptaE16NFE0THloc0NwcUV2NXltV2xqUE42SnhvNk1FMEdjNXRteE1Dd3c3VmFhcFl0LVNFSVBIOHpIMWxWX0ExNUwxdUVqVTVaWlpCemVR?oc=5",
+      "date": "2024-11-04T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQndaYUlkU21JUk9ta3NQYk13d0k0cnpMQVFuRDQxc0RhNzZYaklxdHdUbVN5ejVhVEsxdFdidk5MSkF2ck1ZamM2S1pZZjdYcnRpQjlwdXZpeTdUSXRSeVdPcE9PVGtiZi0ySDkzZ2RzN2o5elZLN0QwZl9NOVRoc2ZtNVg?oc=5",
+      "title": "COD Mobile Season 9 Balance Changes: All nerfs and buffs - Esports.net",
+      "description": "COD Mobile Season 9 Balance Changes: All nerfs and buffs Esports.net",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQndaYUlkU21JUk9ta3NQYk13d0k0cnpMQVFuRDQxc0RhNzZYaklxdHdUbVN5ejVhVEsxdFdidk5MSkF2ck1ZamM2S1pZZjdYcnRpQjlwdXZpeTdUSXRSeVdPcE9PVGtiZi0ySDkzZ2RzN2o5elZLN0QwZl9NOVRoc2ZtNVg?oc=5",
+      "date": "2024-09-30T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84dzBESTF1TUd2SGtlcXlLTE00V3VXZ0RHRnZIWUpjVnBwWDFNeWtLZUVmejcwOXFsLUpWdnhrS1QxWlhkWnVJRVNyZHhvYzhmRUNod1FSVjFpQ21GT0hjSllEX3pRRWhZ?oc=5",
+      "title": "Call of Duty: Mobile lets you battle hordes of the undead in Season 9 - Orbital Raiders - Pocket Gamer",
+      "description": "Call of Duty: Mobile lets you battle hordes of the undead in Season 9 - Orbital Raiders Pocket Gamer",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84dzBESTF1TUd2SGtlcXlLTE00V3VXZ0RHRnZIWUpjVnBwWDFNeWtLZUVmejcwOXFsLUpWdnhrS1QxWlhkWnVJRVNyZHhvYzhmRUNod1FSVjFpQ21GT0hjSllEX3pRRWhZ?oc=5",
+      "date": "2024-09-26T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUzZRMjZfUXhfSFZIbkxDOUc3djRFeUl4S09QV1lpczVwQ24xQWI3ZFh4RUsxelktaGNzdzQteEo2b0E4QXJ0Wkh1RDNidTAySTlOLXJ5MkJXMmRIeHU5WC00RnplNHBfcmRMZ3N3MktMRUJ5bkZvcUdxZDlKaERNMGxxeExGZVMtckRr?oc=5",
+      "title": "COD Mobile Season 7 Balance Changes Leaked; BP50 Left Untouched - Esports.net",
+      "description": "COD Mobile Season 7 Balance Changes Leaked; BP50 Left Untouched Esports.net",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUzZRMjZfUXhfSFZIbkxDOUc3djRFeUl4S09QV1lpczVwQ24xQWI3ZFh4RUsxelktaGNzdzQteEo2b0E4QXJ0Wkh1RDNidTAySTlOLXJ5MkJXMmRIeHU5WC00RnplNHBfcmRMZ3N3MktMRUJ5bkZvcUdxZDlKaERNMGxxeExGZVMtckRr?oc=5",
+      "date": "2024-07-26T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdEpiV2xZVVpTcVlZbVY1cXFVTEtMYUFmdlU2bHBERjZPLUxaUzdqTi1pbU1wOUh3RXFHTExKbExqY3dfWk0tdklaRFIwLXRxZVZXaXJVWXZ2OE5wLWJKSlNwbXU0R1dDQnRQVVBlV1dROHBrcGhWWm1hQ2pQRmhYUHlnUVEzRFAwNzk3Q1hSdHNPTnJrWnR2Q1hYOA?oc=5",
+      "title": "The Action Heats Up in Call of Duty: Mobile Season 7 — Eternal Ghost - Call of Duty® | Best-Selling Video Game Franchise",
+      "description": "The Action Heats Up in Call of Duty: Mobile Season 7 — Eternal Ghost Call of Duty® | Best-Selling Video Game Franchise",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdEpiV2xZVVpTcVlZbVY1cXFVTEtMYUFmdlU2bHBERjZPLUxaUzdqTi1pbU1wOUh3RXFHTExKbExqY3dfWk0tdklaRFIwLXRxZVZXaXJVWXZ2OE5wLWJKSlNwbXU0R1dDQnRQVVBlV1dROHBrcGhWWm1hQ2pQRmhYUHlnUVEzRFAwNzk3Q1hSdHNPTnJrWnR2Q1hYOA?oc=5",
+      "date": "2024-07-25T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUmtuVzhnS1Vxc1RmX1dfOURfcVVzc2c3S1NrMDZwTVFBLUFyQ2hOaVhvM20zang0dk1nWF9VU2ZXT1o5MTN0a09MTFI4QWNpTHdENkw1d0YtTjBGU3FOUnNZVUF4X0NzZF9aSlRKQWQ0Q1BuRTNXdTh6UUQ5TmhuY2dvYw?oc=5",
+      "title": "How to unlock Swarm scorestreak in COD Mobile Season 6 - GINX TV",
+      "description": "How to unlock Swarm scorestreak in COD Mobile Season 6 GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUmtuVzhnS1Vxc1RmX1dfOURfcVVzc2c3S1NrMDZwTVFBLUFyQ2hOaVhvM20zang0dk1nWF9VU2ZXT1o5MTN0a09MTFI4QWNpTHdENkw1d0YtTjBGU3FOUnNZVUF4X0NzZF9aSlRKQWQ0Q1BuRTNXdTh6UUQ5TmhuY2dvYw?oc=5",
+      "date": "2024-07-22T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIdjVvS00yY1FUeVF1aFhNODZzalN2bkoydUt0YndybVVjdVVNUmhOa0QxME12SC1xTGdNbDFYQnFhVmJuYUQtVUZZNXB2ODVNQ2hFaU5CQnJhcXZmbXA2dlV5ZWlUMGxLblhvNGVqeVBtbmM?oc=5",
+      "title": "COD Mobile Season 8 weapon balance changes - GINX TV",
+      "description": "COD Mobile Season 8 weapon balance changes GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIdjVvS00yY1FUeVF1aFhNODZzalN2bkoydUt0YndybVVjdVVNUmhOa0QxME12SC1xTGdNbDFYQnFhVmJuYUQtVUZZNXB2ODVNQ2hFaU5CQnJhcXZmbXA2dlV5ZWlUMGxLblhvNGVqeVBtbmM?oc=5",
+      "date": "2024-07-20T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLbTllNGJDMVdENmt5ZUgxZDNRMmhfRFlPYVNRMVF4bmhhSEMzUUcxX0thMElscjd1d0FVTjZCX1FTM1pmVmRjODBpZ3lCSHkwR3B6Y3lhZm9jTDFJVFZvcXBBUnY?oc=5",
+      "title": "COD Mobile Attack of the Undead return date revealed - GINX TV",
+      "description": "COD Mobile Attack of the Undead return date revealed GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLbTllNGJDMVdENmt5ZUgxZDNRMmhfRFlPYVNRMVF4bmhhSEMzUUcxX0thMElscjd1d0FVTjZCX1FTM1pmVmRjODBpZ3lCSHkwR3B6Y3lhZm9jTDFJVFZvcXBBUnY?oc=5",
+      "date": "2024-07-20T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xQ3ZrcVJnQXpra0l1elRmQzFQRHhpWFZuQzJQZFJUZkczVENDNjluLTZkaTRBX1AxZkN6ZVNMX2tiMUhHSWRXZ1VYVnBqTlhfUGZMZ3hTMFl3MHVjZEtON2NOYWVFdXd0VUlJVkpFdDBkNXA5eDNPUDJn?oc=5",
+      "title": "COD Mobile Season 1 2022 weapon balance changes - GINX TV",
+      "description": "COD Mobile Season 1 2022 weapon balance changes GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xQ3ZrcVJnQXpra0l1elRmQzFQRHhpWFZuQzJQZFJUZkczVENDNjluLTZkaTRBX1AxZkN6ZVNMX2tiMUhHSWRXZ1VYVnBqTlhfUGZMZ3hTMFl3MHVjZEtON2NOYWVFdXd0VUlJVkpFdDBkNXA5eDNPUDJn?oc=5",
+      "date": "2024-07-19T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zQ2FUalBsbUMtQXJZWGdfVTlQbHFKNUFIUVotaWZQMF9xZ2dJaTBxM0hhbEVKZEFYby1xVDR4UU5nSXVjNFRZd0Q4Z0JsbUJiUUg3Zk55X25xcVBZMkRIXzhyNEM4eDZDa1E?oc=5",
+      "title": "COD Mobile Season 5 balance changes – All nerfs and buffs - GINX TV",
+      "description": "COD Mobile Season 5 balance changes – All nerfs and buffs GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zQ2FUalBsbUMtQXJZWGdfVTlQbHFKNUFIUVotaWZQMF9xZ2dJaTBxM0hhbEVKZEFYby1xVDR4UU5nSXVjNFRZd0Q4Z0JsbUJiUUg3Zk55X25xcVBZMkRIXzhyNEM4eDZDa1E?oc=5",
+      "date": "2024-07-19T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd211M0VsSnk3aW5EZ0VsZTlTZy1PNEVnbW1iNVdBSjNaNEFRMm1mbzVNemVsX2F0STFvUE5TS09uOF9WRVBBRzJsZUxVVXhoajdrV2tVTGUyQjBWRm9TdU1fcW9adzQ4N0JSSUlROVdOWE8xcjNXeXUxZ191SGZJYm5Ka2M1T1l3UkNndXVn?oc=5",
+      "title": "COD Mobile Season 9 balance changes: All weapon nerfs and buffs - GINX TV",
+      "description": "COD Mobile Season 9 balance changes: All weapon nerfs and buffs GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd211M0VsSnk3aW5EZ0VsZTlTZy1PNEVnbW1iNVdBSjNaNEFRMm1mbzVNemVsX2F0STFvUE5TS09uOF9WRVBBRzJsZUxVVXhoajdrV2tVTGUyQjBWRm9TdU1fcW9adzQ4N0JSSUlROVdOWE8xcjNXeXUxZ191SGZJYm5Ka2M1T1l3UkNndXVn?oc=5",
+      "date": "2024-07-19T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRE5fOEczMDBFSTM3Y25MNWF2WFNNWGowOUN0WUQ0WUxLektTb2ZDUkdfNlEtTzB2ZUR1QXdPMFJkYUNCT2FqZmpiajBkdllBUTUyVTJFTFkzUVZ1Y3U0d2FyaVhHcDNQS19zWk1CZzJtaDQyVVNtamUyTnhlQ0tuQ1dXMGdTSG1GUUQyeXhyOEs0N2llN1RsUQ?oc=5",
+      "title": "Best weapons in COD Mobile Season 8: The strongest and most broken guns - GINX TV",
+      "description": "Best weapons in COD Mobile Season 8: The strongest and most broken guns GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRE5fOEczMDBFSTM3Y25MNWF2WFNNWGowOUN0WUQ0WUxLektTb2ZDUkdfNlEtTzB2ZUR1QXdPMFJkYUNCT2FqZmpiajBkdllBUTUyVTJFTFkzUVZ1Y3U0d2FyaVhHcDNQS19zWk1CZzJtaDQyVVNtamUyTnhlQ0tuQ1dXMGdTSG1GUUQyeXhyOEs0N2llN1RsUQ?oc=5",
+      "date": "2024-07-19T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSEFPUG1kUWdVY0Qybm1JVXRubFhmWGg0Q2FxdmYzQ3VLZ0lxS2hfWGJXRnN0bm56eWdBcElFZVZDSkw2RTdwazd3TTI3YklOc0J6UXZ2RTh1RDBKSHh2SEVFUlpOZlFvMUpLT1FwVUo0N0FxaDAzTVN6WTVsRmJBdDJadGhud2M2eVNocnhGUERhd0lrYUhRMTA4YnhQS2tCQ0R3NHNiLW11dnRhWHEwQkZwV1BMUQ?oc=5",
+      "title": "COD Mobile 2022 LMG tier list - Every light machine gun ranked from worst to best for Season 1 - GINX TV",
+      "description": "COD Mobile 2022 LMG tier list - Every light machine gun ranked from worst to best for Season 1 GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSEFPUG1kUWdVY0Qybm1JVXRubFhmWGg0Q2FxdmYzQ3VLZ0lxS2hfWGJXRnN0bm56eWdBcElFZVZDSkw2RTdwazd3TTI3YklOc0J6UXZ2RTh1RDBKSHh2SEVFUlpOZlFvMUpLT1FwVUo0N0FxaDAzTVN6WTVsRmJBdDJadGhud2M2eVNocnhGUERhd0lrYUhRMTA4YnhQS2tCQ0R3NHNiLW11dnRhWHEwQkZwV1BMUQ?oc=5",
+      "date": "2024-07-19T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1UnVSRGx4NHlsZlFadTBDaEtpOVh5ZkE3VDlVV1hVeGdLS3pGdV9vOVdiTlV2d3lxXzB4NzRjaHNTbF8yTll1bXEyU05ZVzh6bE1PXzlZbkdwWDRMQ2hQQS0zdkRNT3RQbFFOSkNR?oc=5",
+      "title": "COD Mobile Season 7 Meta Weapon Tier List – Best Guns - GINX TV",
+      "description": "COD Mobile Season 7 Meta Weapon Tier List – Best Guns GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1UnVSRGx4NHlsZlFadTBDaEtpOVh5ZkE3VDlVV1hVeGdLS3pGdV9vOVdiTlV2d3lxXzB4NzRjaHNTbF8yTll1bXEyU05ZVzh6bE1PXzlZbkdwWDRMQ2hQQS0zdkRNT3RQbFFOSkNR?oc=5",
+      "date": "2024-07-19T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTXNVczZ6dGZSc1l0T2ItVmhMZUdSRTJ6dW9KU0VFNW1ldWZrR3JRWXZUd2tCTDZ3cExaRjRpSW42VU9tQVlBT0x4Yzc4N3E1d18yY0Rxclczdmo5TktMUWpkZFZFRzg3cDZwMEUyWWlxWGNpc2xlTi1QVDhrSkljNXgyMVd1NTN0eWJkdUo2WFI3b21OM0pERTFkVzJxdFBOWDVvcHYtQlZGTDNrdGt3?oc=5",
+      "title": "COD Mobile LMG tier list – Every light machine gun ranked from best to worst for Season 8 - GINX TV",
+      "description": "COD Mobile LMG tier list – Every light machine gun ranked from best to worst for Season 8 GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTXNVczZ6dGZSc1l0T2ItVmhMZUdSRTJ6dW9KU0VFNW1ldWZrR3JRWXZUd2tCTDZ3cExaRjRpSW42VU9tQVlBT0x4Yzc4N3E1d18yY0Rxclczdmo5TktMUWpkZFZFRzg3cDZwMEUyWWlxWGNpc2xlTi1QVDhrSkljNXgyMVd1NTN0eWJkdUo2WFI3b21OM0pERTFkVzJxdFBOWDVvcHYtQlZGTDNrdGt3?oc=5",
+      "date": "2024-07-19T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sQW1WVzBZWWh1cXM1Wl8wTjNKR3NSaWE2X3Q1WEdPQldSa3dmWHk1eWNvdWpPTS1EYTZPaGR4aTJsVmlPLWJzSEtEZ2dOVVZjMkJKS0xRVG9Ub2lMQUdRc09SODdGYmdBYk4zMg?oc=5",
+      "title": "Best meta weapons in COD Mobile Season 5 – Strongest and most broken guns - GINX TV",
+      "description": "Best meta weapons in COD Mobile Season 5 – Strongest and most broken guns GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sQW1WVzBZWWh1cXM1Wl8wTjNKR3NSaWE2X3Q1WEdPQldSa3dmWHk1eWNvdWpPTS1EYTZPaGR4aTJsVmlPLWJzSEtEZ2dOVVZjMkJKS0xRVG9Ub2lMQUdRc09SODdGYmdBYk4zMg?oc=5",
+      "date": "2024-07-19T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRFMwcl93bXI2TDFIWjBGOEZtR3BkSEJrRGNHSGFHYWFkbFhoRGRjdzBYZDJ3VHQxal9Cc1RVZUR2c0ZFN1hOLWxadGVmTzM3bk1mb3ZRWmFvUXdvUjYxakhPZXNmb1hGckcyNEZ4cUdIdmhDS0lFMmVCTk5rbm1fcUpuUFNsRVZuYl9EZEpWSXpMQWMzYm56QWdTY0lOUXl0aXFidGM2aEdiWUpJOUow?oc=5",
+      "title": "COD Mobile LMG tier list – Every light machine gun ranked from worst to best for Season 9 - GINX TV",
+      "description": "COD Mobile LMG tier list – Every light machine gun ranked from worst to best for Season 9 GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRFMwcl93bXI2TDFIWjBGOEZtR3BkSEJrRGNHSGFHYWFkbFhoRGRjdzBYZDJ3VHQxal9Cc1RVZUR2c0ZFN1hOLWxadGVmTzM3bk1mb3ZRWmFvUXdvUjYxakhPZXNmb1hGckcyNEZ4cUdIdmhDS0lFMmVCTk5rbm1fcUpuUFNsRVZuYl9EZEpWSXpMQWMzYm56QWdTY0lOUXl0aXFidGM2aEdiWUpJOUow?oc=5",
+      "date": "2024-07-19T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY3F4ZlNvVW9SNnBqQkZrbC1INzY2SnQ2YTd0c0EyRmhkbDF6VkRORmpsV2F0ZDUzQTZMWFJsMHBNckRueVFhOU5jVmNBV05UVEJVelZ6UktyMFVwTGNMeFM0dVp3d2p5b2xuVWRXUTROTThkakctWTlSVUl5N1VOeGRtamFoT3RpcUM5SHlZWlY2dVNTSmtIU2hmcHJHQzV2MkhpZkdXYm9qeTFSSC05YmN2Vnc0bXYxTjdCSGtn?oc=5",
+      "title": "COD Mobile Sniper tier list - Every Sniper and Marksman Rifle ranked from best to worst for Season 6 - GINX TV",
+      "description": "COD Mobile Sniper tier list - Every Sniper and Marksman Rifle ranked from best to worst for Season 6 GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY3F4ZlNvVW9SNnBqQkZrbC1INzY2SnQ2YTd0c0EyRmhkbDF6VkRORmpsV2F0ZDUzQTZMWFJsMHBNckRueVFhOU5jVmNBV05UVEJVelZ6UktyMFVwTGNMeFM0dVp3d2p5b2xuVWRXUTROTThkakctWTlSVUl5N1VOeGRtamFoT3RpcUM5SHlZWlY2dVNTSmtIU2hmcHJHQzV2MkhpZkdXYm9qeTFSSC05YmN2Vnc0bXYxTjdCSGtn?oc=5",
+      "date": "2024-07-19T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSFQ2TkFQMmhXVDVfZWJvTktLQ2h4NHpDbF9MMUhGTDJLMlZGRUxFUk5mMVE5a1Q3ajRWMWFJeENmMzhZQW5ya1FPYThJYTFZeGppZzUyb3ZlUUNGSHkwaE5qc3pDRW00dm0wSjMySXVqb1JNblZ3d0hXaTBJRC1DR2ZZZjloOTBmcENHcjVfeWpaNDQw?oc=5",
+      "title": "Best weapons in COD Mobile Season 11: Strongest and most broken guns - GINX TV",
+      "description": "Best weapons in COD Mobile Season 11: Strongest and most broken guns GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSFQ2TkFQMmhXVDVfZWJvTktLQ2h4NHpDbF9MMUhGTDJLMlZGRUxFUk5mMVE5a1Q3ajRWMWFJeENmMzhZQW5ya1FPYThJYTFZeGppZzUyb3ZlUUNGSHkwaE5qc3pDRW00dm0wSjMySXVqb1JNblZ3d0hXaTBJRC1DR2ZZZjloOTBmcENHcjVfeWpaNDQw?oc=5",
+      "date": "2024-07-19T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNelFyTzBvejBOaTV4RVhuc2dWSUl0R0llZmM2SlFJa0V0S2d2ZVZyaDZGb3ozTW4yOHRHWXphSFVsd3RJdFRSY211cFJWSkxyb0FvTGJkV19QUFA3NmVvT2NhbF9wZldCYlNZZWVaUjFleHJUVXRyRlJQbGJyUWRGLXlfVFotNHRwbjZscS1PTFN6SVBZQ3hrZEV0VjRKemZWNVlmUkdFYlBHNTJFeHRGNkZVNkRyS05vczRDVjZ3?oc=5",
+      "title": "COD Mobile sniper tier list - Every sniper and marksman rifle ranked from best to worst for Season 7 - GINX TV",
+      "description": "COD Mobile sniper tier list - Every sniper and marksman rifle ranked from best to worst for Season 7 GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNelFyTzBvejBOaTV4RVhuc2dWSUl0R0llZmM2SlFJa0V0S2d2ZVZyaDZGb3ozTW4yOHRHWXphSFVsd3RJdFRSY211cFJWSkxyb0FvTGJkV19QUFA3NmVvT2NhbF9wZldCYlNZZWVaUjFleHJUVXRyRlJQbGJyUWRGLXlfVFotNHRwbjZscS1PTFN6SVBZQ3hrZEV0VjRKemZWNVlmUkdFYlBHNTJFeHRGNkZVNkRyS05vczRDVjZ3?oc=5",
+      "date": "2024-07-19T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wckN0QmtkVEFCdHh0eTZFMTRrSVNKZ3pQcWpOOW15THRuelByTnEzV1dJRkZjYzRCT2lWelhQZXBOZVNEOVJxTUgwcmNiaVJfUHcyVWoxNDNpdkR6NnhUMjFIVTRieHh5M3MyRzhWM2hPZHk0Vzdsbmx3?oc=5",
+      "title": "COD Mobile Switchblade X9 Guide – Best Loadout For Season 7 - GINX TV",
+      "description": "COD Mobile Switchblade X9 Guide – Best Loadout For Season 7 GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wckN0QmtkVEFCdHh0eTZFMTRrSVNKZ3pQcWpOOW15THRuelByTnEzV1dJRkZjYzRCT2lWelhQZXBOZVNEOVJxTUgwcmNiaVJfUHcyVWoxNDNpdkR6NnhUMjFIVTRieHh5M3MyRzhWM2hPZHk0Vzdsbmx3?oc=5",
+      "date": "2024-07-19T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSk4xT0UyZEFFTDVmYTRsTFBLMjVURlA5TU9HZHRvY0hWT0JRUnVMSE03cldFYlk1bjVrTUY5bkxjWTVUVlY0alRVQ3ZaY3BCcEJfYmdJM2JyV2dwZzNIUXROeWl2dHBXNXI1MTJoZVFpNEJXVUJiNjhEVnctU3NSYV9YaDc1SjBWTDBoRl85ejNoMDlaMWMxTWV6VFZJT2JlTFo2Vnh3eTY5dlNxM3Rr?oc=5",
+      "title": "COD Mobile LMG tier list – Every light machine gun ranked from worst to best for Season 6 - GINX TV",
+      "description": "COD Mobile LMG tier list – Every light machine gun ranked from worst to best for Season 6 GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSk4xT0UyZEFFTDVmYTRsTFBLMjVURlA5TU9HZHRvY0hWT0JRUnVMSE03cldFYlk1bjVrTUY5bkxjWTVUVlY0alRVQ3ZaY3BCcEJfYmdJM2JyV2dwZzNIUXROeWl2dHBXNXI1MTJoZVFpNEJXVUJiNjhEVnctU3NSYV9YaDc1SjBWTDBoRl85ejNoMDlaMWMxTWV6VFZJT2JlTFo2Vnh3eTY5dlNxM3Rr?oc=5",
+      "date": "2024-07-19T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zNWUzTUZLOTdkckNQSVpxM0wzWTAyYXE0M1ZUNzNDRUpHbGRLa0tMRDl5bWZFdnZON080OGpuOGVwdkU4SFVjMnFjWGlsYnNCZzVKdklqbHBBUVRJTjJ2QXh1RW9qS2Z1eE5OWjdEYS1iT3A3YVh6MjVjZDc?oc=5",
+      "title": "Best M13 gunsmith loadout for COD Mobile Season 8 - GINX TV",
+      "description": "Best M13 gunsmith loadout for COD Mobile Season 8 GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4zNWUzTUZLOTdkckNQSVpxM0wzWTAyYXE0M1ZUNzNDRUpHbGRLa0tMRDl5bWZFdnZON080OGpuOGVwdkU4SFVjMnFjWGlsYnNCZzVKdklqbHBBUVRJTjJ2QXh1RW9qS2Z1eE5OWjdEYS1iT3A3YVh6MjVjZDc?oc=5",
+      "date": "2024-07-19T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeUxVRWRXN2NPN3JXaklNTWJ0QkZEdWVDYUFMYUpXZDQ1bHliVHd3Tk1oajR3cmRXUkxFME5aVHpPejc5UFMwSFRaNm9GaVByY0hmSWVsQ2dzcGtNWGxjbUdBdVBjOVowQlZ0U1lxMnp5cXBrRlExcTl2RENGSUpyTTdzdUJ5b1l0TlVpRDFEYzEwTzdRa2RvejREOThQVXVjZGhNUFc2VG51RWRB?oc=5",
+      "title": "COD Mobile SMG tier list – Every submachine gun ranked from worst to best for Season 10 - GINX TV",
+      "description": "COD Mobile SMG tier list – Every submachine gun ranked from worst to best for Season 10 GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeUxVRWRXN2NPN3JXaklNTWJ0QkZEdWVDYUFMYUpXZDQ1bHliVHd3Tk1oajR3cmRXUkxFME5aVHpPejc5UFMwSFRaNm9GaVByY0hmSWVsQ2dzcGtNWGxjbUdBdVBjOVowQlZ0U1lxMnp5cXBrRlExcTl2RENGSUpyTTdzdUJ5b1l0TlVpRDFEYzEwTzdRa2RvejREOThQVXVjZGhNUFc2VG51RWRB?oc=5",
+      "date": "2024-07-19T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX1VVd2R6WC10VnNPUkg2OXIzZjB4YmQxN0ZoQmFJckRCdWdMMWNsMDMySjZreVdTYnlmQzRneUpLWWVoWFM2bVRYeE1VSWhhM0tXTE5pZ29tRExNT0hXNVFNRzlQcTZhVEN2UDZteU5pV1dfZm5jdmtid1RYQkd1QXk4eURhTENqY251SUIxTndiYjJZc0NhTk1kcFJTOW5xUVZPOFNRM2FXdHN0RTc0?oc=5",
+      "title": "COD Mobile 2022 AR tier list – Every assault rifle ranked from best to worst for Season 1 - GINX TV",
+      "description": "COD Mobile 2022 AR tier list – Every assault rifle ranked from best to worst for Season 1 GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX1VVd2R6WC10VnNPUkg2OXIzZjB4YmQxN0ZoQmFJckRCdWdMMWNsMDMySjZreVdTYnlmQzRneUpLWWVoWFM2bVRYeE1VSWhhM0tXTE5pZ29tRExNT0hXNVFNRzlQcTZhVEN2UDZteU5pV1dfZm5jdmtid1RYQkd1QXk4eURhTENqY251SUIxTndiYjJZc0NhTk1kcFJTOW5xUVZPOFNRM2FXdHN0RTc0?oc=5",
+      "date": "2024-07-19T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJRG5QdXJGVTFTbkFSNTN1M1hfbF9JLW1TdkVoQ3NMSGtlaHdTLWIxcVNzbGxXVVlHWG05WnhZU3BaT1BUemF3QzliWWszMVJlTmswby14RkZ2V1JLQVBYalNwVUVfeVdsY3JUdkl0dVRxbTlXd1ppcnZB?oc=5",
+      "title": "Best MAC-10 Gunsmith Loadout For COD Mobile Season 7 - GINX TV",
+      "description": "Best MAC-10 Gunsmith Loadout For COD Mobile Season 7 GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBJRG5QdXJGVTFTbkFSNTN1M1hfbF9JLW1TdkVoQ3NMSGtlaHdTLWIxcVNzbGxXVVlHWG05WnhZU3BaT1BUemF3QzliWWszMVJlTmswby14RkZ2V1JLQVBYalNwVUVfeVdsY3JUdkl0dVRxbTlXd1ppcnZB?oc=5",
+      "date": "2024-07-19T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPN3k5ZzhZdGNOWXBpd0xtNzV6WHRsREdCclBtSmpmY3lJb1BjYVIxcnVza09Iek1oNUlsU0FkSWNZNkhTeFVxYTlVTXN6M1RsQ1ROM05CTFZ5REJVbzdMa0RFd195TmpwdDA0SHNscw?oc=5",
+      "title": "Best Koshka sniper loadout for COD Mobile Season 4 - GINX TV",
+      "description": "Best Koshka sniper loadout for COD Mobile Season 4 GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPN3k5ZzhZdGNOWXBpd0xtNzV6WHRsREdCclBtSmpmY3lJb1BjYVIxcnVza09Iek1oNUlsU0FkSWNZNkhTeFVxYTlVTXN6M1RsQ1ROM05CTFZ5REJVbzdMa0RFd195TmpwdDA0SHNscw?oc=5",
+      "date": "2024-07-19T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2VE1WS3pEb2QyemdGRk4xWk1KeXNDNk0zb3U4djY2RjhlU3pYeVBGLVBDZThObGlSSWYxRTVfVjRYb2tiekF6dGV6ZUJkQTZpM3JlZ3loYTBYNjNwRkNWLU44Y2FmWmRHVWlURnVGRQ?oc=5",
+      "title": "Best SKS Loadout In COD Mobile Season 8 - GINX TV",
+      "description": "Best SKS Loadout In COD Mobile Season 8 GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2VE1WS3pEb2QyemdGRk4xWk1KeXNDNk0zb3U4djY2RjhlU3pYeVBGLVBDZThObGlSSWYxRTVfVjRYb2tiekF6dGV6ZUJkQTZpM3JlZ3loYTBYNjNwRkNWLU44Y2FmWmRHVWlURnVGRQ?oc=5",
+      "date": "2024-07-19T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUzBLVVkzU2hfRGt0U1ZQRENiVEJ0Z25Pd1lVSUNrTkp6VzFMbC1nTDZ5RVluM0ZMOFU1Y1RSczVWSFFza3BCWHNoNkhxMUZJZjY1cTB3amdJeGx0aHRNVTJwTF9IMEVGV3pRNjFtbV95d0xpWjBxQWQwb245YVFkYlRkbGN4V1E2amkyYTF4MVBrZDFMU3NtMA?oc=5",
+      "title": "Best weapons in COD Mobile Season 9: The strongest and most broken guns - GINX TV",
+      "description": "Best weapons in COD Mobile Season 9: The strongest and most broken guns GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUzBLVVkzU2hfRGt0U1ZQRENiVEJ0Z25Pd1lVSUNrTkp6VzFMbC1nTDZ5RVluM0ZMOFU1Y1RSczVWSFFza3BCWHNoNkhxMUZJZjY1cTB3amdJeGx0aHRNVTJwTF9IMEVGV3pRNjFtbV95d0xpWjBxQWQwb245YVFkYlRkbGN4V1E2amkyYTF4MVBrZDFMU3NtMA?oc=5",
+      "date": "2024-07-19T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pak8tMHQ5M2RGNnBOM1RELXYtVzVkek04YmhzVV80TnBhVWIwVkdYbDdPc3hUNm1CdmFhTUJnVmtJT1E1STk4Y1Vjb2l1NzU5Q01HVnZWSjJMa2JKYlhUZWptQlRyaEEyblRLam1Nbld2SGljRUt5RnNB?oc=5",
+      "title": "Best Switchblade X9 Loadout In COD Mobile Season 8 - GINX TV",
+      "description": "Best Switchblade X9 Loadout In COD Mobile Season 8 GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pak8tMHQ5M2RGNnBOM1RELXYtVzVkek04YmhzVV80TnBhVWIwVkdYbDdPc3hUNm1CdmFhTUJnVmtJT1E1STk4Y1Vjb2l1NzU5Q01HVnZWSjJMa2JKYlhUZWptQlRyaEEyblRLam1Nbld2SGljRUt5RnNB?oc=5",
+      "date": "2024-07-19T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMWNEVlNySlViZTBtbTFWSHRsMDEtdExXRzlJc0FLamRaRDhDVWxKTkVjZ0IzMUlRNGFWX1Z2a1FBcFhkbXZ0TUlyWkplUmt3cTRqMVdIWGZQVndsaEZZa3pqN3pGRF90Mm5jQ1Q5YzFkMklEb3p2UTZ1QTdlNzVtUU1SR1YxeHo2dF9xOE12VDRmOU9vaFY0VQ?oc=5",
+      "title": "Best weapons in COD Mobile Season 10: Strongest and most broken weapons - GINX TV",
+      "description": "Best weapons in COD Mobile Season 10: Strongest and most broken weapons GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMWNEVlNySlViZTBtbTFWSHRsMDEtdExXRzlJc0FLamRaRDhDVWxKTkVjZ0IzMUlRNGFWX1Z2a1FBcFhkbXZ0TUlyWkplUmt3cTRqMVdIWGZQVndsaEZZa3pqN3pGRF90Mm5jQ1Q5YzFkMklEb3p2UTZ1QTdlNzVtUU1SR1YxeHo2dF9xOE12VDRmOU9vaFY0VQ?oc=5",
+      "date": "2024-07-19T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82aVgwcEpMYlBxS1kzdmNZVllCaVV1R2dxalhlaDVKeUtjSnI5ZWpuLXl4OUtjbHBVSzNWTmNKWC1UaElQaXBRNEZNUTJQSW5pM2xKZWU3SzNQNjFwVHFvWWJRdmctZllWdnFZ?oc=5",
+      "title": "COD Mobile Season 2 APK and OBB download links - GINX TV",
+      "description": "COD Mobile Season 2 APK and OBB download links GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82aVgwcEpMYlBxS1kzdmNZVllCaVV1R2dxalhlaDVKeUtjSnI5ZWpuLXl4OUtjbHBVSzNWTmNKWC1UaElQaXBRNEZNUTJQSW5pM2xKZWU3SzNQNjFwVHFvWWJRdmctZllWdnFZ?oc=5",
+      "date": "2024-07-19T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT0xVR2lBeTYzNkpzTU50ZTFiWDJJcjI5dThxRl9wMUstS0JNNHdvb1d1bFlPUF9FQXlsQ25iSmFZd1RsdkdPNV8tamZnUTBhS09oeTNrS1RzYlBoeFdyaGJDMUo5Sm1abDZCdHljQlV4WGlpNi1RVndfaHN5TDF5Qy04amFBSXp6ZDhVeXB3bGlBaEczSDJEbTk3eWt3ZkQxc2hWQzJ5TEg1QUZLS1BDQ1p6dzdxdE9vUTNpbGNrQQ?oc=5",
+      "title": "COD Mobile sniper tier list - Every Sniper and Marksman Rifle ranked from best to worst for Season 11 - GINX TV",
+      "description": "COD Mobile sniper tier list - Every Sniper and Marksman Rifle ranked from best to worst for Season 11 GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT0xVR2lBeTYzNkpzTU50ZTFiWDJJcjI5dThxRl9wMUstS0JNNHdvb1d1bFlPUF9FQXlsQ25iSmFZd1RsdkdPNV8tamZnUTBhS09oeTNrS1RzYlBoeFdyaGJDMUo5Sm1abDZCdHljQlV4WGlpNi1RVndfaHN5TDF5Qy04amFBSXp6ZDhVeXB3bGlBaEczSDJEbTk3eWt3ZkQxc2hWQzJ5TEg1QUZLS1BDQ1p6dzdxdE9vUTNpbGNrQQ?oc=5",
+      "date": "2024-07-19T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YblIxY0ZYSVdnOWNOV3ViTTAteWxVWnNRUWVHMFNFYXc5XzRNQzU4N2F3bmpXcE9XTmlwYWtYVUhDaGpWblQ0WmZFQ3RWN0tsVXdGd3NzNWVtWjVyRmQwMzFwZ0NOX2V4SGdUT2YzWTdyUQ?oc=5",
+      "title": "Best Kilo 141 Loadout In COD Mobile Season 8 - GINX TV",
+      "description": "Best Kilo 141 Loadout In COD Mobile Season 8 GINX TV",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5YblIxY0ZYSVdnOWNOV3ViTTAteWxVWnNRUWVHMFNFYXc5XzRNQzU4N2F3bmpXcE9XTmlwYWtYVUhDaGpWblQ0WmZFQ3RWN0tsVXdGd3NzNWVtWjVyRmQwMzFwZ0NOX2V4SGdUT2YzWTdyUQ?oc=5",
+      "date": "2024-07-19T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE04Z1lLS2NnaGRVR1lueTdDS2J0RXBaSV9WV1MtaVQ1b2NxTFlzSXFoVW9uVXVwZFhuZnc2UUwwTHBHeTdGTWMwd2xsN1UxOWVPQURmendqZlJTSzU0SDkxNWtYQkxybXg4SFNkRE5YVktkYm84OFlLaVRjcw?oc=5",
+      "title": "Can You Get the Overkill Perk in COD Mobile? - Prima Games",
+      "description": "Can You Get the Overkill Perk in COD Mobile? Prima Games",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE04Z1lLS2NnaGRVR1lueTdDS2J0RXBaSV9WV1MtaVQ1b2NxTFlzSXFoVW9uVXVwZFhuZnc2UUwwTHBHeTdGTWMwd2xsN1UxOWVPQURmendqZlJTSzU0SDkxNWtYQkxybXg4SFNkRE5YVktkYm84OFlLaVRjcw?oc=5",
+      "date": "2024-07-15T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LODJId2UxQlYxbzRUTVFQaVI5OHN2ZjBNaGU4THIydjBUMWlVMngzMUhOSXJvcklIaEVPT0dXRGVEazZNVmhfXzVPcVBuTkN5OV9SeUdic2xMazdRVFNXYlJrRWJ0WjVk?oc=5",
+      "title": "Call of Duty: Mobile brings on the beat with Season 6 - Synthwave Showdown, plus new in-game goodies up for grabs - Pocket Gamer",
+      "description": "Call of Duty: Mobile brings on the beat with Season 6 - Synthwave Showdown, plus new in-game goodies up for grabs Pocket Gamer",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1LODJId2UxQlYxbzRUTVFQaVI5OHN2ZjBNaGU4THIydjBUMWlVMngzMUhOSXJvcklIaEVPT0dXRGVEazZNVmhfXzVPcVBuTkN5OV9SeUdic2xMazdRVFNXYlJrRWJ0WjVk?oc=5",
+      "date": "2024-06-21T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDZqdUtSTzRuY1ZkcVROSFJ4aGIwQjJoV0plbEN2ZkhiakRySlN5a2NaMGdsczkwUlJ5RG45OUJMdmpRS01ENk5Yd2hzRFN0OHI0azR4UVZmb0pEYXdNVDYtM25hRkwycDhDWlVsWFl2eTlyUVdVM1lxa2t6OExIZ2JadGtvZW9BNnQxam1oUEh4Ul9GMFRzc3N2Q2J2enVMV0E?oc=5",
+      "title": "Bump the Tunes in Call of Duty: Mobile Season 6 — Synthwave Showdown - Call of Duty® | Best-Selling Video Game Franchise",
+      "description": "Bump the Tunes in Call of Duty: Mobile Season 6 — Synthwave Showdown Call of Duty® | Best-Selling Video Game Franchise",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDZqdUtSTzRuY1ZkcVROSFJ4aGIwQjJoV0plbEN2ZkhiakRySlN5a2NaMGdsczkwUlJ5RG45OUJMdmpRS01ENk5Yd2hzRFN0OHI0azR4UVZmb0pEYXdNVDYtM25hRkwycDhDWlVsWFl2eTlyUVdVM1lxa2t6OExIZ2JadGtvZW9BNnQxam1oUEh4Ul9GMFRzc3N2Q2J2enVMV0E?oc=5",
+      "date": "2024-06-20T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObVRKZVZQSTVIRi1oQ3JJRlIycmtGZTB3WUIzUTl5R3dBS3FRQkJ2d1FvS2tHczgzQzJQVkh2NFJkMFlrVVFEM2hwR292UnBtaTRvZVhoY01HY2dWM0twR1B4ZjhQc1RfdnV1TDRRMmJzazBBRlhWT2M1d3BLTzR4SFJreEwtQQ?oc=5",
+      "title": "COD Mobile Season 5 (2024) Patch Notes: Weapon Adjustment, Battle Pass & Lucky Draws - EarlyGame",
+      "description": "COD Mobile Season 5 (2024) Patch Notes: Weapon Adjustment, Battle Pass & Lucky Draws EarlyGame",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObVRKZVZQSTVIRi1oQ3JJRlIycmtGZTB3WUIzUTl5R3dBS3FRQkJ2d1FvS2tHczgzQzJQVkh2NFJkMFlrVVFEM2hwR292UnBtaTRvZVhoY01HY2dWM0twR1B4ZjhQc1RfdnV1TDRRMmJzazBBRlhWT2M1d3BLTzR4SFJreEwtQQ?oc=5",
+      "date": "2024-05-14T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSlRSdFFJS05GMWNuRGpPdEgyOUNBU0xmc09xd3VlMVUtVXNaY2lXT0pVY2pqSkZ6ejdFRDVHUE5QOEs3ZjQyNi1xZzZsMnNfWnlycER4Q200UXdLMzVKRnVvcjBkYkxKX0RGQ3lNam5TMVNNVktJMnpLUjNudUlyZHVib2FabTV2bjRub0VvTQ?oc=5",
+      "title": "CoD Mobile Season 4 early patch notes: Release date, new weapon, mode, more - CharlieINTEL.com",
+      "description": "CoD Mobile Season 4 early patch notes: Release date, new weapon, mode, more CharlieINTEL.com",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSlRSdFFJS05GMWNuRGpPdEgyOUNBU0xmc09xd3VlMVUtVXNaY2lXT0pVY2pqSkZ6ejdFRDVHUE5QOEs3ZjQyNi1xZzZsMnNfWnlycER4Q200UXdLMzVKRnVvcjBkYkxKX0RGQ3lNam5TMVNNVktJMnpLUjNudUlyZHVib2FabTV2bjRub0VvTQ?oc=5",
+      "date": "2024-04-11T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DZzJuaHczcXBCMUVfUWhPRVpaV3V2b0hPU0ItWFhlTEdpTHlKeUdsV01kQUI5NzdnTkQ5ZTdVSFNLV2hNcFd1ZThUTU8zZUJPWXdDVnRfN0UydU1IbS03NHg4d2ZpRlNFTTA5RU41QVlHeThH?oc=5",
+      "title": "How to fix CoD Mobile not starting - Esports.gg",
+      "description": "How to fix CoD Mobile not starting Esports.gg",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DZzJuaHczcXBCMUVfUWhPRVpaV3V2b0hPU0ItWFhlTEdpTHlKeUdsV01kQUI5NzdnTkQ5ZTdVSFNLV2hNcFd1ZThUTU8zZUJPWXdDVnRfN0UydU1IbS03NHg4d2ZpRlNFTTA5RU41QVlHeThH?oc=5",
+      "date": "2024-03-12T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeW1JVDJPSkF6ai1MY3czbGVId1JyRDZEZEVoeHBmbXFWc080YXJhS19iMkpoalNTMXZXUmF4eHEyVDdEVlROQXM4ZDJNTzMyX3MycDRPTWpkdF8wejVBNktBZ3h3Wms5YktCeEJ1OWZnMWJ4RmRQMG0zVzBLRGNGb29jRW94ek8yc3MyN1dQRTRVcUJHQkQydlBTcmdaOGlwdTBtSjNtQ1MyRTBPSWFHNURIMnpYTEk?oc=5",
+      "title": "Celebrate the Year of the Dragon in Call of Duty: Mobile Season 2 — Lunar Dragon - Call of Duty® | Best-Selling Video Game Franchise",
+      "description": "Celebrate the Year of the Dragon in Call of Duty: Mobile Season 2 — Lunar Dragon Call of Duty® | Best-Selling Video Game Franchise",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeW1JVDJPSkF6ai1MY3czbGVId1JyRDZEZEVoeHBmbXFWc080YXJhS19iMkpoalNTMXZXUmF4eHEyVDdEVlROQXM4ZDJNTzMyX3MycDRPTWpkdF8wejVBNktBZ3h3Wms5YktCeEJ1OWZnMWJ4RmRQMG0zVzBLRGNGb29jRW94ek8yc3MyN1dQRTRVcUJHQkQydlBTcmdaOGlwdTBtSjNtQ1MyRTBPSWFHNURIMnpYTEk?oc=5",
+      "date": "2024-02-02T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EYVFYX3hndE5KV3Y3M2FTaU9MRE41bmZzbGFGRkhuRmw2czdPcUI1S0lnNE02eXhhLUh2bkhFRl91MkJ6dXFfOHhUeEFGNTNKVTdPVjloWUJFM3Z2Mk8tcjRncVdTRENkNlRNd3hQZnQ?oc=5",
+      "title": "CoD Mobile PC: Leaked requirements, graphic updates, connectivity, more - CharlieINTEL.com",
+      "description": "CoD Mobile PC: Leaked requirements, graphic updates, connectivity, more CharlieINTEL.com",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EYVFYX3hndE5KV3Y3M2FTaU9MRE41bmZzbGFGRkhuRmw2czdPcUI1S0lnNE02eXhhLUh2bkhFRl91MkJ6dXFfOHhUeEFGNTNKVTdPVjloWUJFM3Z2Mk8tcjRncVdTRENkNlRNd3hQZnQ?oc=5",
+      "date": "2024-01-16T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM1dQSEZFQ3V5VWZJR2RKX25YOVc3XzJ1ZThjemtVT3dmYkRRR0E5aHV4RF9VTDZTb0E1R0JfQjY1N0FBZm9oek53YUh2bTl4Q1RUMmNmRVBFSmMtd2I0YXk1ejJQNi1RbWlPT2NwWXJrS1pwMG83bVdIOXF2TVRvd0pBb1ZfRTFweWxHSVplb19VYVladVVrU3dVaWlDeFdnUEE?oc=5",
+      "title": "CoD Mobile Season 1: Release date, LW3-Tundra, Atrium map, more - CharlieINTEL.com",
+      "description": "CoD Mobile Season 1: Release date, LW3-Tundra, Atrium map, more CharlieINTEL.com",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM1dQSEZFQ3V5VWZJR2RKX25YOVc3XzJ1ZThjemtVT3dmYkRRR0E5aHV4RF9VTDZTb0E1R0JfQjY1N0FBZm9oek53YUh2bTl4Q1RUMmNmRVBFSmMtd2I0YXk1ejJQNi1RbWlPT2NwWXJrS1pwMG83bVdIOXF2TVRvd0pBb1ZfRTFweWxHSVplb19VYVladVVrU3dVaWlDeFdnUEE?oc=5",
+      "date": "2024-01-11T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbS1WbGVJRDBZc0E3RTR1TDA3MFU0Y2tSVVRxU1VzRDBlS0RPOUtTdU43ZjdLZ0EtSEE2THdpblZxUGFZaU5nWHRkYldYNEVhYWhfcGtfdzRDQzhQV2RwcVJVN0d0S0NuV0wtbkFNSjNzaVozOEJvaTg3Q0p5cGNETnZQcU9kT2JkdG5BS1d6STl2djliMEU2WDFTOERjczJhTGVPY3hmeVh6ZXI0Qzgw?oc=5",
+      "title": "Kick Off the New Year in Call of Duty: Mobile Season 1 — Soldier’s Tale - Call of Duty® | Best-Selling Video Game Franchise",
+      "description": "Kick Off the New Year in Call of Duty: Mobile Season 1 — Soldier’s Tale Call of Duty® | Best-Selling Video Game Franchise",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbS1WbGVJRDBZc0E3RTR1TDA3MFU0Y2tSVVRxU1VzRDBlS0RPOUtTdU43ZjdLZ0EtSEE2THdpblZxUGFZaU5nWHRkYldYNEVhYWhfcGtfdzRDQzhQV2RwcVJVN0d0S0NuV0wtbkFNSjNzaVozOEJvaTg3Q0p5cGNETnZQcU9kT2JkdG5BS1d6STl2djliMEU2WDFTOERjczJhTGVPY3hmeVh6ZXI0Qzgw?oc=5",
+      "date": "2024-01-08T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUUZHTG85RG8wdE5iNUdhUG85a2ZGak40MUl5ejNIUkR1X21BVEh6bmpNejhlc2FPbnM3WUJDc0U0OWRna3MzUlFJbC01ci1CUTU0aFVSX2NSNWozcUJMSWFTQlBKZzhTSXVxZEd4Nl80Um80d3pqYktldHpJWE5BQTB4NGZxd1hyRnJJTGFMOA?oc=5",
+      "title": "Call of Duty: Mobile - Official Season 1: Soldier's Tale Trailer - IGN",
+      "description": "Call of Duty: Mobile - Official Season 1: Soldier's Tale Trailer IGN",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUUZHTG85RG8wdE5iNUdhUG85a2ZGak40MUl5ejNIUkR1X21BVEh6bmpNejhlc2FPbnM3WUJDc0U0OWRna3MzUlFJbC01ci1CUTU0aFVSX2NSNWozcUJMSWFTQlBKZzhTSXVxZEd4Nl80Um80d3pqYktldHpJWE5BQTB4NGZxd1hyRnJJTGFMOA?oc=5",
+      "date": "2024-01-08T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ1NfSW1UWXFMcFJJaGFOOTZqVGdyeFNsRE0tSV9xNGlvMWgwa184VF9sRnBqWWdPMnY1elo4bS13NjlId1pRX2EzNldreUxXbkpaMDJMQTVrcG9rZGdxUEoxMHM1RGRrZHFDR29paDNxeGx1V3MyUmtvcDNmNDFxUWxONFZac1RhSTROb3N2Z3hoRk5CRGFOUFBQMXEzbE5MSHc?oc=5",
+      "title": "CoD Mobile Season 7 early patch notes: Release date, new map, weapon, Safeguard mode, more - www.charlieintel.com",
+      "description": "CoD Mobile Season 7 early patch notes: Release date, new map, weapon, Safeguard mode, more www.charlieintel.com",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ1NfSW1UWXFMcFJJaGFOOTZqVGdyeFNsRE0tSV9xNGlvMWgwa184VF9sRnBqWWdPMnY1elo4bS13NjlId1pRX2EzNldreUxXbkpaMDJMQTVrcG9rZGdxUEoxMHM1RGRrZHFDR29paDNxeGx1V3MyUmtvcDNmNDFxUWxONFZac1RhSTROb3N2Z3hoRk5CRGFOUFBQMXEzbE5MSHc?oc=5",
+      "date": "2023-07-28T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaE82YVVneEY4YjdIVFZKUTgzUllueS1hSi16WlZsMlRncy1Gc1lfbDFxY1NZQUhnTGhsNTR3M05qaGNjckhCSVpVVUxpa2gzQTc0ZDNHWEJzUktTenMydVdQQkxsQzNnUEpkQkprbG92NllTQzdTQTFMLXpwOEU3cUFoMmFUNDh4MFFpVEliV2JPbURVSy10T0FiQ3dicVdCNEswMTh5QThHR0NXSzBJaTd5QQ?oc=5",
+      "title": "Everything in COD Mobile Season 5 update: New map, Search & Rescue, more - Dexerto",
+      "description": "Everything in COD Mobile Season 5 update: New map, Search & Rescue, more Dexerto",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaE82YVVneEY4YjdIVFZKUTgzUllueS1hSi16WlZsMlRncy1Gc1lfbDFxY1NZQUhnTGhsNTR3M05qaGNjckhCSVpVVUxpa2gzQTc0ZDNHWEJzUktTenMydVdQQkxsQzNnUEpkQkprbG92NllTQzdTQTFMLXpwOEU3cUFoMmFUNDh4MFFpVEliV2JPbURVSy10T0FiQ3dicVdCNEswMTh5QThHR0NXSzBJaTd5QQ?oc=5",
+      "date": "2023-05-23T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOejM2V01iZ25EaURCWXNXaGdSY1AtZ0o2b214clhaTXRNbm9MOEVfSWhyeW5LT21wR05OT1U2TlRJZlk3VmJrV2g5ZGdIc2ZFZXBadG1fMWgwYXRDVGJKdldnOVBTY1BZUmRJeGxMa3dKUEpfV05pU29JNURjdjFXV2ZZX1BkTFE5SlQzSV94ci1YdHp0c3JjRWpMLXZ5bXZfcEwtb2NvbTI?oc=5",
+      "title": "Everything in CoD Mobile Season 2 Heavy Metal update: New map, Goliath Clash, more - Dexerto",
+      "description": "Everything in CoD Mobile Season 2 Heavy Metal update: New map, Goliath Clash, more Dexerto",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOejM2V01iZ25EaURCWXNXaGdSY1AtZ0o2b214clhaTXRNbm9MOEVfSWhyeW5LT21wR05OT1U2TlRJZlk3VmJrV2g5ZGdIc2ZFZXBadG1fMWgwYXRDVGJKdldnOVBTY1BZUmRJeGxMa3dKUEpfV05pU29JNURjdjFXV2ZZX1BkTFE5SlQzSV94ci1YdHp0c3JjRWpMLXZ5bXZfcEwtb2NvbTI?oc=5",
+      "date": "2023-02-19T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPemNjZE5XaTM2M09iNnZjdDBWbHJtWjlHQjlfWnVCSUVlck16cTZDdHZuWGs4M2ZqUE1ETlpLbjgxTTBFeVVoTHF2eTl6Y1JuYldRNE96SF9XV2FCZDA0bFd3MkFlaDVmXzMxU3hEM185bTl5S3NiOTJZUzZPV3R4N01XWXVTQTlGQ3B5WlB5TQ?oc=5",
+      "title": "All COD Mobile Season 11 Weapon Balance Changes (Nerfs & Buffs) - Twinfinite",
+      "description": "All COD Mobile Season 11 Weapon Balance Changes (Nerfs & Buffs) Twinfinite",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPemNjZE5XaTM2M09iNnZjdDBWbHJtWjlHQjlfWnVCSUVlck16cTZDdHZuWGs4M2ZqUE1ETlpLbjgxTTBFeVVoTHF2eTl6Y1JuYldRNE96SF9XV2FCZDA0bFd3MkFlaDVmXzMxU3hEM185bTl5S3NiOTJZUzZPV3R4N01XWXVTQTlGQ3B5WlB5TQ?oc=5",
+      "date": "2022-12-09T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oME9QNUNqWjlBNHoxUXJCT0JWc0ViNkxkRnYtN2FyQVR1b0tTamlFRDU5WWFiQ0ZxUzNSV3JsbXNGTjVUN2tJMkJ4Zm1qMDI0THp5SlNUMUp1U1VGczZMWVBLMGl0TEZFLVZ6ek1MakFubzRHd0JCNzRVaXJCWHM?oc=5",
+      "title": "COD Mobile Season 10: Weapon Balance Changes - Twinfinite",
+      "description": "COD Mobile Season 10: Weapon Balance Changes Twinfinite",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oME9QNUNqWjlBNHoxUXJCT0JWc0ViNkxkRnYtN2FyQVR1b0tTamlFRDU5WWFiQ0ZxUzNSV3JsbXNGTjVUN2tJMkJ4Zm1qMDI0THp5SlNUMUp1U1VGczZMWVBLMGl0TEZFLVZ6ek1MakFubzRHd0JCNzRVaXJCWHM?oc=5",
+      "date": "2022-11-09T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WY3V6Q2pVTXdaRDJxQnR5YkNqeXBUTkpxS0U4ekJRbVJXQkJIWGY0R3JZZ0Zvak9ud2dtR0YzUFNqbjlCLXEyakpPVm5VQmVOcFd5bHltWGJ5WHc4R0p3cHlYbHdWY1pGTVNJOWhrQ2x6SjhvYWlYN0c2bm9oZw?oc=5",
+      "title": "CoD Mobile Season 10 World Class patch notes: Neymar, Messi, Pogba skins, First Mythic Operator, more - Dexerto",
+      "description": "CoD Mobile Season 10 World Class patch notes: Neymar, Messi, Pogba skins, First Mythic Operator, more Dexerto",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WY3V6Q2pVTXdaRDJxQnR5YkNqeXBUTkpxS0U4ekJRbVJXQkJIWGY0R3JZZ0Zvak9ud2dtR0YzUFNqbjlCLXEyakpPVm5VQmVOcFd5bHltWGJ5WHc4R0p3cHlYbHdWY1pGTVNJOWhrQ2x6SjhvYWlYN0c2bm9oZw?oc=5",
+      "date": "2022-11-09T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU3NEMS1uVHVwQUo3WHRNR2VxdDlnZVlxNnB1VDQtdHVLSmRtc0EzYVpmU3hTbzlRX2kxMjZKWl82dmlIeGJveHJMampjQ3ZVQndMWnNlXzZiZDdCRk5NaTFwUkxCbDBVVDN1Rld6XzNDcksyUy1KLU1zRkgtWkZQcUxkTTd5bVpDbzlLVjl0QzBvamF0aDFKbTlIeFVycmRRWUpPX2VfbWRWcjFRc215S3NXMnhZY2gyQzloRlhDSV9ZQnVj?oc=5",
+      "title": "CoD Mobile Season 9 Zombies Are Back patch notes: Krig-6 AR, Ice Drake Mythic, more - Dexerto",
+      "description": "CoD Mobile Season 9 Zombies Are Back patch notes: Krig-6 AR, Ice Drake Mythic, more Dexerto",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU3NEMS1uVHVwQUo3WHRNR2VxdDlnZVlxNnB1VDQtdHVLSmRtc0EzYVpmU3hTbzlRX2kxMjZKWl82dmlIeGJveHJMampjQ3ZVQndMWnNlXzZiZDdCRk5NaTFwUkxCbDBVVDN1Rld6XzNDcksyUy1KLU1zRkgtWkZQcUxkTTd5bVpDbzlLVjl0QzBvamF0aDFKbTlIeFVycmRRWUpPX2VfbWRWcjFRc215S3NXMnhZY2gyQzloRlhDSV9ZQnVj?oc=5",
+      "date": "2022-10-12T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT3lSSzJ5Y3ZtOS1lSmtMSFhLdG5OcVlHVXJVaWp1aDhwaHRudGZTM2VqQWVjYlZpTDFKdExtZ29BdHVjaDNMY3d5TTRiQzlRdkN2UGE5c3A4TnJITmpjMTFGcjZvbTZRWS1vemt1aUIzU3JCSXlrUHVWR3JUS2hLY2VTc3VtdVlYTGlwdXRR?oc=5",
+      "title": "COD Mobile Season 8 Weapon Buffs & Nerfs, All Balance Changes - Gosunoob.com",
+      "description": "COD Mobile Season 8 Weapon Buffs & Nerfs, All Balance Changes Gosunoob.com",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT3lSSzJ5Y3ZtOS1lSmtMSFhLdG5OcVlHVXJVaWp1aDhwaHRudGZTM2VqQWVjYlZpTDFKdExtZ29BdHVjaDNMY3d5TTRiQzlRdkN2UGE5c3A4TnJITmpjMTFGcjZvbTZRWS1vemt1aUIzU3JCSXlrUHVWR3JUS2hLY2VTc3VtdVlYTGlwdXRR?oc=5",
+      "date": "2022-09-06T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSWVwZmNpZE5adUlRRXJZZFVxWEV6amQzQUUtcmplaGliZ3lZVkJMUDcyRGpDOU8xRlFQMjVYVE5ySEZheHZBcmh1RUZkalNqRjdUa2RrMDl5T1NkOXFtcTQ4MTZiZVFDM2dnTzZnZE5qYU1KZG4wNW9jRVBzTFFuVVB6elBWZkIzUG1iWlR4VXpYYmtuMTVFYw?oc=5",
+      "title": "CoD Mobile Season 7: New Vision City patch notes, Ghost in the Shell crossover, new BR POI - www.charlieintel.com",
+      "description": "CoD Mobile Season 7: New Vision City patch notes, Ghost in the Shell crossover, new BR POI www.charlieintel.com",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSWVwZmNpZE5adUlRRXJZZFVxWEV6amQzQUUtcmplaGliZ3lZVkJMUDcyRGpDOU8xRlFQMjVYVE5ySEZheHZBcmh1RUZkalNqRjdUa2RrMDl5T1NkOXFtcTQ4MTZiZVFDM2dnTzZnZE5qYU1KZG4wNW9jRVBzTFFuVVB6elBWZkIzUG1iWlR4VXpYYmtuMTVFYw?oc=5",
+      "date": "2022-08-04T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YUnJUME0yR1lJTk5jNHZHRTY0NTFNRERnRU45VUlXZ2FXQjNpbWtlcjlXMHdTQllnaUJFZGIxYkZuN1dLNWtGNkQxS1dPSEF2TzR4eVZJOUdsZEh3YU5xaGlyVmVaS3FoTmRLZGZwSHRDbkZ6U09LdkpR?oc=5",
+      "title": "CoD Mobile Season 7 New Vision City patch notes: Ghost in the Shell collab, X9 SMG, more - Dexerto",
+      "description": "CoD Mobile Season 7 New Vision City patch notes: Ghost in the Shell collab, X9 SMG, more Dexerto",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YUnJUME0yR1lJTk5jNHZHRTY0NTFNRERnRU45VUlXZ2FXQjNpbWtlcjlXMHdTQllnaUJFZGIxYkZuN1dLNWtGNkQxS1dPSEF2TzR4eVZJOUdsZEh3YU5xaGlyVmVaS3FoTmRLZGZwSHRDbkZ6U09LdkpR?oc=5",
+      "date": "2022-08-03T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVEZMcWNzUllITjV3Z3dMN0ZBYkdkWjdEZXdNcFV6WE1SMnYxX0FsSmhEZzl0VFNhX01ZUnlXMHA0NTZHNmdTMjcyZUlaNkdaQzJ3Y0FpYmZSUGlkVkYwYXFiMDdjdjdyek1mVTZ5RzdMNWVmQVIyUFhEUGx5U21hVEhBMkJhcmVmX01DUQ?oc=5",
+      "title": "Best Guns COD Mobile Season 3 2022, Top Meta Weapons - Gosunoob.com",
+      "description": "Best Guns COD Mobile Season 3 2022, Top Meta Weapons Gosunoob.com",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVEZMcWNzUllITjV3Z3dMN0ZBYkdkWjdEZXdNcFV6WE1SMnYxX0FsSmhEZzl0VFNhX01ZUnlXMHA0NTZHNmdTMjcyZUlaNkdaQzJ3Y0FpYmZSUGlkVkYwYXFiMDdjdjdyek1mVTZ5RzdMNWVmQVIyUFhEUGx5U21hVEhBMkJhcmVmX01DUQ?oc=5",
+      "date": "2022-03-30T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XVWVicFhSOU9zaThLUUwxbGQzTDNtM2M5UmF6RW9IU2RRM1NCUUJrcU5Ka2pJSDhwdFY0bktfMVBoeGtWOWVHeWZsSXBySVdNR2RnSEFjREg5VHI5bHB0ZlFESmJJN205MGlFS3RvWnBhZjVYMm93Sw?oc=5",
+      "title": "COD Mobile Season 3 2022 Radical Raid update: New map, modes and more - GamingonPhone",
+      "description": "COD Mobile Season 3 2022 Radical Raid update: New map, modes and more GamingonPhone",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9XVWVicFhSOU9zaThLUUwxbGQzTDNtM2M5UmF6RW9IU2RRM1NCUUJrcU5Ka2pJSDhwdFY0bktfMVBoeGtWOWVHeWZsSXBySVdNR2RnSEFjREg5VHI5bHB0ZlFESmJJN205MGlFS3RvWnBhZjVYMm93Sw?oc=5",
+      "date": "2022-03-25T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tM2ZoVDN3eUhDYXBraTl4X0pDQUVlMWZVMWNLVEh4S2tCcjI1RHFnZGpZdWpxODczdHdVMFRKdV9MVi10R0s1Y0JPRnQ5aEg2Yll5QVFQVjNNS1JYQ2s1d2RaZ0FhVU1YdFVacnZxOXM1Y2ZWMGc1TXRUMzdOUDA?oc=5",
+      "title": "COD Mobile Season 2: Best loadout for HBRa3 - Sportskeeda",
+      "description": "COD Mobile Season 2: Best loadout for HBRa3 Sportskeeda",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tM2ZoVDN3eUhDYXBraTl4X0pDQUVlMWZVMWNLVEh4S2tCcjI1RHFnZGpZdWpxODczdHdVMFRKdV9MVi10R0s1Y0JPRnQ5aEg2Yll5QVFQVjNNS1JYQ2s1d2RaZ0FhVU1YdFVacnZxOXM1Y2ZWMGc1TXRUMzdOUDA?oc=5",
+      "date": "2022-02-23T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uUFNRbURQWUVsWHctZnZFWnhNVGhNYnU4VEktdnVqejliVWppRHdUd1NrV01EdlQxdG9vWVhMbnVxc0FVTmFVZUJCX3prSHlhMnFDUmRRMFIzVWt6OG1PR09sWlZvb0tfQ0NSTjV0SVZLbW1nRkZ3cmc4Wm5mQQ?oc=5",
+      "title": "CoD Mobile Season 11 Final Snow update patch notes: New maps, weapons, Undead Siege - Dexerto",
+      "description": "CoD Mobile Season 11 Final Snow update patch notes: New maps, weapons, Undead Siege Dexerto",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1uUFNRbURQWUVsWHctZnZFWnhNVGhNYnU4VEktdnVqejliVWppRHdUd1NrV01EdlQxdG9vWVhMbnVxc0FVTmFVZUJCX3prSHlhMnFDUmRRMFIzVWt6OG1PR09sWlZvb0tfQ0NSTjV0SVZLbW1nRkZ3cmc4Wm5mQQ?oc=5",
+      "date": "2021-12-16T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNa0hkMU5BMnRNNWlaQTl6Y0MwUmVNcWtiZmhLRWZDZi1RMkt1azc2eW84eU80WElLYkhJaWNQNWppdWVjald2R1JPcHp3SDhGWjlla21Mc2tBSnpZZzREbHpFOVYwV2hVTWoxRThtcVduVlRVN21ib01OUUd4dHFRNUdVclNzdw?oc=5",
+      "title": "COD Mobile Season 8 2021: 2nd Anniversary update: New Blackout map, Weapon Balance changes, and more - GamingonPhone",
+      "description": "COD Mobile Season 8 2021: 2nd Anniversary update: New Blackout map, Weapon Balance changes, and more GamingonPhone",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNa0hkMU5BMnRNNWlaQTl6Y0MwUmVNcWtiZmhLRWZDZi1RMkt1azc2eW84eU80WElLYkhJaWNQNWppdWVjald2R1JPcHp3SDhGWjlla21Mc2tBSnpZZzREbHpFOVYwV2hVTWoxRThtcVduVlRVN21ib01OUUd4dHFRNUdVclNzdw?oc=5",
+      "date": "2021-09-22T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdl84UWZGS2pDNUVCNEt1WF9YWHV2d2RzeTgyV19TTm5OZ09pdGJLenlXX2VqdmtuSUxGdE9SWDg0dHhWT3dVT1hpbDJXUWMwTjNHb0ZUdDZuN20zYmVYWXEyWEtQZS1YeDQ5T2l1RlZwZ0VwaGI1b1BxQTd0MlVrZ0ZvWm1HQU85d1c5aWZ6WQ?oc=5",
+      "title": "Everything in CoD Mobile Season 7 update: Elite of the Elite patch notes - Dexerto",
+      "description": "Everything in CoD Mobile Season 7 update: Elite of the Elite patch notes Dexerto",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdl84UWZGS2pDNUVCNEt1WF9YWHV2d2RzeTgyV19TTm5OZ09pdGJLenlXX2VqdmtuSUxGdE9SWDg0dHhWT3dVT1hpbDJXUWMwTjNHb0ZUdDZuN20zYmVYWXEyWEtQZS1YeDQ5T2l1RlZwZ0VwaGI1b1BxQTd0MlVrZ0ZvWm1HQU85d1c5aWZ6WQ?oc=5",
+      "date": "2021-08-25T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMy14dEdkeGU1dTNBajVTVU5lLTBxaGRFdXlMcjdBNXg3cjJnWDBDY2JCWDhiUFVRZVc1ZFM4dS05cVdkSmU5a3lIdlpoN0o0eTBoRnRsRkN3MTlrb0dEMlVCTEFKMjEzV1J5MVd3bmZNRXBtbTQtVHp0WVNyLTdjMzh2cjdlNTFxME9v?oc=5",
+      "title": "Everything in CoD Mobile Season 5 update: In Deep Water patch notes, new maps, more - Dexerto",
+      "description": "Everything in CoD Mobile Season 5 update: In Deep Water patch notes, new maps, more Dexerto",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMy14dEdkeGU1dTNBajVTVU5lLTBxaGRFdXlMcjdBNXg3cjJnWDBDY2JCWDhiUFVRZVc1ZFM4dS05cVdkSmU5a3lIdlpoN0o0eTBoRnRsRkN3MTlrb0dEMlVCTEFKMjEzV1J5MVd3bmZNRXBtbTQtVHp0WVNyLTdjMzh2cjdlNTFxME9v?oc=5",
+      "date": "2021-06-28T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYmlIMlhHakZ5dnc0dkhmSnhUSzFiUzVoTWwzbjFSYlU4azZEUi00RnVSVGtwV1FtSDZzcm85Y2pwM19yY3lpeGNjaWhzelJaMVhRU2lqWDZ2RTEyazk4Mzh6a2tYUENvWElYWWwyQkxCV3pzLU5vejNGclhhRlFlOXBjLWtGTlYxUkJmSGhtRFFiUQ?oc=5",
+      "title": "Top 5 Guns in COD Mobile Season 4 that melts enemies - Sportskeeda",
+      "description": "Top 5 Guns in COD Mobile Season 4 that melts enemies Sportskeeda",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYmlIMlhHakZ5dnc0dkhmSnhUSzFiUzVoTWwzbjFSYlU4azZEUi00RnVSVGtwV1FtSDZzcm85Y2pwM19yY3lpeGNjaWhzelJaMVhRU2lqWDZ2RTEyazk4Mzh6a2tYUENvWElYWWwyQkxCV3pzLU5vejNGclhhRlFlOXBjLWtGTlYxUkJmSGhtRFFiUQ?oc=5",
+      "date": "2021-06-11T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYZjh2bG5oX3Z3M0Nhd0dER2VKRUdEMnNCZzlZME1yNTNDVkNsek93aHBremNSeUFkWTdJZ3RjV1NJaThiY3Jmb3lOOHliX1lHZk8wWFR0dUZiSGRsSVYydGtYekhlczVOQmhvYmh1VjBhTmJ0THc?oc=5",
+      "title": "5 best SMGs in COD Mobile Season 4 - Sportskeeda",
+      "description": "5 best SMGs in COD Mobile Season 4 Sportskeeda",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYZjh2bG5oX3Z3M0Nhd0dER2VKRUdEMnNCZzlZME1yNTNDVkNsek93aHBremNSeUFkWTdJZ3RjV1NJaThiY3Jmb3lOOHliX1lHZk8wWFR0dUZiSGRsSVYydGtYekhlczVOQmhvYmh1VjBhTmJ0THc?oc=5",
+      "date": "2021-06-09T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSG1ESHhPek9NeU1vSUVBcXpUelNlcTRBYUVxNE5KWmxTbFUwN08yaTkwSk9jbDFPMHpadTZOT2ItalJsSkhPclpWMk9uekRTR1lDeEZFSFpSRjdXcXBsMGdhSFR3VWl2NUh6NnFWSlpiREh6SVJyN1ZpSWRIQ0dyUjl6dlg?oc=5",
+      "title": "COD Mobile Season 4 2021: Spurned & Burned update: New modes, characters, Clan Wars and more - GamingonPhone",
+      "description": "COD Mobile Season 4 2021: Spurned & Burned update: New modes, characters, Clan Wars and more GamingonPhone",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSG1ESHhPek9NeU1vSUVBcXpUelNlcTRBYUVxNE5KWmxTbFUwN08yaTkwSk9jbDFPMHpadTZOT2ItalJsSkhPclpWMk9uekRTR1lDeEZFSFpSRjdXcXBsMGdhSFR3VWl2NUh6NnFWSlpiREh6SVJyN1ZpSWRIQ0dyUjl6dlg?oc=5",
+      "date": "2021-05-25T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNanNkVVlGZEJsQWZURi1sMzFuT2ZmSk9ia3FKRl8xMnZFR1dXZFhzQ21pczlUZ1RSWnF1QlJ0VF9wRUIxeVpCQVg1ZXJqSVBEQzBvLV9zODhmcno3VXJjOUdkNTY2OHY5MUZESHl1ZmpubFNzSlNEdU8yNWUycmF1UTRIazhPb2FMU3VzM1VjRkhYR2RJUlVTcA?oc=5",
+      "title": "COD Mobile Season 4: List of all weapon balance changes made - Sportskeeda",
+      "description": "COD Mobile Season 4: List of all weapon balance changes made Sportskeeda",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNanNkVVlGZEJsQWZURi1sMzFuT2ZmSk9ia3FKRl8xMnZFR1dXZFhzQ21pczlUZ1RSWnF1QlJ0VF9wRUIxeVpCQVg1ZXJqSVBEQzBvLV9zODhmcno3VXJjOUdkNTY2OHY5MUZESHl1ZmpubFNzSlNEdU8yNWUycmF1UTRIazhPb2FMU3VzM1VjRkhYR2RJUlVTcA?oc=5",
+      "date": "2021-05-24T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQkxMMDNxWHJVelZtTm5UY1I0R19TSkdmNEI0TUpaa1NDd19QcmgzWUVBZFR4d19wU3lJU3lLMFhqYk5PaFlneWY3dFhLRXFRNkFRN2x0ZWt0dXViYkpJMmRUdUg2WGlBU3dtN3JRWXU0MjlwVEdGSVU5VllYTjJsWEVidGtjMFBkOWFZVVowTU1MNE5kY1YweVJ2TXB6VHdSM0U5T2NoSVkzaTRlb21JNHRuY2M?oc=5",
+      "title": "‘Call of Duty Mobile’ Season 2: Weapons, Scorestreak, New Maps, and More - Tech Times",
+      "description": "‘Call of Duty Mobile’ Season 2: Weapons, Scorestreak, New Maps, and More Tech Times",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQkxMMDNxWHJVelZtTm5UY1I0R19TSkdmNEI0TUpaa1NDd19QcmgzWUVBZFR4d19wU3lJU3lLMFhqYk5PaFlneWY3dFhLRXFRNkFRN2x0ZWt0dXViYkpJMmRUdUg2WGlBU3dtN3JRWXU0MjlwVEdGSVU5VllYTjJsWEVidGtjMFBkOWFZVVowTU1MNE5kY1YweVJ2TXB6VHdSM0U5T2NoSVkzaTRlb21JNHRuY2M?oc=5",
+      "date": "2021-03-09T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNallpM0dTOEREMFBSRnZiRzI3YlhGLXdhRHFsano1RzRYSlNqa1g5NGdHUUJscXVZWFRXcjV1eXZMSjJkblc1RjliX0FOcHJ4bjVYb0VPamhsd1drd1R3VjNkdGIyTUhKblJHejF3M0sxcFktREQ1Yk9sc1U4SERYM2JFTWJBX3M?oc=5",
+      "title": "COD Mobile Season 1 2021: New Order update: New weapons, modes and more - GamingonPhone",
+      "description": "COD Mobile Season 1 2021: New Order update: New weapons, modes and more GamingonPhone",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNallpM0dTOEREMFBSRnZiRzI3YlhGLXdhRHFsano1RzRYSlNqa1g5NGdHUUJscXVZWFRXcjV1eXZMSjJkblc1RjliX0FOcHJ4bjVYb0VPamhsd1drd1R3VjNkdGIyTUhKblJHejF3M0sxcFktREQ1Yk9sc1U4SERYM2JFTWJBX3M?oc=5",
+      "date": "2021-01-24T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVjdqeE52bXdiaGZ6WFhTQ3g5cmlfUTdyOUhWLTBaTmVxcDJXek83THNHUW9wRWo2TmQ5eEFRRURWVlJJQWcxUDJHVFVxTE9zakQxOUtqcFBJbmFoWThHTkNON2tmUm1UYXYtTjNXeFhlUmRkOUF3UjloaFNrTktLb1Jka1FWSGR2b1dJS2VaZ0M4cVdrS3ltWmlNcFZOSzFfX0c4a09BUkx2MVFlcW5JLQ?oc=5",
+      "title": "CoD Mobile secretly nerfed Season 13’s most powerful gun - charlieintel.com",
+      "description": "CoD Mobile secretly nerfed Season 13’s most powerful gun charlieintel.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVjdqeE52bXdiaGZ6WFhTQ3g5cmlfUTdyOUhWLTBaTmVxcDJXek83THNHUW9wRWo2TmQ5eEFRRURWVlJJQWcxUDJHVFVxTE9zakQxOUtqcFBJbmFoWThHTkNON2tmUm1UYXYtTjNXeFhlUmRkOUF3UjloaFNrTktLb1Jka1FWSGR2b1dJS2VaZ0M4cVdrS3ltWmlNcFZOSzFfX0c4a09BUkx2MVFlcW5JLQ?oc=5",
+      "date": "2021-01-04T08:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQODBnLXFULVpDOGZQN0NYV0dyT0pBaVN2X3B0cG5oMnJMeTFsNXNaVm9RX0NGNGstWlRSMWVTQXlQZHdMUHNJZkduN0xyS0JES2xXUS1Nd1VGTXY5Ykc2OV9UVE9HN3h3VC1faFNGMmNfMXA3V1JZc1pTRW9DNUZIRTlCUkM3RlRHc0ozSTE5MHRmaXRFTU1DQTZMVTRHY0s5M1p6MWtoV1hUeGM?oc=5",
+      "title": "CoD Mobile Season 11 patch notes: Fennec SMG, King map, and more - Dexerto",
+      "description": "CoD Mobile Season 11 patch notes: Fennec SMG, King map, and more Dexerto",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQODBnLXFULVpDOGZQN0NYV0dyT0pBaVN2X3B0cG5oMnJMeTFsNXNaVm9RX0NGNGstWlRSMWVTQXlQZHdMUHNJZkduN0xyS0JES2xXUS1Nd1VGTXY5Ykc2OV9UVE9HN3h3VC1faFNGMmNfMXA3V1JZc1pTRW9DNUZIRTlCUkM3RlRHc0ozSTE5MHRmaXRFTU1DQTZMVTRHY0s5M1p6MWtoV1hUeGM?oc=5",
+      "date": "2020-10-13T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    },
+    {
+      "id": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ0JFNTdzcUtheUZkSHZmMDI5VWZObmp4WkZjMFZkcGRwcTN3bHZoN2hHSmR2MnowSVdfUlVvY1V4SVJJNXk0QUMzY0dteDNHcHFRTUEtTXBmYVpCeW5hQjlkeXE3b3laVFE3Q1p4bHpBOUVzV2dIakxOelBocXNVY1BDU3AwTFRQcTRTZ2ViY2Rsb1N0bjg5VHhidkF4c0M3RlJ6djdtQnBtREs5N2x6UnpfMWFqRGpi?oc=5",
+      "title": "CODM Update: Halloween Update Out in Call of Duty Mobile; Patch Notes on New Update - Sportskeeda",
+      "description": "CODM Update: Halloween Update Out in Call of Duty Mobile; Patch Notes on New Update Sportskeeda",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ0JFNTdzcUtheUZkSHZmMDI5VWZObmp4WkZjMFZkcGRwcTN3bHZoN2hHSmR2MnowSVdfUlVvY1V4SVJJNXk0QUMzY0dteDNHcHFRTUEtTXBmYVpCeW5hQjlkeXE3b3laVFE3Q1p4bHpBOUVzV2dIakxOelBocXNVY1BDU3AwTFRQcTRTZ2ViY2Rsb1N0bjg5VHhidkF4c0M3RlJ6djdtQnBtREs5N2x6UnpfMWFqRGpi?oc=5",
+      "date": "2019-10-24T07:00:00+00:00",
+      "source": "Google News RSS - CODM discovery lead"
+    }
+  ]
 }
